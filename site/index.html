@@ -25,6 +25,8 @@ select{background:var(--card);border:1px solid var(--line);color:var(--tx);paddi
 .stats{color:var(--dim);font-size:12px;padding:8px 16px 0}
 main{padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.card.nopr{opacity:.85}
+.thumb{width:100%;aspect-ratio:4/3;object-fit:contain;background:#12141a;border-radius:8px;border:1px solid var(--line);display:block}
 .card.hot{border-color:#6b2b2b}
 .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .name{font-size:15px;font-weight:bold;line-height:1.45}
@@ -112,8 +114,13 @@ function items(){
   const q=$('q').value.trim().toLowerCase(), c=$('cat').value, v=$('verdict').value;
   list=list.filter(i=>(!c||i.cat===c)&&(!q||i.name.toLowerCase().includes(q)||i.item_no.includes(q)));
   if(v)list=list.filter(i=>{const a=adviceOf(i);return a&&a.v===v;});
-  const s=$('sort').value;
-  list.sort((a,b)=>s==='pct'?b.pct-a.pct:s==='off'?b.off-a.off:s==='sale'?a.sale-b.sale:b.sale-a.sale);
+  const s=$('sort').value, z=i=>i.sale==null;
+  list.sort((a,b)=>{
+    if(s==='sale'){if(z(a)!==z(b))return z(a)?1:-1;return a.sale-b.sale}
+    if(s==='saleD'){if(z(a)!==z(b))return z(a)?1:-1;return b.sale-a.sale}
+    const av=a.off||0,bv=b.off||0, ap=a.pct||0,bp=b.pct||0;
+    return s==='pct'?bp-ap:bv-av;
+  });
   return list;
 }
 function render(){
@@ -127,6 +134,7 @@ function render(){
     const vmap={buy:['👍 值得買','buy'],wait:['🤔 觀望','wait'],skip:['⛔ 不建議','skip']};
     const hot=!noprice&&(i.pct>=25||i.off>=3000);
     return `<div class="card ${hot?'hot':''} ${noprice?'nopr':''}">
+      ${i.img?`<a href="${i.url}" target="_blank"><img class="thumb" src="${i.img}" loading="lazy" alt="" onerror="this.style.display='none'"></a>`:''}
       <div class="top"><div class="name">${i.name}</div><div class="pct ${pcls}">${noprice?'未公布':'-'+i.pct+'%'}</div></div>
       <div class="prices">${noprice?'<span class="orig">目擊品項，價格待彙整</span>':`<span class="sale">$${nf(i.sale)}</span><span class="orig">原價 $${nf(i.orig)}</span><span class="off">現省 $${nf(i.off)}</span>`}</div>
       <div class="meta">${curDay==='all'?`<span class="daychip">${i.day.slice(5)} 上市</span>`:''}<span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>

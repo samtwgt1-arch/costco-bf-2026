@@ -39,30 +39,41 @@ def fmt(d):  return d.replace("-", "")
 def parse_page(h):
     rows, seen = [], set()
     priced_urls = set()
-    for m in re.finditer(r'<p><a href="(https://www\.daybuy\.tw/costco/\d+/)">(.*?)</a><br\s*/?>\s*\n?\s*(原價:[^<]*)</p>', h):
-        url, name, prices = m.group(1), H.unescape(m.group(2)).strip(), m.group(3)
-        pm = re.search(r'原價:\s*([\d,]+)元\s*折價:\s*([\d,]+)元\s*特價:\s*([\d,]+)元', prices)
-        if not pm:
+    # 依出現順序掃描：商品連結前最近的商品圖附給它
+    events = []
+    for m in re.finditer(r'<img[^>]*src="(https://static\.daybuy\.tw/[^"]+\.(?:jpe?g|png))"', h):
+        if '封面' in m.group(1):
             continue
+        events.append((m.start(), 'img', m.group(1), None))
+    for m in re.finditer(r'<a href="(https://www\.daybuy\.tw/costco/\d+/)">([^<]{4,150}?)</a>(?:<br\s*/?>\s*\n?\s*(原價:[^<]*</p>))?', h):
+        events.append((m.start(), 'item', m.group(1), (m.group(2), m.group(3))))
+    events.sort()
+    last_img = None
+    for pos, kind, val, extra in events:
+        if kind == 'img':
+            last_img = val
+            continue
+        url, (raw_name, priceblk) = val, extra
+        name = H.unescape(raw_name).strip()
+        if not re.search(r'#\d+', name):
+            continue
+        if url in priced_urls and priceblk is None:
+            continue
+        pm = re.search(r'原價:\s*([\d,]+)元\s*折價:\s*([\d,]+)元\s*特價:\s*([\d,]+)元', priceblk or '')
         g = lambda s: int(s.replace(',', ''))
-        orig, off, sale = g(pm.group(1)), g(pm.group(2)), g(pm.group(3))
-        num = re.search(r'#(\d+)', name)
-        priced_urls.add(url)
-        rows.append({"name": re.sub(r'\s+#\d+.*$', '', name), "item_no": num.group(1) if num else "",
-                     "orig": orig, "off": off, "sale": sale,
-                     "pct": round(off / orig * 100, 1), "cat": cat_of(name), "url": url})
-    # 無價格目擊品（拍照區／尚未整理）：列名稱、標記價格未公布（限有 # 編號的商品連結）
-    for m in re.finditer(r'<a href="(https://www\.daybuy\.tw/costco/\d+/)">([^<]{4,150}?)</a>', h):
-        url, name = m.group(1), H.unescape(m.group(2)).strip()
-        if url in priced_urls or not re.search(r'#\d+', name):
-            continue
-        if not re.search(r'[\u4e00-\u9fffA-Za-z]{3}', name) or '原價' in name:
-            continue
         num = re.search(r'#(\d+)', name)
         clean = re.sub(r'\s+#\d+.*$', '', name)
-        rows.append({"name": clean, "item_no": num.group(1) if num else "",
-                     "orig": None, "off": None, "sale": None, "pct": None,
-                     "cat": cat_of(clean), "url": url})
+        if pm:
+            orig, off, sale = g(pm.group(1)), g(pm.group(2)), g(pm.group(3))
+            priced_urls.add(url)
+            rows.append({"name": clean, "item_no": num.group(1),
+                         "orig": orig, "off": off, "sale": sale,
+                         "pct": round(off / orig * 100, 1), "cat": cat_of(clean),
+                         "url": url, "img": last_img})
+        elif url not in priced_urls:
+            rows.append({"name": clean, "item_no": num.group(1),
+                         "orig": None, "off": None, "sale": None, "pct": None,
+                         "cat": cat_of(clean), "url": url, "img": last_img})
     ded = []
     for r in rows:
         k = (r["item_no"] or r["name"])

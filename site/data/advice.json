@@ -1,1 +1,132 @@
-{}
+{
+ "163009": {
+  "v": "buy",
+  "note": "FB 社團與 Threads 開箱一致好評：「伊萊克斯旗艦款、價格超級優惠」「Dyson 壞了換這台像發現新世界」；黑五省 5,250 破 1.2 萬，是今年清掃類討論度最高品項。",
+  "srcs": [
+   {
+    "t": "FB商品經驗老實說",
+    "u": "https://www.facebook.com/groups/2469367233335424/posts/4829582083980582/"
+   },
+   {
+    "t": "Threads開箱",
+    "u": "https://www.threads.com/@peter_and_susan/video/DgL_Wixjuqi/"
+   }
+  ]
+ },
+ "133957": {
+  "v": "buy",
+  "note": "daybuy 歷史價完整軌跡：2023/05 $40,499 → 2023/10 $38,499 → 2025-26 原價 $37,799，黑五 $29,799 為有紀錄以來最低；LG 官方壓縮機保固 10 年。",
+  "srcs": [
+   {
+    "t": "Daybuy歷史價",
+    "u": "https://www.daybuy.tw/costco/48404/"
+   },
+   {
+    "t": "LG官方",
+    "u": "https://www.lg.com/tw/washer-dryers/styler/e523ir"
+   }
+  ]
+ },
+ "138915": {
+  "v": "buy",
+  "note": "同 E523IR（賣場編號），歷史最低價，理由如 #133957。",
+  "srcs": [
+   {
+    "t": "Daybuy歷史價",
+    "u": "https://www.daybuy.tw/costco/48404/"
+   }
+  ]
+ },
+ "142073": {
+  "v": "buy",
+  "note": "Mobile01 網友：去年黑五 550+Bass500 要 $21,999，今年 $20,999 更低；風傳媒報導 BOSCH/BOSE 劇院組是黑五「最多人搬貨」冠軍；Costco 退貨機制完善，不適合可退。",
+  "srcs": [
+   {
+    "t": "Mobile01",
+    "u": "https://mobile01.com/topicdetail.php?f=348&p=2&t=7169536"
+   },
+   {
+    "t": "風傳媒",
+    "u": "https://www.storm.mg/lifestyle/11083148"
+   }
+  ]
+ },
+ "154675": {
+  "v": "wait",
+  "note": "日版長期開箱評價佳（安靜、_cover 面積大），但這次只省 1,700（-10%）不算深折；且 HEPA/活性炭濾網屬長期耗材成本，建議比價再決定。",
+  "srcs": [
+   {
+    "t": "JP一年開箱",
+    "u": "https://livingskape.jkdecor.com/dyson-purifier-bigquiet-review"
+   }
+  ]
+ },
+ "164153": {
+  "v": "wait",
+  "note": "國際牌 18L 變頻是雨季搶手貨，但本波折 1,750 僅 -10.6%；若 12/1-12/6 最後一週加碼再觀望，或查大圖/全国比較價。",
+  "srcs": [
+   {
+    "t": "NOWnews",
+    "u": "https://www.nownews.com/news/6894989"
+   }
+  ]
+ },
+ "161704": {
+  "v": "buy",
+  "note": "TCL 98吋 C8L 線上限定 $115,999（省 2.9 萬）Threads 網友推「大螢幕控記得去線上搶」；98 吋 Mini LED 破 12 萬以下屬甜價，宅配到府免擠賣場。",
+  "srcs": [
+   {
+    "t": "Threads",
+    "u": "https://www.threads.com/@habi_19_92/post/DgH5yMBn7fJ/"
+   },
+   {
+    "t": "NOWnews",
+    "u": "https://www.nownews.com/news/6894882"
+   }
+  ]
+ },
+ "145248": {
+  "v": "wait",
+  "note": "金條 500 克省 3 萬看起來多，但折價率僅 1.5%，國際金價波動遠大於折價；買金看的是当日金價不是黑五標籤。",
+  "srcs": [
+   {
+    "t": "NOWnews",
+    "u": "https://www.nownews.com/news/6896108"
+   }
+  ]
+ },
+ "158448": {
+  "v": "buy",
+  "note": "SHARP 12L 清淨除濕能效一級省 3,900（-27%），同級通路價多落在 1.1-1.3 萬，黑五 $10,499 低於市價；11/28 起買得到就不用等。",
+  "srcs": [
+   {
+    "t": "Daybuy",
+    "u": "https://www.daybuy.tw/costco/235269/"
+   },
+   {
+    "t": "NOWnews",
+    "u": "https://www.nownews.com/news/6896306"
+   }
+  ]
+ },
+ "164603": {
+  "v": "wait",
+  "note": "伊萊克斯 346L AI 變頻雙門省 5,100（-22%）幅度不錯，但冰箱屬大額支出，建議先到賣場看實機比 Bosch/Whirlpool 同價檔再決定。",
+  "srcs": [
+   {
+    "t": "Daybuy",
+    "u": "https://www.daybuy.tw/costco/282705/"
+   }
+  ]
+ },
+ "142557": {
+  "v": "wait",
+  "note": "Whirlpool 洗脫烘+乾衣組省 19,500（-25%）是本季家電折價王，但 Whirlpool 台灣售後口碑兩極，下手前先查維修通路。",
+  "srcs": [
+   {
+    "t": "Daybuy",
+    "u": "https://www.daybuy.tw/costco/281746/"
+   }
+  ]
+ }
+}
