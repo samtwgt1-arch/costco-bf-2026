@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Fetch Costco TW Black Friday 2026 daily lists from daybuy.tw (non-official mirror of Costco FB posts),
+merge into site data, regenerate site/. Run from repo root: python3 scripts/build_site.py"""
+import re, json, html as H, subprocess, sys, os, datetime
+
+DAYS = {  # date -> daybuy post id (DAY1..DAY6 published so far; discovery adds the rest)
+    "2026-11-23": None, "2026-11-24": None, "2026-11-25": None,
+    "2026-11-26": None, "2026-11-27": None, "2026-11-28": None,
+    "2026-11-29": None, "2026-11-30": None, "2026-12-01": None,
+    "2026-12-02": None, "2026-12-03": None, "2026-12-04": None,
+    "2026-12-05": None, "2026-12-06": None,
+}
+已知ID = {"2026-11-23": 281746, "2026-11-24": 282315, "2026-11-25": 282907,
+          "2026-11-26": 283386, "2026-11-27": 283765, "2026-11-28": 284043}
+
+CATS = [
+    ("3C家電", r"顯示器|電視|笔记型|筆電|筆記型|電競|螢幕|滑鼠|鍵盤|耳機|喇叭|劇院|路由|攝影機|NVR|手機殼|充電|延長線|旅充|NB|Mac|Switch"),
+    ("大家電", r"冰箱|洗衣|洗脫烘|洗碗機|乾衣|衣櫥|除濕|冷氣|冷氣|冷凍柜"),
+    ("廚房家電", r"氣炸|咖啡機|微波|烤箱|料理電磁爐|食物處理機|果汁機|奶泡|溫控壺|熱水杯|電鍋|烤麵包"),
+    ("清潔家务", r"吸塵器|洗地機|掃地|清淨|除蟎|掛燙|織物清潔|滅火"),
+    ("五金工具", r"電鑽|工具|清洗機|馬達|桌|椅|推車|折疊桌|燈|手電筒|暖暖包|地墊|安全鎖|馬桶|毛巾架"),
+    ("服飾鞋帽", r"外套|毛衣|內衣|內褲|牛仔褲|長褲|上衣|襪|鞋|帽|羽絨|背心|褲襪|睡衣|睡衣兩件"),
+    ("家居寢飾", r"被|床墊|床包|毯|枕|地毯|窗簾|浴簾|毛巾|蠟燭|擺飾|裝飾|聖誕|耶誕|娃娃|玩具|拼圖|樂高|積木"),
+    ("食品飲料", r"雞|豬|牛|羊|蟹|魚|蝦|餃|飯|麵|麵包|餅|糖|巧克力|冰淇淋|雪糕|燕麥|堅果|果|茶|咖啡|酒|啤酒|礦泉水|椰子水|氣泡|酸奶|乳|罐|泡澡|零食|薯|瓜|糕|捲|排|排輪"),
+    ("美妝保養", r"精華|面霜|保濕|化妝水|面膜|洗髮|護髮|沐浴|牙膏|漱口水|牙刷|刮鬍|衛生棉|棉條|安心褲|膠囊|鈣片|維生素|益生菌|蛋白|潔膚|修護|精華露|精油|擴香"),
+    ("珠宝金飾", r"鑽石|克拉|珍珠|黄金|黃金|金條|K金|項鍊|手鍊|耳環|戒指"),
+    ("汽車機車", r"機油|胎壓|鍍膜|車香|消臭|手機架|安全帽|貼膜|滑板車"),
+    ("旅遊其他", r"住宿券|溫泉|行李箱|旅行|托特包|後背包|頸枕|寵物|貓|狗"),
+]
+
+def cat_of(name):
+    for c, pat in CATS:
+        if re.search(pat, name):
+            return c
+    return "其他"
+
+def fmt(d):  return d.replace("-", "")
+
+def parse_page(h):
+    rows = []
+    for m in re.finditer(r'<p><a href="(https://www\.daybuy\.tw/costco/\d+/)">(.*?)</a><br\s*/?>\s*\n?\s*(原價:[^<]*)</p>', h):
+        url, name, prices = m.group(1), H.unescape(m.group(2)).strip(), m.group(3)
+        pm = re.search(r'原價:\s*([\d,]+)元\s*折價:\s*([\d,]+)元\s*特價:\s*([\d,]+)元', prices)
+        if not pm:
+            continue
+        g = lambda s: int(s.replace(',', ''))
+        orig, off, sale = g(pm.group(1)), g(pm.group(2)), g(pm.group(3))
+        num = re.search(r'#(\d+)', name)
+        rows.append({"name": re.sub(r'\s+#\d+.*$', '', name), "item_no": num.group(1) if num else "",
+                     "orig": orig, "off": off, "sale": sale,
+                     "pct": round(off / orig * 100, 1), "cat": cat_of(name), "url": url})
+    seen, ded = set(), []
+    for r in rows:
+        k = (r["item_no"], r["name"])
+        if k in seen:
+            continue
+        seen.add(k)
+        ded.append(r)
+    return ded
+
+def discover(date):
+    """find daybuy post id for a date via its sale listing page"""
+    try:
+        h = subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0",
+                            "https://www.daybuy.tw/costco/hypermarket-news/hypermarket-sale/"],
+                           capture_output=True, text=True).stdout
+        mm = re.search(r'href="(https://www\.daybuy\.tw/costco/(\d+)/)"[^>]*>Costco好市多 2026黑色購物節' + fmt(date) + r' DAY\d+\(優惠目擊情報\)', h)
+        return int(mm.group(2)) if mm else None
+    except Exception:
+        return None
+
+def main():
+    os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    ids = dict(已知ID)
+    for d in DAYS:
+        if d not in ids:
+            nid = discover(d)
+            if nid:
+                ids[d] = nid
+    data = {"event": {"name": "Costco 台灣 2026 黑色購物節", "start": "2026-11-23", "end": "2026-12-06",
+                      "hours": "黑鑽會員 07:30 優先入場／金星・商業會員 08:30 開放入場",
+                      "extra": "黑鑽卡 2% + 富邦信用卡 2% 共 4% 回饋；11/27 線上單筆滿 $8,800 代碼 26black 折 $880",
+                      "official": "https://www.costco.com.tw/blackfriday",
+                      "fb": "https://www.facebook.com/TAIWAN.COSTCO/"},
+            "updated": datetime.datetime.now().astimezone().strftime("%Y-%m-%d %H:%M CST"), "days": {}}
+    for d in sorted(DAYS):
+        pid = ids.get(d)
+        if not pid:
+            continue
+        try:
+            h = subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0",
+                                f"https://www.daybuy.tw/costco/{pid}/"],
+                               capture_output=True, text=True).stdout
+            rows = parse_page(h)
+        except Exception as e:
+            print(f"{d} fetch fail: {e}", file=sys.stderr)
+            rows = []
+        if rows:
+            data["days"][d] = rows
+            print(d, len(rows))
+        else:
+            print(f"{d} parsed 0 items", file=sys.stderr)
+    os.makedirs("site/data", exist_ok=True)
+    json.dump(data, open("site/data/deals.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    total = sum(len(v) for v in data["days"].values())
+    print(f"WROTE site/data/deals.json: {len(data['days'])} days, {total} items")
+
+if __name__ == "__main__":
+    main()

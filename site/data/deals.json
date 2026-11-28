@@ -1,0 +1,8496 @@
+{
+ "event": {
+  "name": "Costco 台灣 2026 黑色購物節",
+  "start": "2026-11-23",
+  "end": "2026-12-06",
+  "hours": "黑鑽會員 07:30 優先入場／金星・商業會員 08:30 開放入場",
+  "extra": "黑鑽卡 2% + 富邦信用卡 2% 共 4% 回饋；11/27 線上單筆滿 $8,800 代碼 26black 折 $880",
+  "official": "https://www.costco.com.tw/blackfriday",
+  "fb": "https://www.facebook.com/TAIWAN.COSTCO/"
+ },
+ "updated": "2026-11-28 11:37 CST",
+ "days": {
+  "2026-11-23": [
+   {
+    "name": "TEFAL 特福隨行果汁機2入組",
+    "item_no": "156532",
+    "orig": 2499,
+    "off": 520,
+    "sale": 1979,
+    "pct": 20.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/220855/"
+   },
+   {
+    "name": "TESCOM BLDC吹風機 TD777TW",
+    "item_no": "163001",
+    "orig": 1699,
+    "off": 400,
+    "sale": 1299,
+    "pct": 23.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281015/"
+   },
+   {
+    "name": "ILLY 電動奶泡機 F280G",
+    "item_no": "162968",
+    "orig": 2899,
+    "off": 600,
+    "sale": 2299,
+    "pct": 20.7,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280964/"
+   },
+   {
+    "name": "SABA 20瓦電擊式補蚊燈",
+    "item_no": "151284",
+    "orig": 999,
+    "off": 250,
+    "sale": 749,
+    "pct": 25.0,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/172624/"
+   },
+   {
+    "name": "PHILIPS 電動沖牙機 單入組/六噴嘴 HX3286",
+    "item_no": "161124",
+    "orig": 3279,
+    "off": 700,
+    "sale": 2579,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/256069/"
+   },
+   {
+    "name": "PHILIPS 飛利浦充電式護齦音波牙刷 雙握柄/四刷頭 HX3792",
+    "item_no": "144255",
+    "orig": 8499,
+    "off": 1910,
+    "sale": 6589,
+    "pct": 22.5,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/119346/"
+   },
+   {
+    "name": "PANASONIC 溫感氣動足腿按摩靴 EW-RA190",
+    "item_no": "164161",
+    "orig": 9899,
+    "off": 2000,
+    "sale": 7899,
+    "pct": 20.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280920/"
+   },
+   {
+    "name": "HAIER 海爾織物清潔機 R10",
+    "item_no": "160452",
+    "orig": 2899,
+    "off": 650,
+    "sale": 2249,
+    "pct": 22.4,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/280926/"
+   },
+   {
+    "name": "PHILIPS 飛利浦手持式蒸氣掛燙機 STH5030",
+    "item_no": "162969",
+    "orig": 1499,
+    "off": 320,
+    "sale": 1179,
+    "pct": 21.3,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/279539/"
+   },
+   {
+    "name": "LAIFEN 徠芬P3攜帶型刮鬍刀",
+    "item_no": "163007",
+    "orig": 2899,
+    "off": 600,
+    "sale": 2299,
+    "pct": 20.7,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280387/"
+   },
+   {
+    "name": "ELECTROLUX 伊萊克斯集塵無線吸塵器 EFP92715SW",
+    "item_no": "163009",
+    "orig": 16989,
+    "off": 5250,
+    "sale": 11739,
+    "pct": 30.9,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/280931/"
+   },
+   {
+    "name": "IRIS OHYAMA 手持式充電吸塵器 HCD-22M",
+    "item_no": "151572",
+    "orig": 2289,
+    "off": 500,
+    "sale": 1789,
+    "pct": 21.8,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/205973/"
+   },
+   {
+    "name": "ROBOROCK 石頭洗地機 F25 ACE PRO",
+    "item_no": "163011",
+    "orig": 12399,
+    "off": 2600,
+    "sale": 9799,
+    "pct": 21.0,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/280380/"
+   },
+   {
+    "name": "RECOLTE 料理電磁爐 RIH-1",
+    "item_no": "162970",
+    "orig": 4289,
+    "off": 900,
+    "sale": 3389,
+    "pct": 21.0,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280938/"
+   },
+   {
+    "name": "NINJA 氣炸蒸烤箱",
+    "item_no": "157209",
+    "orig": 8799,
+    "off": 1800,
+    "sale": 6999,
+    "pct": 20.5,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280944/"
+   },
+   {
+    "name": "NINJA 雙層氣炸鍋7.6公升 SL201TWWH",
+    "item_no": "158553",
+    "orig": 8399,
+    "off": 2000,
+    "sale": 6399,
+    "pct": 23.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/244276/"
+   },
+   {
+    "name": "DELONGHI 迪朗奇全自動義式咖啡機",
+    "item_no": "164069",
+    "orig": 27899,
+    "off": 7000,
+    "sale": 20899,
+    "pct": 25.1,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280447/"
+   },
+   {
+    "name": "RECOLTE 電動食物處理機(有線版)",
+    "item_no": "162967",
+    "orig": 1479,
+    "off": 310,
+    "sale": 1169,
+    "pct": 21.0,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/281903/"
+   },
+   {
+    "name": "PHILIPS 飛利浦調光調色吸頂燈",
+    "item_no": "147349",
+    "orig": 6599,
+    "off": 1700,
+    "sale": 4899,
+    "pct": 25.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/154516/"
+   },
+   {
+    "name": "OSRAM 歐司朗晶燦搖控吸頂燈",
+    "item_no": "155091",
+    "orig": 2699,
+    "off": 750,
+    "sale": 1949,
+    "pct": 27.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/221472/"
+   },
+   {
+    "name": "INFINITY X1 充電感應式櫥櫃燈3入",
+    "item_no": "1938108",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/271435/"
+   },
+   {
+    "name": "SOLRBRITE 太陽能螢火蟲造型燈",
+    "item_no": "1938098",
+    "orig": 459,
+    "off": 160,
+    "sale": 299,
+    "pct": 34.9,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/242406/"
+   },
+   {
+    "name": "CROCODILE 鱷魚-60",
+    "item_no": "150096",
+    "orig": 799,
+    "off": 200,
+    "sale": 599,
+    "pct": 25.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/176613/"
+   },
+   {
+    "name": "SAMSONITE 多功能旅行袋",
+    "item_no": "157384",
+    "orig": 1799,
+    "off": 400,
+    "sale": 1399,
+    "pct": 22.2,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/267466/"
+   },
+   {
+    "name": "CLEVERMADE 可摺疊托特包",
+    "item_no": "1872241",
+    "orig": 599,
+    "off": 140,
+    "sale": 459,
+    "pct": 23.4,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/265209/"
+   },
+   {
+    "name": "DORMAKABA 四合一推拉智慧鎖 AS850",
+    "item_no": "147390",
+    "orig": 18999,
+    "off": 4100,
+    "sale": 14899,
+    "pct": 21.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/238861/"
+   },
+   {
+    "name": "SAND+FOG 香氛除臭噴霧",
+    "item_no": "163134",
+    "orig": 479,
+    "off": 100,
+    "sale": 379,
+    "pct": 20.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280261/"
+   },
+   {
+    "name": "KOHLER UNDERSCORE 電熱毛巾架110V",
+    "item_no": "164044",
+    "orig": 7999,
+    "off": 1700,
+    "sale": 6299,
+    "pct": 21.3,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/281031/"
+   },
+   {
+    "name": "FEBREZE 風倍清浴廁用防霉防臭劑",
+    "item_no": "144061",
+    "orig": 589,
+    "off": 154,
+    "sale": 435,
+    "pct": 26.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/116031/"
+   },
+   {
+    "name": "KIRKLAND SIGNATURE 科克蘭包裝緞帶",
+    "item_no": "175504",
+    "orig": 239,
+    "off": 60,
+    "sale": 179,
+    "pct": 25.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/50963/"
+   },
+   {
+    "name": "MONBANA 巧克力法蘭酥",
+    "item_no": "136250",
+    "orig": 399,
+    "off": 100,
+    "sale": 299,
+    "pct": 25.1,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/30957/"
+   },
+   {
+    "name": "DORITOS 多力多滋迷你脆星級小吃箱",
+    "item_no": "237556",
+    "orig": 329,
+    "off": 70,
+    "sale": 259,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/241343/"
+   },
+   {
+    "name": "HWA YUAN 華元薯格格酸奶洋蔥口味",
+    "item_no": "117731",
+    "orig": 159,
+    "off": 34,
+    "sale": 125,
+    "pct": 21.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/35920/"
+   },
+   {
+    "name": "DAH TIEN 大田海洋鱈魚黑芝麻夾心絲",
+    "item_no": "231059",
+    "orig": 295,
+    "off": 70,
+    "sale": 225,
+    "pct": 23.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/30289/"
+   },
+   {
+    "name": "CHERRY GRANDFATHER 櫻桃爺爺南棗核桃糕",
+    "item_no": "121126",
+    "orig": 489,
+    "off": 110,
+    "sale": 379,
+    "pct": 22.5,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/34395/"
+   },
+   {
+    "name": "KOLOKO 可樂果墨魚香腸口味",
+    "item_no": "886604",
+    "orig": 249,
+    "off": 50,
+    "sale": 199,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/261210/"
+   },
+   {
+    "name": "AUNT STELLA 詩特莉台茶精選餅乾組",
+    "item_no": "251754",
+    "orig": 369,
+    "off": 74,
+    "sale": 295,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/228725/"
+   },
+   {
+    "name": "SNICKERS 士力架迷你花生巧克力",
+    "item_no": "63005",
+    "orig": 529,
+    "off": 170,
+    "sale": 359,
+    "pct": 32.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/36883/"
+   },
+   {
+    "name": "NESTLE 雀巢纖怡莓果＆草莓穀物棒",
+    "item_no": "227818",
+    "orig": 479,
+    "off": 110,
+    "sale": 369,
+    "pct": 23.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/105382/"
+   },
+   {
+    "name": "HERSHEY’S 好時綜合KISSES巧克力",
+    "item_no": "6005755",
+    "orig": 419,
+    "off": 104,
+    "sale": 315,
+    "pct": 24.8,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/171921/"
+   },
+   {
+    "name": "I-MEI 義美QQ糖巧克球",
+    "item_no": "665558",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/97151/"
+   },
+   {
+    "name": "MEIJI 明治杏仁可可球",
+    "item_no": "124372",
+    "orig": 579,
+    "off": 120,
+    "sale": 459,
+    "pct": 20.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/33472/"
+   },
+   {
+    "name": "NESTLE 雀巢美祿牛奶流心雪糕",
+    "item_no": "351256",
+    "orig": 339,
+    "off": 100,
+    "sale": 239,
+    "pct": 29.5,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/245805/"
+   },
+   {
+    "name": "JINBO 貓山王海鹽榴槤冰淇淋",
+    "item_no": "144661",
+    "orig": 679,
+    "off": 150,
+    "sale": 529,
+    "pct": 22.1,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/115900/"
+   },
+   {
+    "name": "CP 卜蜂肯瓊燒烤雞翅",
+    "item_no": "161652",
+    "orig": 359,
+    "off": 80,
+    "sale": 279,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/257722/"
+   },
+   {
+    "name": "美國頂級嫩肩里肌真空包",
+    "item_no": "126311",
+    "orig": 609,
+    "off": 130,
+    "sale": 479,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/32503/"
+   },
+   {
+    "name": "綜合舒芙蕾夾心捲12入",
+    "item_no": "160988",
+    "orig": 349,
+    "off": 70,
+    "sale": 279,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/249198/"
+   },
+   {
+    "name": "STARBUCKS 早餐綜合咖啡豆",
+    "item_no": "614575",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/36823/"
+   },
+   {
+    "name": "O.S.F 2-IN-1 老舊金山拿鐵二合一",
+    "item_no": "294541",
+    "orig": 769,
+    "off": 160,
+    "sale": 609,
+    "pct": 20.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/36557/"
+   },
+   {
+    "name": "NEW ENGLISH TEA 早餐茶茶包",
+    "item_no": "229275",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/242602/"
+   },
+   {
+    "name": "KRONENBOURG 可倫堡1664白啤酒",
+    "item_no": "162401",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/267766/"
+   },
+   {
+    "name": "WDC 王德傳原葉研磨濾掛茶禮盒",
+    "item_no": "162449",
+    "orig": 689,
+    "off": 140,
+    "sale": 549,
+    "pct": 20.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/262655/"
+   },
+   {
+    "name": "BERNACHON 貝納頌曼特寧深焙咖啡",
+    "item_no": "162221",
+    "orig": 179,
+    "off": 40,
+    "sale": 139,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/265082/"
+   },
+   {
+    "name": "NESCAFE 雀巢金牌冰萃濾袋雙口味組",
+    "item_no": "332545",
+    "orig": 429,
+    "off": 130,
+    "sale": 299,
+    "pct": 30.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/241236/"
+   },
+   {
+    "name": "BARISTA 西雅圖冰拿鐵濃焦糖風味",
+    "item_no": "146963",
+    "orig": 449,
+    "off": 100,
+    "sale": 349,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/140540/"
+   },
+   {
+    "name": "NESCAFE 雀巢西西里風檸檬咖啡",
+    "item_no": "150636",
+    "orig": 449,
+    "off": 100,
+    "sale": 349,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/177386/"
+   },
+   {
+    "name": "GRANT’S 格蘭夏艷香橙威士忌風味酒",
+    "item_no": "143732",
+    "orig": 599,
+    "off": 160,
+    "sale": 439,
+    "pct": 26.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/130293/"
+   },
+   {
+    "name": "YAKULT 養樂多300活菌發酵乳",
+    "item_no": "183598",
+    "orig": 225,
+    "off": 46,
+    "sale": 179,
+    "pct": 20.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/234614/"
+   },
+   {
+    "name": "TEFAL 鈦金系列不沾刀具附刀套 3件組",
+    "item_no": "665347",
+    "orig": 689,
+    "off": 160,
+    "sale": 529,
+    "pct": 23.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/218843/"
+   },
+   {
+    "name": "TOTALLY BAMBOO 竹製砧板/點心盤 美國地圖造型",
+    "item_no": "159887",
+    "orig": 859,
+    "off": 360,
+    "sale": 499,
+    "pct": 41.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/253492/"
+   },
+   {
+    "name": "ROLLKITCHEN 不鏽鋼盆沙拉蔬果脫水器",
+    "item_no": "670475",
+    "orig": 499,
+    "off": 100,
+    "sale": 399,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/233505/"
+   },
+   {
+    "name": "DISNEY 迪士尼不鏽鋼水壺",
+    "item_no": "8528210",
+    "orig": 379,
+    "off": 80,
+    "sale": 299,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266554/"
+   },
+   {
+    "name": "LOCKNLOCK 彈蓋不鏽鋼保冷保溫杯 2件組",
+    "item_no": "678574",
+    "orig": 679,
+    "off": 140,
+    "sale": 539,
+    "pct": 20.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214901/"
+   },
+   {
+    "name": "AYNSLEY 彩繪花紋陶瓷馬克杯",
+    "item_no": "8527792",
+    "orig": 559,
+    "off": 160,
+    "sale": 399,
+    "pct": 28.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/271195/"
+   },
+   {
+    "name": "SIGNATURE 陶瓷萬用碗含蓋共12件",
+    "item_no": "228585",
+    "orig": 569,
+    "off": 120,
+    "sale": 449,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280020/"
+   },
+   {
+    "name": "RNOX 馬卡龍陶瓷餐盤 6件組",
+    "item_no": "8527827",
+    "orig": 539,
+    "off": 240,
+    "sale": 299,
+    "pct": 44.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/268973/"
+   },
+   {
+    "name": "RNOX 馬卡龍陶瓷飯碗6件組",
+    "item_no": "8527825",
+    "orig": 459,
+    "off": 100,
+    "sale": 359,
+    "pct": 21.8,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/264233/"
+   },
+   {
+    "name": "6吋彩繪圓形陶碗 6件組",
+    "item_no": "1901823",
+    "orig": 279,
+    "off": 80,
+    "sale": 199,
+    "pct": 28.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/259740/"
+   },
+   {
+    "name": "THERMOFLASK 不鏽鋼真空食物燜燒罐",
+    "item_no": "1759351",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/207055/"
+   },
+   {
+    "name": "OXO POP 按壓密封塑膠保鮮盒含蓋及湯匙10件組",
+    "item_no": "1901779",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280978/"
+   },
+   {
+    "name": "ALPINE MOUNTAIN GEAR 不鏽鋼咖啡杯壺組",
+    "item_no": "1906999",
+    "orig": 999,
+    "off": 500,
+    "sale": 499,
+    "pct": 50.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/239925/"
+   },
+   {
+    "name": "HENCKELS ARAGON 不鏽鋼蒸籠+單柄湯鍋含蓋3件組",
+    "item_no": "162380",
+    "orig": 1759,
+    "off": 360,
+    "sale": 1399,
+    "pct": 20.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281024/"
+   },
+   {
+    "name": "PYREX x MOOMIN 方形玻璃保鮮盒含蓋8件組",
+    "item_no": "170374",
+    "orig": 869,
+    "off": 180,
+    "sale": 689,
+    "pct": 20.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280264/"
+   },
+   {
+    "name": "PURELY ORGANIC 300織有機棉床包6件組 雙人尺寸",
+    "item_no": "1796241",
+    "orig": 1399,
+    "off": 320,
+    "sale": 1079,
+    "pct": 22.9,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/201767/"
+   },
+   {
+    "name": "HOYACASA 雙加素色床包枕套三件組",
+    "item_no": "162672",
+    "orig": 1199,
+    "off": 240,
+    "sale": 959,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280398/"
+   },
+   {
+    "name": "HOYACASA 雙人素色床包枕套三件組",
+    "item_no": "162669",
+    "orig": 1129,
+    "off": 230,
+    "sale": 899,
+    "pct": 20.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280273/"
+   },
+   {
+    "name": "MULTY HOME 門前腳踏墊",
+    "item_no": "1510146",
+    "orig": 429,
+    "off": 100,
+    "sale": 329,
+    "pct": 23.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/257070/"
+   },
+   {
+    "name": "CASUAL LIVING 絨毛長抱枕",
+    "item_no": "162283",
+    "orig": 629,
+    "off": 130,
+    "sale": 499,
+    "pct": 20.7,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/274817/"
+   },
+   {
+    "name": "KENSINGTON 長型地毯",
+    "item_no": "1901577",
+    "orig": 489,
+    "off": 100,
+    "sale": 389,
+    "pct": 20.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/276857/"
+   },
+   {
+    "name": "LED旋轉玻璃球聖誕擺飾2件組",
+    "item_no": "1851683",
+    "orig": 899,
+    "off": 250,
+    "sale": 649,
+    "pct": 27.8,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/270012/"
+   },
+   {
+    "name": "聖誕抗碎裝飾球80件組",
+    "item_no": "1929725",
+    "orig": 1129,
+    "off": 270,
+    "sale": 859,
+    "pct": 23.9,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/269976/"
+   },
+   {
+    "name": "24吋聖誕裝飾花圈",
+    "item_no": "1739949",
+    "orig": 899,
+    "off": 300,
+    "sale": 599,
+    "pct": 33.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/145353/"
+   },
+   {
+    "name": "4.5吋聖誕絨毛裝飾6件組",
+    "item_no": "1851470",
+    "orig": 429,
+    "off": 110,
+    "sale": 319,
+    "pct": 25.6,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/211771/"
+   },
+   {
+    "name": "4.5呎奇幻造型聖誕樹",
+    "item_no": "1929667",
+    "orig": 1699,
+    "off": 434,
+    "sale": 1265,
+    "pct": 25.5,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/270054/"
+   },
+   {
+    "name": "230公分LED聖誕樹附無線搖控器",
+    "item_no": "1739980",
+    "orig": 12499,
+    "off": 3200,
+    "sale": 9299,
+    "pct": 25.6,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/211735/"
+   },
+   {
+    "name": "聖誕節擺飾4件組",
+    "item_no": "1851634",
+    "orig": 999,
+    "off": 250,
+    "sale": 749,
+    "pct": 25.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/269979/"
+   },
+   {
+    "name": "10吋金屬雪人擺飾",
+    "item_no": "1851686",
+    "orig": 559,
+    "off": 140,
+    "sale": 419,
+    "pct": 25.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/270007/"
+   },
+   {
+    "name": "聖誕迎賓犬擺飾",
+    "item_no": "1851473",
+    "orig": 1475,
+    "off": 400,
+    "sale": 1075,
+    "pct": 27.1,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/211718/"
+   },
+   {
+    "name": "ANIMATED 聖誕玩偶音樂裝飾2件組",
+    "item_no": "693793",
+    "orig": 999,
+    "off": 400,
+    "sale": 599,
+    "pct": 40.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/271067/"
+   },
+   {
+    "name": "LED玻璃蠟燭5件組",
+    "item_no": "1929699",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/269936/"
+   },
+   {
+    "name": "137公分LED盆裝聖誕樹附無線搖控器",
+    "item_no": "1785046",
+    "orig": 3799,
+    "off": 930,
+    "sale": 2869,
+    "pct": 24.5,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/211758/"
+   },
+   {
+    "name": "16吋針織節慶裝飾2件組",
+    "item_no": "1929688",
+    "orig": 799,
+    "off": 210,
+    "sale": 589,
+    "pct": 26.3,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/270131/"
+   },
+   {
+    "name": "LED璀璨耶誕擺飾2件組",
+    "item_no": "1851592",
+    "orig": 859,
+    "off": 230,
+    "sale": 629,
+    "pct": 26.8,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/269998/"
+   },
+   {
+    "name": "雪色森林小鎮",
+    "item_no": "1851480",
+    "orig": 3899,
+    "off": 1000,
+    "sale": 2899,
+    "pct": 25.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/270030/"
+   },
+   {
+    "name": "KIRKLAND SIGNATURE 科克蘭耶穌誕生組",
+    "item_no": "1851698",
+    "orig": 3999,
+    "off": 1000,
+    "sale": 2999,
+    "pct": 25.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/269963/"
+   },
+   {
+    "name": "DISNEY Q版公主含造型配件",
+    "item_no": "1784991",
+    "orig": 749,
+    "off": 190,
+    "sale": 559,
+    "pct": 25.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214289/"
+   },
+   {
+    "name": "PLAY-DOH 培樂多早餐吧遊戲組",
+    "item_no": "8527319",
+    "orig": 779,
+    "off": 200,
+    "sale": 579,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/273008/"
+   },
+   {
+    "name": "MINI FORCE 超級戰警 審判泰坦",
+    "item_no": "164260",
+    "orig": 3799,
+    "off": 800,
+    "sale": 2999,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/272000/"
+   },
+   {
+    "name": "DISNEY DESSERT BAKING 百變甜點屋",
+    "item_no": "165221",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/279325/"
+   },
+   {
+    "name": "3M 兒童安全防撞地墊",
+    "item_no": "140907",
+    "orig": 1265,
+    "off": 266,
+    "sale": 999,
+    "pct": 21.0,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/73549/"
+   },
+   {
+    "name": "DISNEY WINNIE THE POOH 卡通拼圖 20入",
+    "item_no": "8527601",
+    "orig": 679,
+    "off": 166,
+    "sale": 513,
+    "pct": 24.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/279934/"
+   },
+   {
+    "name": "LEGO FRIENDS 42701 無尾熊保育中心",
+    "item_no": "160557",
+    "orig": 1665,
+    "off": 366,
+    "sale": 1299,
+    "pct": 22.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/254599/"
+   },
+   {
+    "name": "MAMY POKO 滿意寶寶 寶可夢晚安褲 男孩L號 男孩XL-XXL 女孩L號 女孩XL-XXL",
+    "item_no": "153638",
+    "orig": 1245,
+    "off": 256,
+    "sale": 989,
+    "pct": 20.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/222356/"
+   },
+   {
+    "name": "EASTPOINT 大型骰子組",
+    "item_no": "1872245",
+    "orig": 699,
+    "off": 200,
+    "sale": 499,
+    "pct": 28.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/260857/"
+   },
+   {
+    "name": "LAYER ZERO 男保暖衣兩件組",
+    "item_no": "1307818",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/273546/"
+   },
+   {
+    "name": "TRIMFIT 童襪12入",
+    "item_no": "1998237",
+    "orig": 459,
+    "off": 100,
+    "sale": 359,
+    "pct": 21.8,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/270330/"
+   },
+   {
+    "name": "BUFFALO 男內褲五入組",
+    "item_no": "155495",
+    "orig": 725,
+    "off": 226,
+    "sale": 499,
+    "pct": 31.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/257574/"
+   },
+   {
+    "name": "LAYER ZERO 女長袖蓄熱衣兩件組",
+    "item_no": "160490",
+    "orig": 559,
+    "off": 120,
+    "sale": 439,
+    "pct": 21.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/271555/"
+   },
+   {
+    "name": "LUCKY BRAND 女長袖睡衣兩件套組",
+    "item_no": "701260",
+    "orig": 539,
+    "off": 120,
+    "sale": 419,
+    "pct": 22.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/280003/"
+   },
+   {
+    "name": "GUNZE 女無鋼圈內衣",
+    "item_no": "141264",
+    "orig": 749,
+    "off": 160,
+    "sale": 589,
+    "pct": 21.4,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/94665/"
+   },
+   {
+    "name": "BEARPAW 女中筒襪六入組",
+    "item_no": "1908122",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/274472/"
+   },
+   {
+    "name": "HALSTON 女保暖褲襪兩入組",
+    "item_no": "1925490",
+    "orig": 599,
+    "off": 130,
+    "sale": 469,
+    "pct": 21.7,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/272672/"
+   },
+   {
+    "name": "JEZEBEL 女無鋼圈內衣兩入組",
+    "item_no": "2008497",
+    "orig": 699,
+    "off": 150,
+    "sale": 549,
+    "pct": 21.5,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/266894/"
+   },
+   {
+    "name": "32 DEGREES 女蓄熱褲兩件組",
+    "item_no": "1307668",
+    "orig": 499,
+    "off": 110,
+    "sale": 389,
+    "pct": 22.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/269864/"
+   },
+   {
+    "name": "32 DEGREES 男保暖褲兩件組",
+    "item_no": "1307819",
+    "orig": 579,
+    "off": 130,
+    "sale": 449,
+    "pct": 22.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280116/"
+   },
+   {
+    "name": "PUMA 男機能型保暖底層衣褲套組",
+    "item_no": "1930280",
+    "orig": 769,
+    "off": 170,
+    "sale": 599,
+    "pct": 22.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/277423/"
+   },
+   {
+    "name": "MACK WELDON 男內褲四入組",
+    "item_no": "2039400",
+    "orig": 699,
+    "off": 140,
+    "sale": 559,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/279579/"
+   },
+   {
+    "name": "OHSUNNY 兒童防曬外套",
+    "item_no": "160709",
+    "orig": 789,
+    "off": 390,
+    "sale": 399,
+    "pct": 49.4,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/256025/"
+   },
+   {
+    "name": "HEAD 防潑水可觸屏手套 黑色/灰色",
+    "item_no": "1601703",
+    "orig": 549,
+    "off": 190,
+    "sale": 359,
+    "pct": 34.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/45168/"
+   },
+   {
+    "name": "HEAD 女用可觸屏運動保暖手套",
+    "item_no": "1601706",
+    "orig": 439,
+    "off": 170,
+    "sale": 269,
+    "pct": 38.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/45172/"
+   },
+   {
+    "name": "HEAD 可觸屏運動保暖手套",
+    "item_no": "1601707",
+    "orig": 489,
+    "off": 170,
+    "sale": 319,
+    "pct": 34.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/45170/"
+   },
+   {
+    "name": "HAVAIANAS 男夾腳拖鞋",
+    "item_no": "1763737",
+    "orig": 549,
+    "off": 150,
+    "sale": 399,
+    "pct": 27.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/263536/"
+   },
+   {
+    "name": "CALVIN KLEIN 男刷毛襯衫外套",
+    "item_no": "2010526",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/277462/"
+   },
+   {
+    "name": "RVCA 男長袖上衣",
+    "item_no": "159503",
+    "orig": 469,
+    "off": 120,
+    "sale": 349,
+    "pct": 25.6,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/280425/"
+   },
+   {
+    "name": "ADIDAS 男刷毛長袖連帽上衣",
+    "item_no": "2013684",
+    "orig": 735,
+    "off": 150,
+    "sale": 585,
+    "pct": 20.4,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/275558/"
+   },
+   {
+    "name": "KIRKLAND SIGNATURE 科克蘭燈芯絨男長褲",
+    "item_no": "7771441",
+    "orig": 559,
+    "off": 120,
+    "sale": 439,
+    "pct": 21.5,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/272128/"
+   },
+   {
+    "name": "SKECHERS 男長袖毛圈布上衣",
+    "item_no": "8526953",
+    "orig": 679,
+    "off": 140,
+    "sale": 539,
+    "pct": 20.6,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/272717/"
+   },
+   {
+    "name": "SKECHERS 男三合一刷毛外套",
+    "item_no": "8526954",
+    "orig": 1599,
+    "off": 320,
+    "sale": 1279,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/277465/"
+   },
+   {
+    "name": "TOMMY HILFIGER 男圓領毛衣",
+    "item_no": "2010516",
+    "orig": 949,
+    "off": 200,
+    "sale": 749,
+    "pct": 21.1,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/267873/"
+   },
+   {
+    "name": "JEEP 男短袖涼感POLO衫",
+    "item_no": "147310",
+    "orig": 465,
+    "off": 100,
+    "sale": 365,
+    "pct": 21.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/197448/"
+   },
+   {
+    "name": "ADIDAS 男刷毛長褲",
+    "item_no": "2012022",
+    "orig": 699,
+    "off": 140,
+    "sale": 559,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/273833/"
+   },
+   {
+    "name": "KIRKLAND SIGNATURE 科克蘭男短袖POLO衫",
+    "item_no": "7771540",
+    "orig": 495,
+    "off": 100,
+    "sale": 395,
+    "pct": 20.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/254340/"
+   },
+   {
+    "name": "ELLESSE 男短上衣",
+    "item_no": "1846550",
+    "orig": 395,
+    "off": 96,
+    "sale": 299,
+    "pct": 24.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/262776/"
+   },
+   {
+    "name": "UNITED COLORS OF BENETTON 男短袖POLO衫",
+    "item_no": "152245",
+    "orig": 465,
+    "off": 100,
+    "sale": 365,
+    "pct": 21.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/260313/"
+   },
+   {
+    "name": "PUMA 男短袖POLO衫",
+    "item_no": "1969313",
+    "orig": 445,
+    "off": 90,
+    "sale": 355,
+    "pct": 20.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/254906/"
+   },
+   {
+    "name": "BANANA REPUBLIC 男五口袋長褲",
+    "item_no": "2013907",
+    "orig": 799,
+    "off": 200,
+    "sale": 599,
+    "pct": 25.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/279663/"
+   },
+   {
+    "name": "MATTY M 女燈芯絨中長裙",
+    "item_no": "2010467",
+    "orig": 799,
+    "off": 160,
+    "sale": 639,
+    "pct": 20.0,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/272117/"
+   },
+   {
+    "name": "JEZEBEL 女連身洋裝",
+    "item_no": "1912121",
+    "orig": 445,
+    "off": 200,
+    "sale": 245,
+    "pct": 44.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/252159/"
+   },
+   {
+    "name": "KIRKLAND SIGNATURE 科克蘭男連帽上衣",
+    "item_no": "7771466",
+    "orig": 549,
+    "off": 110,
+    "sale": 439,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/271622/"
+   },
+   {
+    "name": "ENGLISH LAUNDRY 男休閒卡其長褲",
+    "item_no": "156167",
+    "orig": 699,
+    "off": 200,
+    "sale": 499,
+    "pct": 28.6,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/266180/"
+   },
+   {
+    "name": "UCLA 男刷毛長袖上衣",
+    "item_no": "677946",
+    "orig": 679,
+    "off": 140,
+    "sale": 539,
+    "pct": 20.6,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/276469/"
+   },
+   {
+    "name": "CALVIN KLEIN 男修身直筒牛仔褲",
+    "item_no": "2010498",
+    "orig": 1099,
+    "off": 230,
+    "sale": 869,
+    "pct": 20.9,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/265156/"
+   },
+   {
+    "name": "UCLA 女圓領長袖上衣",
+    "item_no": "1956413",
+    "orig": 699,
+    "off": 150,
+    "sale": 549,
+    "pct": 21.5,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/262784/"
+   },
+   {
+    "name": "HILARY RADLEY 女寬褲",
+    "item_no": "2010437",
+    "orig": 599,
+    "off": 130,
+    "sale": 469,
+    "pct": 21.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/276045/"
+   },
+   {
+    "name": "WEATHERPROOF VINTAGE 女圓領喀什米爾毛衣",
+    "item_no": "2011489",
+    "orig": 1799,
+    "off": 370,
+    "sale": 1429,
+    "pct": 20.6,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/269907/"
+   },
+   {
+    "name": "BANANA REPUBLIC 女圓領鈕扣開襟衫",
+    "item_no": "2010222",
+    "orig": 599,
+    "off": 130,
+    "sale": 469,
+    "pct": 21.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/270491/"
+   },
+   {
+    "name": "BRUCH FINCH 女長袖POLO衫",
+    "item_no": "8527265",
+    "orig": 1189,
+    "off": 250,
+    "sale": 939,
+    "pct": 21.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/265870/"
+   },
+   {
+    "name": "ADVENT 女休閒修身褲",
+    "item_no": "156458",
+    "orig": 549,
+    "off": 120,
+    "sale": 429,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/263861/"
+   },
+   {
+    "name": "SCOTCH＆SODA 女V領開襟衫",
+    "item_no": "2010439",
+    "orig": 699,
+    "off": 150,
+    "sale": 549,
+    "pct": 21.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/271606/"
+   },
+   {
+    "name": "WEATHERPROOF 女荷葉領開襟衫",
+    "item_no": "1956383",
+    "orig": 689,
+    "off": 150,
+    "sale": 539,
+    "pct": 21.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/263012/"
+   },
+   {
+    "name": "DKNY 女休閒寬褲",
+    "item_no": "158774",
+    "orig": 799,
+    "off": 170,
+    "sale": 629,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/272701/"
+   },
+   {
+    "name": "NEW BALANCE 女連帽外套",
+    "item_no": "1846397",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/260250/"
+   },
+   {
+    "name": "LEVI’S 女經典單寧直筒褲",
+    "item_no": "157882",
+    "orig": 1129,
+    "off": 230,
+    "sale": 899,
+    "pct": 20.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/258425/"
+   },
+   {
+    "name": "TOMMY HILFIGER 女短袖POLO衫",
+    "item_no": "156544",
+    "orig": 799,
+    "off": 170,
+    "sale": 629,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/269891/"
+   },
+   {
+    "name": "TEDDI ROSE 女休閒長褲",
+    "item_no": "2009094",
+    "orig": 599,
+    "off": 130,
+    "sale": 469,
+    "pct": 21.7,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/261232/"
+   },
+   {
+    "name": "SCOTCH＆SODA 女牛仔外套",
+    "item_no": "158489",
+    "orig": 799,
+    "off": 170,
+    "sale": 629,
+    "pct": 21.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/263027/"
+   },
+   {
+    "name": "LEVI’S 女圓領長袖上衣",
+    "item_no": "158181",
+    "orig": 699,
+    "off": 140,
+    "sale": 559,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/261826/"
+   },
+   {
+    "name": "DKNY 女圓領LOGO長袖上衣",
+    "item_no": "2010465",
+    "orig": 799,
+    "off": 170,
+    "sale": 629,
+    "pct": 21.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/264363/"
+   },
+   {
+    "name": "JACHS GIRLFRIEND 女匹馬棉圓領長袖上衣",
+    "item_no": "1956419",
+    "orig": 459,
+    "off": 100,
+    "sale": 359,
+    "pct": 21.8,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/263531/"
+   },
+   {
+    "name": "CALVIN KLEIN 女短袖睡衣套組",
+    "item_no": "156476",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/260920/"
+   },
+   {
+    "name": "JACHS 女亞麻休閒襯衫",
+    "item_no": "1956420",
+    "orig": 529,
+    "off": 130,
+    "sale": 399,
+    "pct": 24.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/261226/"
+   },
+   {
+    "name": "CODES COMBINE 韓版女綁帶寬褲",
+    "item_no": "1956404",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/259900/"
+   },
+   {
+    "name": "32 DEGREES 男輕量羽絨外套",
+    "item_no": "2010523",
+    "orig": 1699,
+    "off": 340,
+    "sale": 1359,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/279683/"
+   },
+   {
+    "name": "PALLADIUM 女鯊齒鞋",
+    "item_no": "156947",
+    "orig": 2799,
+    "off": 600,
+    "sale": 2199,
+    "pct": 21.4,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/246510/"
+   },
+   {
+    "name": "ADIDAS TERREX 男戶外涼鞋",
+    "item_no": "154890",
+    "orig": 539,
+    "off": 150,
+    "sale": 389,
+    "pct": 27.8,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/251062/"
+   },
+   {
+    "name": "ADIDAS 女戶外涼鞋",
+    "item_no": "154891",
+    "orig": 539,
+    "off": 150,
+    "sale": 389,
+    "pct": 27.8,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/252128/"
+   },
+   {
+    "name": "BERKEMANN 女休閒運動鞋",
+    "item_no": "1846415",
+    "orig": 4999,
+    "off": 1300,
+    "sale": 3699,
+    "pct": 26.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/251323/"
+   },
+   {
+    "name": "WEATHERPROOF 男連帽防風外套",
+    "item_no": "1311004",
+    "orig": 1199,
+    "off": 240,
+    "sale": 959,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/47340/"
+   },
+   {
+    "name": "32 DEGREES 兒童輕量連帽羽絨外套",
+    "item_no": "1912123",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/213414/"
+   },
+   {
+    "name": "32 DEGREES 兒童羽絨背心",
+    "item_no": "159699",
+    "orig": 699,
+    "off": 150,
+    "sale": 549,
+    "pct": 21.5,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/269106/"
+   },
+   {
+    "name": "ADVENT 女雙面穿外套",
+    "item_no": "2010489",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/277792/"
+   },
+   {
+    "name": "NEXXUS 礦物純淨蓬鬆洗髮精",
+    "item_no": "159357",
+    "orig": 569,
+    "off": 150,
+    "sale": 419,
+    "pct": 26.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/263036/"
+   },
+   {
+    "name": "PANTENE 潘婷3分鐘奇蹟護髮精華素",
+    "item_no": "259620",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280891/"
+   },
+   {
+    "name": "GILLETTE 吉列極光賽車系列刮鬍刀組",
+    "item_no": "246137",
+    "orig": 1339,
+    "off": 420,
+    "sale": 919,
+    "pct": 31.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280394/"
+   },
+   {
+    "name": "SOFY 蘇菲彈力貼身超薄量少型17.5公分",
+    "item_no": "152952",
+    "orig": 549,
+    "off": 130,
+    "sale": 419,
+    "pct": 23.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/220075/"
+   },
+   {
+    "name": "SOFY 蘇菲草本抑菌超薄潔翼日用 23公分",
+    "item_no": "160827",
+    "orig": 559,
+    "off": 130,
+    "sale": 429,
+    "pct": 23.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280990/"
+   },
+   {
+    "name": "SOFY 蘇菲輕薄貼合衛生棉 30公分",
+    "item_no": "160910",
+    "orig": 689,
+    "off": 150,
+    "sale": 539,
+    "pct": 21.8,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/278772/"
+   },
+   {
+    "name": "CERAVE 適樂膚長效潤澤修護霜",
+    "item_no": "147055",
+    "orig": 1199,
+    "off": 260,
+    "sale": 939,
+    "pct": 21.7,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/157906/"
+   },
+   {
+    "name": "NEXXUS 礦物純淨蓬鬆護髮乳",
+    "item_no": "159911",
+    "orig": 569,
+    "off": 150,
+    "sale": 419,
+    "pct": 26.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/262723/"
+   },
+   {
+    "name": "MEGRHYTHM 美舒律蒸氣眼罩舒緩氛享組",
+    "item_no": "146985",
+    "orig": 685,
+    "off": 166,
+    "sale": 519,
+    "pct": 24.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/154522/"
+   },
+   {
+    "name": "KAO 花王泡澡錠",
+    "item_no": "144451",
+    "orig": 599,
+    "off": 200,
+    "sale": 399,
+    "pct": 33.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/142326/"
+   },
+   {
+    "name": "GUM 牙周護理牙膏",
+    "item_no": "344212",
+    "orig": 569,
+    "off": 120,
+    "sale": 449,
+    "pct": 21.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281003/"
+   },
+   {
+    "name": "CETAPHIL 舒特膚HA玻尿酸精華露",
+    "item_no": "139821",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/99932/"
+   },
+   {
+    "name": "CETAPHIL 舒特膚極效修復乳",
+    "item_no": "156536",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/257547/"
+   },
+   {
+    "name": "PHILIPS 飛利浦悅采LED化妝鏡 66254",
+    "item_no": "163416",
+    "orig": 1269,
+    "off": 270,
+    "sale": 999,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/277110/"
+   },
+   {
+    "name": "JAMIESON 維生素C+D咀嚼錠",
+    "item_no": "223351",
+    "orig": 869,
+    "off": 270,
+    "sale": 599,
+    "pct": 31.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/248054/"
+   },
+   {
+    "name": "OZI CHOICE A2牛奶鈣片咀嚼錠",
+    "item_no": "505050",
+    "orig": 749,
+    "off": 230,
+    "sale": 519,
+    "pct": 30.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/156395/"
+   },
+   {
+    "name": "WEIDER 威德一日補給+",
+    "item_no": "217618",
+    "orig": 959,
+    "off": 200,
+    "sale": 759,
+    "pct": 20.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/38826/"
+   },
+   {
+    "name": "ORGANIKA 苦瓜螫合鉻膠囊",
+    "item_no": "332524",
+    "orig": 1099,
+    "off": 330,
+    "sale": 769,
+    "pct": 30.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/271070/"
+   },
+   {
+    "name": "RELAX 舒活芝麻萃取軟膠囊",
+    "item_no": "135682",
+    "orig": 849,
+    "off": 260,
+    "sale": 589,
+    "pct": 30.6,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/38796/"
+   },
+   {
+    "name": "WEBBER WN蛋殼膜膠囊",
+    "item_no": "152575",
+    "orig": 1199,
+    "off": 360,
+    "sale": 839,
+    "pct": 30.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/248058/"
+   },
+   {
+    "name": "ORGANIKA 山桑子萃取膠囊",
+    "item_no": "147174",
+    "orig": 849,
+    "off": 260,
+    "sale": 589,
+    "pct": 30.6,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/251786/"
+   },
+   {
+    "name": "DUOLAC 兒童益生菌咀嚼錠",
+    "item_no": "141143",
+    "orig": 899,
+    "off": 270,
+    "sale": 629,
+    "pct": 30.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/139580/"
+   },
+   {
+    "name": "K＆H 寵物架高涼床",
+    "item_no": "937520",
+    "orig": 659,
+    "off": 134,
+    "sale": 525,
+    "pct": 20.3,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/266516/"
+   },
+   {
+    "name": "CHEVRON SUPERME SN 5W-40 EURO 全合成機油",
+    "item_no": "1034335",
+    "orig": 1599,
+    "off": 400,
+    "sale": 1199,
+    "pct": 25.0,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/49832/"
+   },
+   {
+    "name": "L’ORIGINAL 宇鈦銀經典車香禮盒",
+    "item_no": "164294",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/279347/"
+   },
+   {
+    "name": "FARCENT 去味大師車用備長炭消臭易",
+    "item_no": "131052",
+    "orig": 329,
+    "off": 84,
+    "sale": 245,
+    "pct": 25.5,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/49934/"
+   },
+   {
+    "name": "SOFT99 爆撥水噴槍鍍膜劑",
+    "item_no": "163148",
+    "orig": 879,
+    "off": 224,
+    "sale": 655,
+    "pct": 25.5,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/277384/"
+   },
+   {
+    "name": "FANTTIK X200 無線四合一真空吸塵器",
+    "item_no": "1825869",
+    "orig": 1599,
+    "off": 350,
+    "sale": 1249,
+    "pct": 21.9,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/255781/"
+   },
+   {
+    "name": "BOSCH 博世12V鋰電震動電鑽附鑽頭",
+    "item_no": "138535",
+    "orig": 4179,
+    "off": 900,
+    "sale": 3279,
+    "pct": 21.5,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/49679/"
+   },
+   {
+    "name": "MAXSTAR 太星電工速噴滅水基型滅火劑兩入",
+    "item_no": "135059",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/281037/"
+   },
+   {
+    "name": "KC 多功能充電式工具燈 3500流明",
+    "item_no": "2015637",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/278046/"
+   },
+   {
+    "name": "SKECHERS 人體工學腰靠坐墊套組",
+    "item_no": "163512",
+    "orig": 979,
+    "off": 200,
+    "sale": 779,
+    "pct": 20.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/278704/"
+   },
+   {
+    "name": "GRANTCLASSIC 八力架機車手機架含定位倉",
+    "item_no": "163085",
+    "orig": 899,
+    "off": 230,
+    "sale": 669,
+    "pct": 25.6,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/279517/"
+   },
+   {
+    "name": "ORANGE 胎壓監測系統 P520",
+    "item_no": "163090",
+    "orig": 3749,
+    "off": 950,
+    "sale": 2799,
+    "pct": 25.3,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/280367/"
+   },
+   {
+    "name": "WILDLAND 速開帳篷",
+    "item_no": "1872089",
+    "orig": 985,
+    "off": 500,
+    "sale": 485,
+    "pct": 50.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/241760/"
+   },
+   {
+    "name": "SUNNYFEEL 山扉可調節露營椅",
+    "item_no": "8527298",
+    "orig": 679,
+    "off": 280,
+    "sale": 399,
+    "pct": 41.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/257522/"
+   },
+   {
+    "name": "IGLOO 18.9公升保冷桶",
+    "item_no": "1872201",
+    "orig": 1659,
+    "off": 860,
+    "sale": 799,
+    "pct": 51.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/254270/"
+   },
+   {
+    "name": "LEGO 保溫保冷袋",
+    "item_no": "159727",
+    "orig": 639,
+    "off": 140,
+    "sale": 499,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/252928/"
+   },
+   {
+    "name": "IRIS OHYAMA 全罩式水管車15公尺",
+    "item_no": "242916",
+    "orig": 999,
+    "off": 224,
+    "sale": 775,
+    "pct": 22.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/240871/"
+   },
+   {
+    "name": "KIRKLAND SIGNATURE 科克蘭高爾夫鐵桿七件組",
+    "item_no": "1740556",
+    "orig": 18899,
+    "off": 6900,
+    "sale": 11999,
+    "pct": 36.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/136999/"
+   },
+   {
+    "name": "MIZUNO RB556 高爾夫二層球24顆",
+    "item_no": "151178",
+    "orig": 889,
+    "off": 240,
+    "sale": 649,
+    "pct": 27.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/217207/"
+   },
+   {
+    "name": "FREETOWN 成人自行車安全頭盔",
+    "item_no": "152289",
+    "orig": 1089,
+    "off": 250,
+    "sale": 839,
+    "pct": 23.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/219322/"
+   },
+   {
+    "name": "TOMMY BAHAMA 7.5呎海灘遮陽傘",
+    "item_no": "1819570",
+    "orig": 595,
+    "off": 300,
+    "sale": 295,
+    "pct": 50.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/177490/"
+   },
+   {
+    "name": "TOMMY BAHAMA 可調式海灘椅",
+    "item_no": "1819490",
+    "orig": 695,
+    "off": 350,
+    "sale": 345,
+    "pct": 50.4,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/241772/"
+   }
+  ],
+  "2026-11-24": [
+   {
+    "name": "PANASONIC 國際牌變頻除濕機18公升",
+    "item_no": "164153",
+    "orig": 16499,
+    "off": 1750,
+    "sale": 14749,
+    "pct": 10.6,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/281934/"
+   },
+   {
+    "name": "ELECTROLUX 伊萊克斯微波爐 20公升 EMM20K26B",
+    "item_no": "162973",
+    "orig": 2189,
+    "off": 650,
+    "sale": 1539,
+    "pct": 29.7,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/281928/"
+   },
+   {
+    "name": "ORAL-B 歐樂B 微震科技電動牙刷 IO 3",
+    "item_no": "161458",
+    "orig": 5599,
+    "off": 1170,
+    "sale": 4429,
+    "pct": 20.9,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280951/"
+   },
+   {
+    "name": "OSRAM 歐司朗晶燦搖控吸頂燈",
+    "item_no": "155091",
+    "orig": 2699,
+    "off": 750,
+    "sale": 1949,
+    "pct": 27.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/221472/"
+   },
+   {
+    "name": "INFINITY X1 充電感應式櫥櫃燈3入",
+    "item_no": "1938108",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/271435/"
+   },
+   {
+    "name": "PHILIPS 飛利浦調光調色吸頂燈",
+    "item_no": "147349",
+    "orig": 6599,
+    "off": 1700,
+    "sale": 4899,
+    "pct": 25.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/154516/"
+   },
+   {
+    "name": "MAXSTAR PD45W 萬國高速旅充轉接座兩入裝",
+    "item_no": "162180",
+    "orig": 1199,
+    "off": 250,
+    "sale": 949,
+    "pct": 20.9,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/264323/"
+   },
+   {
+    "name": "INFINITY X1 可充電手電筒10000流明",
+    "item_no": "1938087",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/276866/"
+   },
+   {
+    "name": "ELECTROLUX 伊萊克斯集塵無線吸塵器 EFP92715SW",
+    "item_no": "163009",
+    "orig": 16989,
+    "off": 5250,
+    "sale": 11739,
+    "pct": 30.9,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/280931/"
+   },
+   {
+    "name": "RECOLTE 電動食物處理機(有線版)",
+    "item_no": "162967",
+    "orig": 1479,
+    "off": 310,
+    "sale": 1169,
+    "pct": 21.0,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/281903/"
+   },
+   {
+    "name": "CUISINART 美膳雅17公升氣炸烤箱 CTOA-130PC3TW",
+    "item_no": "136546",
+    "orig": 8199,
+    "off": 2200,
+    "sale": 5999,
+    "pct": 26.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/47952/"
+   },
+   {
+    "name": "ILLY 電動奶泡機 F280G",
+    "item_no": "162968",
+    "orig": 2899,
+    "off": 600,
+    "sale": 2299,
+    "pct": 20.7,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280964/"
+   },
+   {
+    "name": "DELONGHI 迪朗奇全自動義式咖啡機",
+    "item_no": "164069",
+    "orig": 27899,
+    "off": 7000,
+    "sale": 20899,
+    "pct": 25.1,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280447/"
+   },
+   {
+    "name": "ELECTROLUX 11/7KG蒸氣滾筒洗脫烘衣機 EWW1123P5WC",
+    "item_no": "151339",
+    "orig": 24999,
+    "off": 6000,
+    "sale": 18999,
+    "pct": 24.0,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/183171/"
+   },
+   {
+    "name": "BOSCH 60公分獨立式洗碗機 SMS4ITW00X",
+    "item_no": "143549",
+    "orig": 33999,
+    "off": 7140,
+    "sale": 26859,
+    "pct": 21.0,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/115550/"
+   },
+   {
+    "name": "WHIRLPOOL 610公升對開冰箱",
+    "item_no": "162421",
+    "orig": 57799,
+    "off": 12800,
+    "sale": 44999,
+    "pct": 22.1,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/263082/"
+   },
+   {
+    "name": "LG WIFI 蒸氣電子衣櫥 E523IR",
+    "item_no": "138915",
+    "orig": 37799,
+    "off": 8000,
+    "sale": 29799,
+    "pct": 21.2,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/48404/"
+   },
+   {
+    "name": "LOOPLOOP 多角度調整式電視壁掛架 適用40~90吋螢幕",
+    "item_no": "156942",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/237585/"
+   },
+   {
+    "name": "BOSE SOLO電視音響II",
+    "item_no": "3062725",
+    "orig": 7999,
+    "off": 2000,
+    "sale": 5999,
+    "pct": 25.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/132054/"
+   },
+   {
+    "name": "BAYSIDE FURNISHINGS 紅外線電暖爐",
+    "item_no": "1782972",
+    "orig": 4699,
+    "off": 1100,
+    "sale": 3599,
+    "pct": 23.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/152849/"
+   },
+   {
+    "name": "TEFAL 特福隨行果汁機2入組",
+    "item_no": "156532",
+    "orig": 2499,
+    "off": 520,
+    "sale": 1979,
+    "pct": 20.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/220855/"
+   },
+   {
+    "name": "SWAAN 4K NVR無線攝影機",
+    "item_no": "145710",
+    "orig": 14999,
+    "off": 4600,
+    "sale": 10399,
+    "pct": 30.7,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/153324/"
+   },
+   {
+    "name": "SENNHEISER 真無線半開放式耳機 OTW1",
+    "item_no": "156155",
+    "orig": 3699,
+    "off": 1300,
+    "sale": 2399,
+    "pct": 35.1,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/235342/"
+   },
+   {
+    "name": "MONOCOZZI 手機殼含保護貼IPHONE 17 / 18 PRO/PRO MAX",
+    "item_no": "162942",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/268299/"
+   },
+   {
+    "name": "ROG 無線藍牙耳機",
+    "item_no": "163533",
+    "orig": 4899,
+    "off": 1000,
+    "sale": 3899,
+    "pct": 20.4,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281859/"
+   },
+   {
+    "name": "CLEVERMADE 摺疊購物車",
+    "item_no": "2796150",
+    "orig": 1155,
+    "off": 256,
+    "sale": 899,
+    "pct": 22.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/237392/"
+   },
+   {
+    "name": "LIFANT 雙層金屬抽屜式置物籃架",
+    "item_no": "689965",
+    "orig": 799,
+    "off": 160,
+    "sale": 639,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/278430/"
+   },
+   {
+    "name": "IMABARI TOWEL JAPAN 日本今治純棉毛巾三入組",
+    "item_no": "126387",
+    "orig": 465,
+    "off": 140,
+    "sale": 325,
+    "pct": 30.1,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/42463/"
+   },
+   {
+    "name": "COCODOR 旋轉燭罩+大豆蠟燭X4",
+    "item_no": "163201",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280971/"
+   },
+   {
+    "name": "LEGO 積木造型後背包",
+    "item_no": "157243",
+    "orig": 1199,
+    "off": 500,
+    "sale": 699,
+    "pct": 41.7,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/235702/"
+   },
+   {
+    "name": "BEURER 博依長效型電熱墊 TS26XXL",
+    "item_no": "592906",
+    "orig": 2799,
+    "off": 610,
+    "sale": 2189,
+    "pct": 21.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/210086/"
+   },
+   {
+    "name": "ARIEL 極緻雙效洗衣精補充包",
+    "item_no": "417455",
+    "orig": 899,
+    "off": 210,
+    "sale": 689,
+    "pct": 23.4,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/240023/"
+   },
+   {
+    "name": "ESSENTIAL SPA 浴室浴簾地墊4件組",
+    "item_no": "1796218",
+    "orig": 695,
+    "off": 300,
+    "sale": 395,
+    "pct": 43.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/276670/"
+   },
+   {
+    "name": "MONBANA 巧克力法蘭酥",
+    "item_no": "136250",
+    "orig": 399,
+    "off": 100,
+    "sale": 299,
+    "pct": 25.1,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/30957/"
+   },
+   {
+    "name": "DORITOS 多力多滋迷你脆星級小吃箱",
+    "item_no": "237556",
+    "orig": 329,
+    "off": 70,
+    "sale": 259,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/241343/"
+   },
+   {
+    "name": "I-MEI 義美QQ糖巧克球",
+    "item_no": "665558",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/97151/"
+   },
+   {
+    "name": "DAH TIEN 大田海洋鱈魚黑芝麻夾心絲",
+    "item_no": "231059",
+    "orig": 295,
+    "off": 70,
+    "sale": 225,
+    "pct": 23.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/30289/"
+   },
+   {
+    "name": "AUNT STELLA 詩特莉台茶精選餅乾組",
+    "item_no": "251754",
+    "orig": 369,
+    "off": 74,
+    "sale": 295,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/228725/"
+   },
+   {
+    "name": "熟凍松葉蟹拼盤",
+    "item_no": "415653",
+    "orig": 1699,
+    "off": 500,
+    "sale": 1199,
+    "pct": 29.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/265440/"
+   },
+   {
+    "name": "HLY 新來源嚴選黃金泡菜",
+    "item_no": "1123349",
+    "orig": 349,
+    "off": 70,
+    "sale": 279,
+    "pct": 20.1,
+    "cat": "珠宝金飾",
+    "url": "https://www.daybuy.tw/costco/33706/"
+   },
+   {
+    "name": "醃漬蜜汁五花燒肉片",
+    "item_no": "164836",
+    "orig": 355,
+    "off": 70,
+    "sale": 285,
+    "pct": 19.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/276407/"
+   },
+   {
+    "name": "JINBO 貓山王海鹽榴槤冰淇淋",
+    "item_no": "144661",
+    "orig": 679,
+    "off": 150,
+    "sale": 529,
+    "pct": 22.1,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/115900/"
+   },
+   {
+    "name": "NESTLE 雀巢美祿牛奶流心雪糕",
+    "item_no": "351256",
+    "orig": 339,
+    "off": 100,
+    "sale": 239,
+    "pct": 29.5,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/245805/"
+   },
+   {
+    "name": "STARBUCKS 早餐綜合咖啡豆",
+    "item_no": "614575",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/36823/"
+   },
+   {
+    "name": "O.S.F 2-IN-1 老舊金山拿鐵二合一",
+    "item_no": "294541",
+    "orig": 769,
+    "off": 160,
+    "sale": 609,
+    "pct": 20.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/36557/"
+   },
+   {
+    "name": "NEW ENGLISH TEA 早餐茶茶包",
+    "item_no": "229275",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/242602/"
+   },
+   {
+    "name": "KRONENBOURG 可倫堡1664白啤酒",
+    "item_no": "162401",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/267766/"
+   },
+   {
+    "name": "IRIS OHYAMA 富士山檸檬風味強氣泡水 環保無標纖款",
+    "item_no": "150350",
+    "orig": 369,
+    "off": 74,
+    "sale": 295,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/188386/"
+   },
+   {
+    "name": "NESCAFE 雀巢金牌冰萃濾袋雙口味組",
+    "item_no": "332545",
+    "orig": 429,
+    "off": 130,
+    "sale": 299,
+    "pct": 30.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/241236/"
+   },
+   {
+    "name": "BARISTA 西雅圖冰拿鐵濃焦糖風味",
+    "item_no": "146963",
+    "orig": 449,
+    "off": 100,
+    "sale": 349,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/140540/"
+   },
+   {
+    "name": "NESCAFE 雀巢西西里風檸檬咖啡",
+    "item_no": "150636",
+    "orig": 449,
+    "off": 100,
+    "sale": 349,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/177386/"
+   },
+   {
+    "name": "GRANT’S 格蘭夏艷香橙威士忌風味酒",
+    "item_no": "143732",
+    "orig": 599,
+    "off": 160,
+    "sale": 439,
+    "pct": 26.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/130293/"
+   },
+   {
+    "name": "CAFFITALY 咖啡膠囊組100顆 適用NESPRESSO咖啡機",
+    "item_no": "139643",
+    "orig": 1169,
+    "off": 260,
+    "sale": 909,
+    "pct": 22.2,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/55790/"
+   },
+   {
+    "name": "BERNACHON 貝納頌曼特寧深焙咖啡",
+    "item_no": "162221",
+    "orig": 179,
+    "off": 40,
+    "sale": 139,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/265082/"
+   },
+   {
+    "name": "ZOJIRUSHI 象印不鏽鋼真空保冷保溫瓶",
+    "item_no": "146824",
+    "orig": 1559,
+    "off": 400,
+    "sale": 1159,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/142699/"
+   },
+   {
+    "name": "THERMOFLASK 不鏽鋼保冷保溫馬克杯2件組",
+    "item_no": "1327684",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266849/"
+   },
+   {
+    "name": "BALLARINI 不鏽鋼單柄+雙耳湯鍋 含蓋共四件組",
+    "item_no": "146484",
+    "orig": 1299,
+    "off": 520,
+    "sale": 779,
+    "pct": 40.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/142724/"
+   },
+   {
+    "name": "OXO 單耳塑膠輕鬆看量杯3件組",
+    "item_no": "1326070",
+    "orig": 649,
+    "off": 150,
+    "sale": 499,
+    "pct": 23.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266546/"
+   },
+   {
+    "name": "WMF 德國製黑鑽極鋒主廚刀20公分",
+    "item_no": "161419",
+    "orig": 6899,
+    "off": 1400,
+    "sale": 5499,
+    "pct": 20.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/256050/"
+   },
+   {
+    "name": "LIFE COMFORT 仿毛皮隨身毯附收納包",
+    "item_no": "160838",
+    "orig": 629,
+    "off": 130,
+    "sale": 499,
+    "pct": 20.7,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280897/"
+   },
+   {
+    "name": "CASUAL LIVING 絨毛長抱枕",
+    "item_no": "162283",
+    "orig": 629,
+    "off": 130,
+    "sale": 499,
+    "pct": 20.7,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/274817/"
+   },
+   {
+    "name": "HOTEL GRAND 雙人白羽絨被",
+    "item_no": "126813",
+    "orig": 3599,
+    "off": 1000,
+    "sale": 2599,
+    "pct": 27.8,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/41023/"
+   },
+   {
+    "name": "CALIPHIL 科技長纖雲朵被",
+    "item_no": "162981",
+    "orig": 2199,
+    "off": 440,
+    "sale": 1759,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280433/"
+   },
+   {
+    "name": "DON HOME 針織印花雲柔澎澎被",
+    "item_no": "162978",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280411/"
+   },
+   {
+    "name": "BEURER 博依長效型電熱墊 TS23單人",
+    "item_no": "592905",
+    "orig": 1999,
+    "off": 410,
+    "sale": 1589,
+    "pct": 20.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214860/"
+   },
+   {
+    "name": "BOUTIQUE 400織純埃及棉床包6件組 雙人尺寸",
+    "item_no": "141631",
+    "orig": 1999,
+    "off": 510,
+    "sale": 1489,
+    "pct": 25.5,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/100035/"
+   },
+   {
+    "name": "BOUTIQUE 400織純埃及棉床包6件組 雙人加大尺寸",
+    "item_no": "141632",
+    "orig": 2289,
+    "off": 600,
+    "sale": 1689,
+    "pct": 26.2,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/101526/"
+   },
+   {
+    "name": "ASTON MARTIN F1兒童電動玩具車",
+    "item_no": "150557",
+    "orig": 4999,
+    "off": 1500,
+    "sale": 3499,
+    "pct": 30.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/167097/"
+   },
+   {
+    "name": "LEGO BOTANICALS 11513 暗黑插花擺飾",
+    "item_no": "163209",
+    "orig": 1439,
+    "off": 300,
+    "sale": 1139,
+    "pct": 20.8,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/273024/"
+   },
+   {
+    "name": "MCLAREN 兒童電動卡丁車",
+    "item_no": "150989",
+    "orig": 9639,
+    "off": 2000,
+    "sale": 7639,
+    "pct": 20.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/223858/"
+   },
+   {
+    "name": "PLAY-DOH 培樂多早餐吧遊戲組",
+    "item_no": "8527319",
+    "orig": 779,
+    "off": 200,
+    "sale": 579,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/273008/"
+   },
+   {
+    "name": "MINI FORCE 超級戰警 審判泰坦",
+    "item_no": "164260",
+    "orig": 3799,
+    "off": 800,
+    "sale": 2999,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/272000/"
+   },
+   {
+    "name": "DISNEY Q版公主含造型配件",
+    "item_no": "1784991",
+    "orig": 749,
+    "off": 190,
+    "sale": 559,
+    "pct": 25.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214289/"
+   },
+   {
+    "name": "MAMY POKO 滿意寶寶 寶可夢晚安褲 男孩L號 男孩XL-XXL 女孩L號 女孩XL-XXL",
+    "item_no": "153638",
+    "orig": 1245,
+    "off": 256,
+    "sale": 989,
+    "pct": 20.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/222356/"
+   },
+   {
+    "name": "MAMYPOKO 滿意寶寶三麗鷗輕巧褲 L號 XL號",
+    "item_no": "160901",
+    "orig": 1089,
+    "off": 224,
+    "sale": 865,
+    "pct": 20.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281889/"
+   },
+   {
+    "name": "32 DEGREES 女蓄熱褲兩件組",
+    "item_no": "1307668",
+    "orig": 499,
+    "off": 110,
+    "sale": 389,
+    "pct": 22.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/269864/"
+   },
+   {
+    "name": "CALVIN KLEIN 女內褲三入組",
+    "item_no": "778300",
+    "orig": 729,
+    "off": 160,
+    "sale": 569,
+    "pct": 21.9,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/241329/"
+   },
+   {
+    "name": "NEW BALANCE 男中筒襪五入",
+    "item_no": "161376",
+    "orig": 425,
+    "off": 90,
+    "sale": 335,
+    "pct": 21.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/272686/"
+   },
+   {
+    "name": "HALSTON 女保暖褲襪兩入組",
+    "item_no": "1925490",
+    "orig": 599,
+    "off": 130,
+    "sale": 469,
+    "pct": 21.7,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/272672/"
+   },
+   {
+    "name": "BEARPAW 女中筒襪六入組",
+    "item_no": "1908122",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/274472/"
+   },
+   {
+    "name": "CODES COMBINE 女內褲五入組",
+    "item_no": "681993",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/280063/"
+   },
+   {
+    "name": "CODES COMBINE 女無網圈內衣兩入組",
+    "item_no": "686974",
+    "orig": 899,
+    "off": 180,
+    "sale": 719,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/280011/"
+   },
+   {
+    "name": "MACK WELDON 男內褲四入組",
+    "item_no": "2039400",
+    "orig": 699,
+    "off": 140,
+    "sale": 559,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/279579/"
+   },
+   {
+    "name": "LUCKY BRAND 女長袖睡衣兩件套組",
+    "item_no": "701260",
+    "orig": 539,
+    "off": 120,
+    "sale": 419,
+    "pct": 22.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/280003/"
+   },
+   {
+    "name": "HADA LABO 肌研極潤完美多效凝露",
+    "item_no": "301004",
+    "orig": 729,
+    "off": 160,
+    "sale": 569,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/279338/"
+   },
+   {
+    "name": "GILLETTE 吉列極光賽車系列刮鬍刀組",
+    "item_no": "246137",
+    "orig": 1339,
+    "off": 420,
+    "sale": 919,
+    "pct": 31.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280394/"
+   },
+   {
+    "name": "NEXXUS 礦物純淨蓬鬆護髮乳",
+    "item_no": "159911",
+    "orig": 569,
+    "off": 150,
+    "sale": 419,
+    "pct": 26.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/262723/"
+   },
+   {
+    "name": "PANTENE 潘婷3分鐘奇蹟護髮精華素",
+    "item_no": "259620",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280891/"
+   },
+   {
+    "name": "BIODERMA 貝膚黛瑪舒敏潔膚液組合",
+    "item_no": "236795",
+    "orig": 1849,
+    "off": 450,
+    "sale": 1399,
+    "pct": 24.3,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281898/"
+   },
+   {
+    "name": "PREGAINE 落建頭皮洗髮露",
+    "item_no": "148675",
+    "orig": 999,
+    "off": 210,
+    "sale": 789,
+    "pct": 21.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/186759/"
+   },
+   {
+    "name": "DOMINAS 淡紋美白霜",
+    "item_no": "665914",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/265829/"
+   },
+   {
+    "name": "CATH KIDSTON 身體保濕霜",
+    "item_no": "596356",
+    "orig": 499,
+    "off": 120,
+    "sale": 379,
+    "pct": 24.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/265817/"
+   },
+   {
+    "name": "OLAY 膠原胜肽精華液",
+    "item_no": "152949",
+    "orig": 1299,
+    "off": 310,
+    "sale": 989,
+    "pct": 23.9,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/220051/"
+   },
+   {
+    "name": "CERAVE 適樂膚長效潤澤修護霜",
+    "item_no": "147055",
+    "orig": 1199,
+    "off": 260,
+    "sale": 939,
+    "pct": 21.7,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/157906/"
+   },
+   {
+    "name": "SOFY 蘇菲輕薄貼合衛生棉 26公分",
+    "item_no": "160909",
+    "orig": 519,
+    "off": 120,
+    "sale": 399,
+    "pct": 23.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/278755/"
+   },
+   {
+    "name": "SOFY 蘇菲輕薄貼合衛生棉 30公分",
+    "item_no": "160910",
+    "orig": 689,
+    "off": 150,
+    "sale": 539,
+    "pct": 21.8,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/278772/"
+   },
+   {
+    "name": "SOFY 蘇菲彈力貼身超薄量少型17.5公分",
+    "item_no": "152952",
+    "orig": 549,
+    "off": 130,
+    "sale": 419,
+    "pct": 23.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/220075/"
+   },
+   {
+    "name": "SOFY 蘇菲草本抑菌超薄潔翼日用 23公分",
+    "item_no": "160827",
+    "orig": 559,
+    "off": 130,
+    "sale": 429,
+    "pct": 23.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280990/"
+   },
+   {
+    "name": "L’OREAL 巴黎萊雅金緻護髮精油組",
+    "item_no": "1328989",
+    "orig": 839,
+    "off": 180,
+    "sale": 659,
+    "pct": 21.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280997/"
+   },
+   {
+    "name": "M2 膠原飲+新生飲+水光飲",
+    "item_no": "249523",
+    "orig": 1749,
+    "off": 400,
+    "sale": 1349,
+    "pct": 22.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281009/"
+   },
+   {
+    "name": "ORGANIKA 山桑子萃取膠囊",
+    "item_no": "147174",
+    "orig": 849,
+    "off": 260,
+    "sale": 589,
+    "pct": 30.6,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/251786/"
+   },
+   {
+    "name": "DUOLAC 兒童益生菌咀嚼錠",
+    "item_no": "141143",
+    "orig": 899,
+    "off": 270,
+    "sale": 629,
+    "pct": 30.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/139580/"
+   },
+   {
+    "name": "WEBBER WN蛋殼膜膠囊",
+    "item_no": "152575",
+    "orig": 1199,
+    "off": 360,
+    "sale": 839,
+    "pct": 30.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/248058/"
+   },
+   {
+    "name": "RELAX 舒活芝麻萃取軟膠囊",
+    "item_no": "135682",
+    "orig": 849,
+    "off": 260,
+    "sale": 589,
+    "pct": 30.6,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/38796/"
+   },
+   {
+    "name": "TRYALL 分離豌豆植物蛋白 芝麻奶風味",
+    "item_no": "155642",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281076/"
+   },
+   {
+    "name": "MON PETIT 貓倍麗雙拼主食罐組",
+    "item_no": "147228",
+    "orig": 569,
+    "off": 150,
+    "sale": 419,
+    "pct": 26.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/150373/"
+   },
+   {
+    "name": "MON PETIT 貓倍麗小鮮肉泥",
+    "item_no": "117068",
+    "orig": 699,
+    "off": 200,
+    "sale": 499,
+    "pct": 28.6,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/51872/"
+   },
+   {
+    "name": "FARCENT 去味大師車用備長炭消臭易",
+    "item_no": "131052",
+    "orig": 329,
+    "off": 84,
+    "sale": 245,
+    "pct": 25.5,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/49934/"
+   },
+   {
+    "name": "L’ORIGINAL 宇鈦銀經典車香禮盒",
+    "item_no": "164294",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/279347/"
+   },
+   {
+    "name": "ORANGE 胎壓監測系統 P520",
+    "item_no": "163090",
+    "orig": 3749,
+    "off": 950,
+    "sale": 2799,
+    "pct": 25.3,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/280367/"
+   },
+   {
+    "name": "CHEVRON SUPERME SN 5W-40 EURO 全合成機油",
+    "item_no": "1034335",
+    "orig": 1599,
+    "off": 400,
+    "sale": 1199,
+    "pct": 25.0,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/49832/"
+   },
+   {
+    "name": "LEGO 保溫保冷袋",
+    "item_no": "159727",
+    "orig": 639,
+    "off": 140,
+    "sale": 499,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/252928/"
+   },
+   {
+    "name": "TOMMY BAHAMA 可調式海灘椅",
+    "item_no": "1819490",
+    "orig": 695,
+    "off": 350,
+    "sale": 345,
+    "pct": 50.4,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/241772/"
+   }
+  ],
+  "2026-11-25": [
+   {
+    "name": "ELECTROLUX 伊萊克斯微波爐 20公升 EMM20K26B",
+    "item_no": "162973",
+    "orig": 2189,
+    "off": 650,
+    "sale": 1539,
+    "pct": 29.7,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/281928/"
+   },
+   {
+    "name": "KARCHER 德國凱馳高壓清洗機 K3",
+    "item_no": "148768",
+    "orig": 6699,
+    "off": 1400,
+    "sale": 5299,
+    "pct": 20.9,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/167360/"
+   },
+   {
+    "name": "BLUEAIR 空氣清淨機 PETAIR PRO",
+    "item_no": "164151",
+    "orig": 9999,
+    "off": 2000,
+    "sale": 7999,
+    "pct": 20.0,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/281847/"
+   },
+   {
+    "name": "WINIX 清淨除濕機17公升 DXW17L效能一級",
+    "item_no": "163415",
+    "orig": 13899,
+    "off": 2800,
+    "sale": 11099,
+    "pct": 20.1,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/281841/"
+   },
+   {
+    "name": "KOHLER 瞬熱電腦馬桶座",
+    "item_no": "143848",
+    "orig": 8899,
+    "off": 2200,
+    "sale": 6699,
+    "pct": 24.7,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/119966/"
+   },
+   {
+    "name": "OSRAM 歐司朗晶燦搖控吸頂燈",
+    "item_no": "155091",
+    "orig": 2699,
+    "off": 750,
+    "sale": 1949,
+    "pct": 27.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/221472/"
+   },
+   {
+    "name": "INFINITY X1 充電感應式櫥櫃燈3入",
+    "item_no": "1938108",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/271435/"
+   },
+   {
+    "name": "SOLRBRITE 太陽能螢火蟲造型燈",
+    "item_no": "1938098",
+    "orig": 459,
+    "off": 160,
+    "sale": 299,
+    "pct": 34.9,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/242406/"
+   },
+   {
+    "name": "ELECTROLUX 伊萊克斯玻璃智能溫控壺 E7GK1-73BP",
+    "item_no": "164155",
+    "orig": 1499,
+    "off": 320,
+    "sale": 1179,
+    "pct": 21.3,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280957/"
+   },
+   {
+    "name": "OXO POP 按壓密封塑膠保鮮盒含蓋及湯匙10件組",
+    "item_no": "1901779",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280978/"
+   },
+   {
+    "name": "RECOLTE 電動食物處理機(有線版)",
+    "item_no": "162967",
+    "orig": 1479,
+    "off": 310,
+    "sale": 1169,
+    "pct": 21.0,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/281903/"
+   },
+   {
+    "name": "LAIFEN 徠芬高速吹風機 MINI",
+    "item_no": "163035",
+    "orig": 2559,
+    "off": 570,
+    "sale": 1989,
+    "pct": 22.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282523/"
+   },
+   {
+    "name": "ELECTROLUX 346L AI變頻雙門冰箱",
+    "item_no": "164603",
+    "orig": 22999,
+    "off": 5100,
+    "sale": 17899,
+    "pct": 22.2,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/282705/"
+   },
+   {
+    "name": "DELONGHI 迪朗奇全自動義式咖啡機",
+    "item_no": "164069",
+    "orig": 27899,
+    "off": 7000,
+    "sale": 20899,
+    "pct": 25.1,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280447/"
+   },
+   {
+    "name": "NINJA 雙層氣炸鍋7.6公升 SL201TWWH",
+    "item_no": "158553",
+    "orig": 8399,
+    "off": 2000,
+    "sale": 6399,
+    "pct": 23.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/244276/"
+   },
+   {
+    "name": "IRIS OHYAMA 手持式充電吸塵器 HCD-22M",
+    "item_no": "151572",
+    "orig": 2289,
+    "off": 500,
+    "sale": 1789,
+    "pct": 21.8,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/205973/"
+   },
+   {
+    "name": "TESCOM BLDC吹風機 TD777TW",
+    "item_no": "163001",
+    "orig": 1699,
+    "off": 400,
+    "sale": 1299,
+    "pct": 23.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281015/"
+   },
+   {
+    "name": "PHILIPS P1 PRO 護眼檯燈",
+    "item_no": "162218",
+    "orig": 1449,
+    "off": 300,
+    "sale": 1149,
+    "pct": 20.7,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/282606/"
+   },
+   {
+    "name": "SOODATEK GAN PD140W 氮化鎵急速充電USB-C套裝",
+    "item_no": "157488",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/245942/"
+   },
+   {
+    "name": "ILLY 電動奶泡機 F280G",
+    "item_no": "162968",
+    "orig": 2899,
+    "off": 600,
+    "sale": 2299,
+    "pct": 20.7,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280964/"
+   },
+   {
+    "name": "NINJA FOODI 氣炸燒烤爐",
+    "item_no": "157725",
+    "orig": 9879,
+    "off": 2100,
+    "sale": 7779,
+    "pct": 21.3,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/260233/"
+   },
+   {
+    "name": "INFINITY X1 可充電手電筒10000流明",
+    "item_no": "1938087",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/276866/"
+   },
+   {
+    "name": "TP-LINK 旋轉式WI-FI攝影機 C212",
+    "item_no": "154100",
+    "orig": 799,
+    "off": 170,
+    "sale": 629,
+    "pct": 21.3,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/218205/"
+   },
+   {
+    "name": "PREDATOR 有線青軸鍵盤中文注音 AETHON 303",
+    "item_no": "159185",
+    "orig": 1099,
+    "off": 224,
+    "sale": 875,
+    "pct": 20.4,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/249898/"
+   },
+   {
+    "name": "ROG 無線電競滑鼠 HARPE ACE MINI",
+    "item_no": "163534",
+    "orig": 3099,
+    "off": 700,
+    "sale": 2399,
+    "pct": 22.6,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281905/"
+   },
+   {
+    "name": "ASUS PROART 無線滑鼠 MD301",
+    "item_no": "164028",
+    "orig": 2779,
+    "off": 590,
+    "sale": 2189,
+    "pct": 21.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281912/"
+   },
+   {
+    "name": "MSI 23.8吋平面電競螢幕 G242L E14",
+    "item_no": "163462",
+    "orig": 2499,
+    "off": 500,
+    "sale": 1999,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/282459/"
+   },
+   {
+    "name": "SWAAN 4K NVR無線攝影機",
+    "item_no": "145710",
+    "orig": 14999,
+    "off": 4600,
+    "sale": 10399,
+    "pct": 30.7,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/153324/"
+   },
+   {
+    "name": "STEELSERIES 有線電競耳機麥克風 ARCTIS NOVA PRO X",
+    "item_no": "163536",
+    "orig": 5499,
+    "off": 1100,
+    "sale": 4399,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281921/"
+   },
+   {
+    "name": "ROG 無線藍牙耳機",
+    "item_no": "163533",
+    "orig": 4899,
+    "off": 1000,
+    "sale": 3899,
+    "pct": 20.4,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281859/"
+   },
+   {
+    "name": "MONOCOZZI 手機殼含保護貼IPHONE 17 / 18 PRO/PRO MAX",
+    "item_no": "162942",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/268299/"
+   },
+   {
+    "name": "FEBREZE 風倍清浴廁用防霉防臭劑",
+    "item_no": "144061",
+    "orig": 589,
+    "off": 154,
+    "sale": 435,
+    "pct": 26.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/116031/"
+   },
+   {
+    "name": "ARIEL 4D超強極淨洗衣膠囊",
+    "item_no": "337700",
+    "orig": 999,
+    "off": 250,
+    "sale": 749,
+    "pct": 25.0,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/237671/"
+   },
+   {
+    "name": "LIFANT 雙層金屬抽屜式置物籃架",
+    "item_no": "689965",
+    "orig": 799,
+    "off": 160,
+    "sale": 639,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/278430/"
+   },
+   {
+    "name": "SPACEMADE 多功能摺疊推車",
+    "item_no": "1937904",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/241468/"
+   },
+   {
+    "name": "CLEVERMADE 摺疊購物車",
+    "item_no": "2796150",
+    "orig": 1155,
+    "off": 256,
+    "sale": 899,
+    "pct": 22.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/237392/"
+   },
+   {
+    "name": "IRIS OHYAMA 手握式暖暖包 16小時持續恆溫/60入",
+    "item_no": "145579",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/145882/"
+   },
+   {
+    "name": "寶可夢/酷洛米後背包",
+    "item_no": "163121",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/282544/"
+   },
+   {
+    "name": "SAMSONITE 22+29吋行李箱二入組",
+    "item_no": "154097",
+    "orig": 5999,
+    "off": 1200,
+    "sale": 4799,
+    "pct": 20.0,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/256000/"
+   },
+   {
+    "name": "COCODOR 旋轉燭罩+大豆蠟燭X4",
+    "item_no": "163201",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280971/"
+   },
+   {
+    "name": "HWA YUAN 華元薯格格酸奶洋蔥口味",
+    "item_no": "117731",
+    "orig": 159,
+    "off": 34,
+    "sale": 125,
+    "pct": 21.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/35920/"
+   },
+   {
+    "name": "CHERRY GRANDFATHER 櫻桃爺爺南棗核桃糕",
+    "item_no": "121126",
+    "orig": 489,
+    "off": 110,
+    "sale": 379,
+    "pct": 22.5,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/34395/"
+   },
+   {
+    "name": "A4日本和牛紐約克真空包",
+    "item_no": "118497",
+    "orig": 2599,
+    "off": 550,
+    "sale": 2049,
+    "pct": 21.2,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/156080/"
+   },
+   {
+    "name": "醃漬蜜汁五花燒肉片",
+    "item_no": "164836",
+    "orig": 355,
+    "off": 70,
+    "sale": 285,
+    "pct": 19.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/276407/"
+   },
+   {
+    "name": "CP 卜蜂肯瓊燒烤雞翅",
+    "item_no": "161652",
+    "orig": 359,
+    "off": 80,
+    "sale": 279,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/257722/"
+   },
+   {
+    "name": "AUNT STELLA 詩特莉台茶精選餅乾組",
+    "item_no": "251754",
+    "orig": 369,
+    "off": 74,
+    "sale": 295,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/228725/"
+   },
+   {
+    "name": "DAH TIEN 大田海洋鱈魚黑芝麻夾心絲",
+    "item_no": "231059",
+    "orig": 295,
+    "off": 70,
+    "sale": 225,
+    "pct": 23.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/30289/"
+   },
+   {
+    "name": "AGV 愛之味油切分解茶",
+    "item_no": "160589",
+    "orig": 469,
+    "off": 100,
+    "sale": 369,
+    "pct": 21.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/247452/"
+   },
+   {
+    "name": "IRIS OHYAMA 富士山檸檬風味強氣泡水 環保無標纖款",
+    "item_no": "150350",
+    "orig": 369,
+    "off": 74,
+    "sale": 295,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/188386/"
+   },
+   {
+    "name": "YAKULT 養樂多300活菌發酵乳",
+    "item_no": "183598",
+    "orig": 225,
+    "off": 46,
+    "sale": 179,
+    "pct": 20.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/234614/"
+   },
+   {
+    "name": "BERNACHON 貝納頌曼特寧深焙咖啡",
+    "item_no": "162221",
+    "orig": 179,
+    "off": 40,
+    "sale": 139,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/265082/"
+   },
+   {
+    "name": "CAFFITALY 咖啡膠囊組100顆 適用NESPRESSO咖啡機",
+    "item_no": "139643",
+    "orig": 1169,
+    "off": 260,
+    "sale": 909,
+    "pct": 22.2,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/55790/"
+   },
+   {
+    "name": "MATSU 馬祖高梁酒58度",
+    "item_no": "132202",
+    "orig": 369,
+    "off": 100,
+    "sale": 269,
+    "pct": 27.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/37600/"
+   },
+   {
+    "name": "KRONENBOURG 可倫堡1664白啤酒",
+    "item_no": "162401",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/267766/"
+   },
+   {
+    "name": "NEW ENGLISH TEA 早餐茶茶包",
+    "item_no": "229275",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/242602/"
+   },
+   {
+    "name": "O.S.F 2-IN-1 老舊金山拿鐵二合一",
+    "item_no": "294541",
+    "orig": 769,
+    "off": 160,
+    "sale": 609,
+    "pct": 20.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/36557/"
+   },
+   {
+    "name": "ZOJIRUSHI 象印不鏽鋼真空保冷保溫瓶",
+    "item_no": "146824",
+    "orig": 1559,
+    "off": 400,
+    "sale": 1159,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/142699/"
+   },
+   {
+    "name": "THERMOFLASK 不鏽鋼保冷保溫馬克杯2件組",
+    "item_no": "1327684",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266849/"
+   },
+   {
+    "name": "BALLARINI 不鏽鋼單柄+雙耳湯鍋 含蓋共四件組",
+    "item_no": "146484",
+    "orig": 1299,
+    "off": 520,
+    "sale": 779,
+    "pct": 40.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/142724/"
+   },
+   {
+    "name": "OXO 單耳塑膠輕鬆看量杯3件組",
+    "item_no": "1326070",
+    "orig": 649,
+    "off": 150,
+    "sale": 499,
+    "pct": 23.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266546/"
+   },
+   {
+    "name": "MARI STEIGER 雙面砧板",
+    "item_no": "676043",
+    "orig": 589,
+    "off": 140,
+    "sale": 449,
+    "pct": 23.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/213853/"
+   },
+   {
+    "name": "PYREX x MOOMIN 方形玻璃保鮮盒含蓋8件組",
+    "item_no": "170374",
+    "orig": 869,
+    "off": 180,
+    "sale": 689,
+    "pct": 20.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280264/"
+   },
+   {
+    "name": "SAND+FOG 香氛除臭噴霧",
+    "item_no": "163134",
+    "orig": 479,
+    "off": 100,
+    "sale": 379,
+    "pct": 20.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280261/"
+   },
+   {
+    "name": "THERMOFLASK 不鏽鋼真空食物燜燒罐",
+    "item_no": "1759351",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/207055/"
+   },
+   {
+    "name": "ROLLKITCHEN 不鏽鋼盆沙拉蔬果脫水器",
+    "item_no": "670475",
+    "orig": 499,
+    "off": 100,
+    "sale": 399,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/233505/"
+   },
+   {
+    "name": "HENCKELS ARAGON 不鏽鋼蒸籠+單柄湯鍋含蓋3件組",
+    "item_no": "162380",
+    "orig": 1759,
+    "off": 360,
+    "sale": 1399,
+    "pct": 20.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281024/"
+   },
+   {
+    "name": "MULTY HOME 門前腳踏墊",
+    "item_no": "1510146",
+    "orig": 429,
+    "off": 100,
+    "sale": 329,
+    "pct": 23.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/257070/"
+   },
+   {
+    "name": "MON CHATEAU 仿毛皮地墊",
+    "item_no": "1901581",
+    "orig": 495,
+    "off": 100,
+    "sale": 395,
+    "pct": 20.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/269116/"
+   },
+   {
+    "name": "MON CHATEAU 仿動物毛抱枕",
+    "item_no": "427427",
+    "orig": 439,
+    "off": 90,
+    "sale": 349,
+    "pct": 20.5,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/264351/"
+   },
+   {
+    "name": "MORISHITA 科技纖維支撐單人床墊",
+    "item_no": "661888",
+    "orig": 3599,
+    "off": 770,
+    "sale": 2829,
+    "pct": 21.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/202387/"
+   },
+   {
+    "name": "經典卡通石墨烯被",
+    "item_no": "162765",
+    "orig": 1125,
+    "off": 230,
+    "sale": 895,
+    "pct": 20.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/279640/"
+   },
+   {
+    "name": "TEMPUR 星動枕",
+    "item_no": "159280",
+    "orig": 3249,
+    "off": 650,
+    "sale": 2599,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/273852/"
+   },
+   {
+    "name": "TRUE INNOVATIONS 主管辦公椅",
+    "item_no": "1782761",
+    "orig": 4299,
+    "off": 950,
+    "sale": 3349,
+    "pct": 22.1,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/208448/"
+   },
+   {
+    "name": "JIMCLUB 蛋殼椅含腳凳",
+    "item_no": "162151",
+    "orig": 5699,
+    "off": 1300,
+    "sale": 4399,
+    "pct": 22.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/277766/"
+   },
+   {
+    "name": "STAKMORE 實木摺疊椅",
+    "item_no": "1783020",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/256231/"
+   },
+   {
+    "name": "SIDIZ 人體工學網布辦公椅",
+    "item_no": "158418",
+    "orig": 4299,
+    "off": 900,
+    "sale": 3399,
+    "pct": 20.9,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/282577/"
+   },
+   {
+    "name": "LEGO DISNEY 43248 腦筋急轉彎2 情感方塊",
+    "item_no": "156723",
+    "orig": 899,
+    "off": 250,
+    "sale": 649,
+    "pct": 27.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/216424/"
+   },
+   {
+    "name": "ASTON MARTIN F1兒童電動玩具車",
+    "item_no": "150557",
+    "orig": 4999,
+    "off": 1500,
+    "sale": 3499,
+    "pct": 30.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/167097/"
+   },
+   {
+    "name": "DISNEY Q版公主含造型配件",
+    "item_no": "1784991",
+    "orig": 749,
+    "off": 190,
+    "sale": 559,
+    "pct": 25.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214289/"
+   },
+   {
+    "name": "PLAY-DOH 培樂多早餐吧遊戲組",
+    "item_no": "8527319",
+    "orig": 779,
+    "off": 200,
+    "sale": 579,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/273008/"
+   },
+   {
+    "name": "MINI FORCE 超級戰警 審判泰坦",
+    "item_no": "164260",
+    "orig": 3799,
+    "off": 800,
+    "sale": 2999,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/272000/"
+   },
+   {
+    "name": "DISNEY WINNIE THE POOH 卡通拼圖 20入",
+    "item_no": "8527601",
+    "orig": 679,
+    "off": 166,
+    "sale": 513,
+    "pct": 24.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/279934/"
+   },
+   {
+    "name": "MAMYPOKO 滿意寶寶三麗鷗輕巧褲 L號 XL號",
+    "item_no": "160901",
+    "orig": 1089,
+    "off": 224,
+    "sale": 865,
+    "pct": 20.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281889/"
+   },
+   {
+    "name": "BUFFALO 男內褲五入組",
+    "item_no": "155495",
+    "orig": 725,
+    "off": 226,
+    "sale": 499,
+    "pct": 31.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/257574/"
+   },
+   {
+    "name": "LAYER ZERO 男保暖衣兩件組",
+    "item_no": "1307818",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/273546/"
+   },
+   {
+    "name": "32 DEGREES 兒童保暖衣兩件組",
+    "item_no": "144743",
+    "orig": 399,
+    "off": 100,
+    "sale": 299,
+    "pct": 25.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/153621/"
+   },
+   {
+    "name": "GERRY 兒童外套",
+    "item_no": "1614511",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/158968/"
+   },
+   {
+    "name": "32 DEGREES 兒童輕量連帽羽絨外套",
+    "item_no": "1912123",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/213414/"
+   },
+   {
+    "name": "32 DEGREES 兒童羽絨背心",
+    "item_no": "159699",
+    "orig": 699,
+    "off": 150,
+    "sale": 549,
+    "pct": 21.5,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/269106/"
+   },
+   {
+    "name": "DAKINE 男防風防潑水填充背心",
+    "item_no": "2229000",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/280110/"
+   },
+   {
+    "name": "JEZEBEL 女鈕扣式連身裙",
+    "item_no": "2010464",
+    "orig": 699,
+    "off": 140,
+    "sale": 559,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/272109/"
+   },
+   {
+    "name": "BRIGGS 女單寧條紋襯衫洋裝",
+    "item_no": "158206",
+    "orig": 1049,
+    "off": 230,
+    "sale": 819,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/261796/"
+   },
+   {
+    "name": "TOMMY HILFIGER 男填充外套",
+    "item_no": "2010528",
+    "orig": 1799,
+    "off": 400,
+    "sale": 1399,
+    "pct": 22.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/279644/"
+   },
+   {
+    "name": "32 DEGREES 男輕量羽絨外套",
+    "item_no": "2010523",
+    "orig": 1699,
+    "off": 340,
+    "sale": 1359,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/279683/"
+   },
+   {
+    "name": "ADIDAS 中性包腳拖鞋",
+    "item_no": "1968133",
+    "orig": 699,
+    "off": 160,
+    "sale": 539,
+    "pct": 22.9,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/265146/"
+   },
+   {
+    "name": "LISTERINE 李施德霖全效護理漱口水",
+    "item_no": "141516",
+    "orig": 779,
+    "off": 230,
+    "sale": 549,
+    "pct": 29.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/88254/"
+   },
+   {
+    "name": "KAO 花王泡澡錠",
+    "item_no": "144451",
+    "orig": 599,
+    "off": 200,
+    "sale": 399,
+    "pct": 33.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/142326/"
+   },
+   {
+    "name": "CERAVE 適樂膚長效潤澤修護霜",
+    "item_no": "147055",
+    "orig": 1199,
+    "off": 260,
+    "sale": 939,
+    "pct": 21.7,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/157906/"
+   },
+   {
+    "name": "OLAY 膠原胜肽精華液",
+    "item_no": "152949",
+    "orig": 1299,
+    "off": 310,
+    "sale": 989,
+    "pct": 23.9,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/220051/"
+   },
+   {
+    "name": "HADA LABO 肌研極潤完美多效凝露",
+    "item_no": "301004",
+    "orig": 729,
+    "off": 160,
+    "sale": 569,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/279338/"
+   },
+   {
+    "name": "GILLETTE 吉列極光賽車系列刮鬍刀組",
+    "item_no": "246137",
+    "orig": 1339,
+    "off": 420,
+    "sale": 919,
+    "pct": 31.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280394/"
+   },
+   {
+    "name": "PANTENE 潘婷3分鐘奇蹟護髮精華素",
+    "item_no": "259620",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280891/"
+   },
+   {
+    "name": "PREGAINE 落建頭皮洗髮露",
+    "item_no": "148675",
+    "orig": 999,
+    "off": 210,
+    "sale": 789,
+    "pct": 21.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/186759/"
+   },
+   {
+    "name": "BELIF 紫芹潤澤炸彈霜",
+    "item_no": "254032",
+    "orig": 949,
+    "off": 230,
+    "sale": 719,
+    "pct": 24.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282465/"
+   },
+   {
+    "name": "BIODERMA 貝膚黛瑪舒敏潔膚液組合",
+    "item_no": "236795",
+    "orig": 1849,
+    "off": 450,
+    "sale": 1399,
+    "pct": 24.3,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281898/"
+   },
+   {
+    "name": "SOFY 蘇菲導管式衛生棉條 一般型",
+    "item_no": "160828",
+    "orig": 539,
+    "off": 140,
+    "sale": 399,
+    "pct": 26.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/282624/"
+   },
+   {
+    "name": "AVEDA 蘊活煥新組合",
+    "item_no": "159970",
+    "orig": 6999,
+    "off": 1500,
+    "sale": 5499,
+    "pct": 21.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/260914/"
+   },
+   {
+    "name": "CETAPHIL 舒特膚極效修復乳",
+    "item_no": "156536",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/257547/"
+   },
+   {
+    "name": "CETAPHIL 舒特膚HA玻尿酸精華露",
+    "item_no": "139821",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/99932/"
+   },
+   {
+    "name": "GUM 牙周護理牙膏",
+    "item_no": "344212",
+    "orig": 569,
+    "off": 120,
+    "sale": 449,
+    "pct": 21.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281003/"
+   },
+   {
+    "name": "NEXXUS 礦物純淨蓬鬆洗髮精",
+    "item_no": "159357",
+    "orig": 569,
+    "off": 150,
+    "sale": 419,
+    "pct": 26.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/263036/"
+   },
+   {
+    "name": "NEXXUS 礦物純淨蓬鬆護髮乳",
+    "item_no": "159911",
+    "orig": 569,
+    "off": 150,
+    "sale": 419,
+    "pct": 26.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/262723/"
+   },
+   {
+    "name": "SOFY 蘇菲彈力貼身超薄量少型17.5公分",
+    "item_no": "152952",
+    "orig": 549,
+    "off": 130,
+    "sale": 419,
+    "pct": 23.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/220075/"
+   },
+   {
+    "name": "M2 膠原飲+新生飲+水光飲",
+    "item_no": "249523",
+    "orig": 1749,
+    "off": 400,
+    "sale": 1349,
+    "pct": 22.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281009/"
+   },
+   {
+    "name": "OZI CHOICE A2牛奶鈣片咀嚼錠",
+    "item_no": "505050",
+    "orig": 749,
+    "off": 230,
+    "sale": 519,
+    "pct": 30.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/156395/"
+   },
+   {
+    "name": "TRYALL 分離豌豆植物蛋白 芝麻奶風味",
+    "item_no": "155642",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281076/"
+   },
+   {
+    "name": "ORANGE 胎壓監測系統 P520",
+    "item_no": "163090",
+    "orig": 3749,
+    "off": 950,
+    "sale": 2799,
+    "pct": 25.3,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/280367/"
+   },
+   {
+    "name": "GRANTCLASSIC 八力架機車手機架含定位倉",
+    "item_no": "163085",
+    "orig": 899,
+    "off": 230,
+    "sale": 669,
+    "pct": 25.6,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/279517/"
+   },
+   {
+    "name": "FANTTIK X200 無線四合一真空吸塵器",
+    "item_no": "1825869",
+    "orig": 1599,
+    "off": 350,
+    "sale": 1249,
+    "pct": 21.9,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/255781/"
+   },
+   {
+    "name": "SOFT99 爆撥水噴槍鍍膜劑",
+    "item_no": "163148",
+    "orig": 879,
+    "off": 224,
+    "sale": 655,
+    "pct": 25.5,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/277384/"
+   },
+   {
+    "name": "CHEVRON SUPERME SN 5W-40 EURO 全合成機油",
+    "item_no": "1034335",
+    "orig": 1599,
+    "off": 400,
+    "sale": 1199,
+    "pct": 25.0,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/49832/"
+   },
+   {
+    "name": "SUNNYFEEL 山扉可調節露營椅",
+    "item_no": "8527298",
+    "orig": 679,
+    "off": 280,
+    "sale": 399,
+    "pct": 41.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/257522/"
+   },
+   {
+    "name": "ALPINE MOUNTAIN GEAR 不鏽鋼咖啡杯壺組",
+    "item_no": "1906999",
+    "orig": 999,
+    "off": 500,
+    "sale": 499,
+    "pct": 50.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/239925/"
+   },
+   {
+    "name": "IRIS OHYAMA 全罩式水管車15公尺",
+    "item_no": "242916",
+    "orig": 999,
+    "off": 224,
+    "sale": 775,
+    "pct": 22.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/240871/"
+   },
+   {
+    "name": "ACER ES SERIES 7 電動滑板車",
+    "item_no": "151497",
+    "orig": 24999,
+    "off": 6000,
+    "sale": 18999,
+    "pct": 24.0,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/222001/"
+   },
+   {
+    "name": "WAYMAX V1 電動滑板車",
+    "item_no": "163984",
+    "orig": 9999,
+    "off": 2000,
+    "sale": 7999,
+    "pct": 20.0,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/282714/"
+   }
+  ],
+  "2026-11-26": [
+   {
+    "name": "SHARP 夏普清淨除濕機12公升 DW-CA12FT-S 能效一級",
+    "item_no": "158448",
+    "orig": 14399,
+    "off": 3900,
+    "sale": 10499,
+    "pct": 27.1,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/235269/"
+   },
+   {
+    "name": "ILLY 電動奶泡機 F280G",
+    "item_no": "162968",
+    "orig": 2899,
+    "off": 600,
+    "sale": 2299,
+    "pct": 20.7,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280964/"
+   },
+   {
+    "name": "TEFAL 特福隨行果汁機2入組",
+    "item_no": "156532",
+    "orig": 2499,
+    "off": 520,
+    "sale": 1979,
+    "pct": 20.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/220855/"
+   },
+   {
+    "name": "RECOLTE 電動食物處理機(有線版)",
+    "item_no": "162967",
+    "orig": 1479,
+    "off": 310,
+    "sale": 1169,
+    "pct": 21.0,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/281903/"
+   },
+   {
+    "name": "RECOLTE 溫控電熱水杯 REK-1",
+    "item_no": "160453",
+    "orig": 1539,
+    "off": 320,
+    "sale": 1219,
+    "pct": 20.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/283102/"
+   },
+   {
+    "name": "SOODATEK GAN PD140W 氮化鎵急速充電USB-C套裝",
+    "item_no": "157488",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/245942/"
+   },
+   {
+    "name": "PHILIPS P1 PRO 護眼檯燈",
+    "item_no": "162218",
+    "orig": 1449,
+    "off": 300,
+    "sale": 1149,
+    "pct": 20.7,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/282606/"
+   },
+   {
+    "name": "LG WIFI 蒸氣電子衣櫥 E523IR",
+    "item_no": "138915",
+    "orig": 37799,
+    "off": 8000,
+    "sale": 29799,
+    "pct": 21.2,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/48404/"
+   },
+   {
+    "name": "WHIRLPOOL 17KG洗衣機+16KG乾衣機",
+    "item_no": "130474",
+    "orig": 77999,
+    "off": 19500,
+    "sale": 58499,
+    "pct": 25.0,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/47998/"
+   },
+   {
+    "name": "ELECTROLUX 346L AI變頻雙門冰箱",
+    "item_no": "164603",
+    "orig": 22999,
+    "off": 5100,
+    "sale": 17899,
+    "pct": 22.2,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/282705/"
+   },
+   {
+    "name": "NINJA 雙層氣炸鍋7.6公升 SL201TWWH",
+    "item_no": "158553",
+    "orig": 8399,
+    "off": 2000,
+    "sale": 6399,
+    "pct": 23.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/244276/"
+   },
+   {
+    "name": "DELONGHI 迪朗奇全自動義式咖啡機",
+    "item_no": "164069",
+    "orig": 27899,
+    "off": 7000,
+    "sale": 20899,
+    "pct": 25.1,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280447/"
+   },
+   {
+    "name": "LOOPLOOP 多角度調整式電視壁掛架 適用40~90吋螢幕",
+    "item_no": "156942",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/237585/"
+   },
+   {
+    "name": "CUISINART 美膳雅17公升氣炸烤箱 CTOA-130PC3TW",
+    "item_no": "136546",
+    "orig": 8199,
+    "off": 2200,
+    "sale": 5999,
+    "pct": 26.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/47952/"
+   },
+   {
+    "name": "ORAL-B 歐樂B 微震科技電動牙刷 IO 3",
+    "item_no": "161458",
+    "orig": 5599,
+    "off": 1170,
+    "sale": 4429,
+    "pct": 20.9,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280951/"
+   },
+   {
+    "name": "KARCHER 德國凱馳高壓清洗機 K3",
+    "item_no": "148768",
+    "orig": 6699,
+    "off": 1400,
+    "sale": 5299,
+    "pct": 20.9,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/167360/"
+   },
+   {
+    "name": "MARI STEIGER 雙面砧板",
+    "item_no": "676043",
+    "orig": 589,
+    "off": 140,
+    "sale": 449,
+    "pct": 23.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/213853/"
+   },
+   {
+    "name": "INFINITY X1 充電感應式櫥櫃燈3入",
+    "item_no": "1938108",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/271435/"
+   },
+   {
+    "name": "OSRAM 歐司朗晶燦搖控吸頂燈",
+    "item_no": "155091",
+    "orig": 2699,
+    "off": 750,
+    "sale": 1949,
+    "pct": 27.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/221472/"
+   },
+   {
+    "name": "MAXSTAR PD45W 萬國高速旅充轉接座兩入裝",
+    "item_no": "162180",
+    "orig": 1199,
+    "off": 250,
+    "sale": 949,
+    "pct": 20.9,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/264323/"
+   },
+   {
+    "name": "MAXSTAR 太星電工速充寶PD65W快充延長線兩入組",
+    "item_no": "164045",
+    "orig": 1559,
+    "off": 400,
+    "sale": 1159,
+    "pct": 25.7,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/282514/"
+   },
+   {
+    "name": "MONOCOZZI 手機殼含保護貼IPHONE 17 / 18 PRO/PRO MAX",
+    "item_no": "162942",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/268299/"
+   },
+   {
+    "name": "MSI 23.8吋平面電競螢幕 G242L E14",
+    "item_no": "163462",
+    "orig": 2499,
+    "off": 500,
+    "sale": 1999,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/282459/"
+   },
+   {
+    "name": "ACER FLAT 27吋平面電競螢幕",
+    "item_no": "164029",
+    "orig": 10399,
+    "off": 2100,
+    "sale": 8299,
+    "pct": 20.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/282612/"
+   },
+   {
+    "name": "STEELSERIES 有線電競耳機麥克風 ARCTIS NOVA PRO X",
+    "item_no": "163536",
+    "orig": 5499,
+    "off": 1100,
+    "sale": 4399,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281921/"
+   },
+   {
+    "name": "ASUS PROART 無線滑鼠 MD301",
+    "item_no": "164028",
+    "orig": 2779,
+    "off": 590,
+    "sale": 2189,
+    "pct": 21.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281912/"
+   },
+   {
+    "name": "PREDATOR 有線青軸鍵盤中文注音 AETHON 303",
+    "item_no": "159185",
+    "orig": 1099,
+    "off": 224,
+    "sale": 875,
+    "pct": 20.4,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/249898/"
+   },
+   {
+    "name": "TP-LINK 旋轉式WI-FI攝影機 C212",
+    "item_no": "154100",
+    "orig": 799,
+    "off": 170,
+    "sale": 629,
+    "pct": 21.3,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/218205/"
+   },
+   {
+    "name": "SENNHEISER 真無線半開放式耳機 OTW1",
+    "item_no": "156155",
+    "orig": 3699,
+    "off": 1300,
+    "sale": 2399,
+    "pct": 35.1,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/235342/"
+   },
+   {
+    "name": "SWAAN 4K NVR無線攝影機",
+    "item_no": "145710",
+    "orig": 14999,
+    "off": 4600,
+    "sale": 10399,
+    "pct": 30.7,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/153324/"
+   },
+   {
+    "name": "MAXSTAR 太星電工PD70W萬國高速旅充轉接座兩入裝",
+    "item_no": "164060",
+    "orig": 1999,
+    "off": 400,
+    "sale": 1599,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/282508/"
+   },
+   {
+    "name": "SPACEMADE 多功能摺疊推車",
+    "item_no": "1937904",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/241468/"
+   },
+   {
+    "name": "COCODOR 旋轉燭罩+大豆蠟燭X4",
+    "item_no": "163201",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280971/"
+   },
+   {
+    "name": "ARIEL 4D超強極淨洗衣膠囊",
+    "item_no": "337700",
+    "orig": 999,
+    "off": 250,
+    "sale": 749,
+    "pct": 25.0,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/237671/"
+   },
+   {
+    "name": "IMABARI TOWEL JAPAN 日本今治純棉毛巾三入組",
+    "item_no": "126387",
+    "orig": 465,
+    "off": 140,
+    "sale": 325,
+    "pct": 30.1,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/42463/"
+   },
+   {
+    "name": "IRIS OHYAMA 手握式暖暖包 16小時持續恆溫/60入",
+    "item_no": "145579",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/145882/"
+   },
+   {
+    "name": "KOBAYASHI 小白兔貼式暖暖包",
+    "item_no": "101046",
+    "orig": 419,
+    "off": 90,
+    "sale": 329,
+    "pct": 21.5,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/42725/"
+   },
+   {
+    "name": "LEGO 積木造型後背包",
+    "item_no": "157243",
+    "orig": 1199,
+    "off": 500,
+    "sale": 699,
+    "pct": 41.7,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/235702/"
+   },
+   {
+    "name": "SAMSONITE 22+29吋行李箱二入組",
+    "item_no": "154097",
+    "orig": 5999,
+    "off": 1200,
+    "sale": 4799,
+    "pct": 20.0,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/256000/"
+   },
+   {
+    "name": "DORMAKABA 四合一推拉智慧鎖 AS850",
+    "item_no": "147390",
+    "orig": 18999,
+    "off": 4100,
+    "sale": 14899,
+    "pct": 21.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/238861/"
+   },
+   {
+    "name": "ESSENTIAL SPA 浴室浴簾地墊4件組",
+    "item_no": "1796218",
+    "orig": 695,
+    "off": 300,
+    "sale": 395,
+    "pct": 43.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/276670/"
+   },
+   {
+    "name": "CLEVERMADE 摺疊購物車",
+    "item_no": "2796150",
+    "orig": 1155,
+    "off": 256,
+    "sale": 899,
+    "pct": 22.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/237392/"
+   },
+   {
+    "name": "LIFANT 雙層金屬抽屜式置物籃架",
+    "item_no": "689965",
+    "orig": 799,
+    "off": 160,
+    "sale": 639,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/278430/"
+   },
+   {
+    "name": "ALLSPACE 收納整理盒三入",
+    "item_no": "1901782",
+    "orig": 549,
+    "off": 120,
+    "sale": 429,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266527/"
+   },
+   {
+    "name": "INFINITY X1 可充電手電筒10000流明",
+    "item_no": "1938087",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/276866/"
+   },
+   {
+    "name": "I-MEI 義美生機甜心草莓",
+    "item_no": "144658",
+    "orig": 299,
+    "off": 60,
+    "sale": 239,
+    "pct": 20.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/113879/"
+   },
+   {
+    "name": "RED DRAGON 紅龍冷凍雞塊",
+    "item_no": "18382",
+    "orig": 479,
+    "off": 100,
+    "sale": 379,
+    "pct": 20.9,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/34575/"
+   },
+   {
+    "name": "DORITOS 多力多滋迷你脆星級小吃箱",
+    "item_no": "237556",
+    "orig": 329,
+    "off": 70,
+    "sale": 259,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/241343/"
+   },
+   {
+    "name": "MONBANA 巧克力法蘭酥",
+    "item_no": "136250",
+    "orig": 399,
+    "off": 100,
+    "sale": 299,
+    "pct": 25.1,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/30957/"
+   },
+   {
+    "name": "HWA YUAN 華元薯格格酸奶洋蔥口味",
+    "item_no": "117731",
+    "orig": 159,
+    "off": 34,
+    "sale": 125,
+    "pct": 21.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/35920/"
+   },
+   {
+    "name": "歐式高纖穀粒長棍麵包4入",
+    "item_no": "151993",
+    "orig": 299,
+    "off": 45,
+    "sale": 254,
+    "pct": 15.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/200984/"
+   },
+   {
+    "name": "NESTLE 雀巢纖怡莓果＆草莓穀物棒",
+    "item_no": "227818",
+    "orig": 479,
+    "off": 110,
+    "sale": 369,
+    "pct": 23.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/105382/"
+   },
+   {
+    "name": "BARISTA 西雅圖冰拿鐵濃焦糖風味",
+    "item_no": "146963",
+    "orig": 449,
+    "off": 100,
+    "sale": 349,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/140540/"
+   },
+   {
+    "name": "NESCAFE 雀巢西西里風檸檬咖啡",
+    "item_no": "150636",
+    "orig": 449,
+    "off": 100,
+    "sale": 349,
+    "pct": 22.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/177386/"
+   },
+   {
+    "name": "NESCAFE 雀巢金牌冰萃濾袋雙口味組",
+    "item_no": "332545",
+    "orig": 429,
+    "off": 130,
+    "sale": 299,
+    "pct": 30.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/241236/"
+   },
+   {
+    "name": "STARBUCKS 早餐綜合咖啡豆",
+    "item_no": "614575",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/36823/"
+   },
+   {
+    "name": "O.S.F 2-IN-1 老舊金山拿鐵二合一",
+    "item_no": "294541",
+    "orig": 769,
+    "off": 160,
+    "sale": 609,
+    "pct": 20.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/36557/"
+   },
+   {
+    "name": "MATSU 馬祖高梁酒58度",
+    "item_no": "132202",
+    "orig": 369,
+    "off": 100,
+    "sale": 269,
+    "pct": 27.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/37600/"
+   },
+   {
+    "name": "GRANT’S 格蘭夏艷香橙威士忌風味酒",
+    "item_no": "143732",
+    "orig": 599,
+    "off": 160,
+    "sale": 439,
+    "pct": 26.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/130293/"
+   },
+   {
+    "name": "GLICO 格力高無糖杏仁果飲",
+    "item_no": "235621",
+    "orig": 339,
+    "off": 84,
+    "sale": 255,
+    "pct": 24.8,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/283169/"
+   },
+   {
+    "name": "AGV 愛之味油切分解茶",
+    "item_no": "160589",
+    "orig": 469,
+    "off": 100,
+    "sale": 369,
+    "pct": 21.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/247452/"
+   },
+   {
+    "name": "YAKULT 養樂多300活菌發酵乳",
+    "item_no": "183598",
+    "orig": 225,
+    "off": 46,
+    "sale": 179,
+    "pct": 20.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/234614/"
+   },
+   {
+    "name": "RNOX 馬卡龍陶瓷餐盤 6件組",
+    "item_no": "8527827",
+    "orig": 539,
+    "off": 240,
+    "sale": 299,
+    "pct": 44.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/268973/"
+   },
+   {
+    "name": "LOCKNLOCK 彈蓋不鏽鋼保冷保溫杯 2件組",
+    "item_no": "678574",
+    "orig": 679,
+    "off": 140,
+    "sale": 539,
+    "pct": 20.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214901/"
+   },
+   {
+    "name": "DISNEY 迪士尼不鏽鋼水壺",
+    "item_no": "8528210",
+    "orig": 379,
+    "off": 80,
+    "sale": 299,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266554/"
+   },
+   {
+    "name": "TEFAL 鈦金系列不沾刀具附刀套 3件組",
+    "item_no": "665347",
+    "orig": 689,
+    "off": 160,
+    "sale": 529,
+    "pct": 23.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/218843/"
+   },
+   {
+    "name": "TOTALLY BAMBOO 竹製砧板/點心盤 美國地圖造型",
+    "item_no": "159887",
+    "orig": 859,
+    "off": 360,
+    "sale": 499,
+    "pct": 41.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/253492/"
+   },
+   {
+    "name": "SANHO 三禾鈦炒鍋 32公分含蓋",
+    "item_no": "8526385",
+    "orig": 2799,
+    "off": 800,
+    "sale": 1999,
+    "pct": 28.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282536/"
+   },
+   {
+    "name": "HENCKELS ARAGON 不鏽鋼蒸籠+單柄湯鍋含蓋3件組",
+    "item_no": "162380",
+    "orig": 1759,
+    "off": 360,
+    "sale": 1399,
+    "pct": 20.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281024/"
+   },
+   {
+    "name": "ZOJIRUSHI 象印不鏽鋼真空保冷保溫瓶",
+    "item_no": "146824",
+    "orig": 1559,
+    "off": 400,
+    "sale": 1159,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/142699/"
+   },
+   {
+    "name": "THERMOFLASK 不鏽鋼保冷保溫馬克杯2件組",
+    "item_no": "1327684",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266849/"
+   },
+   {
+    "name": "OXO 單耳塑膠輕鬆看量杯3件組",
+    "item_no": "1326070",
+    "orig": 649,
+    "off": 150,
+    "sale": 499,
+    "pct": 23.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266546/"
+   },
+   {
+    "name": "PYREX x MOOMIN 方形玻璃保鮮盒含蓋8件組",
+    "item_no": "170374",
+    "orig": 869,
+    "off": 180,
+    "sale": 689,
+    "pct": 20.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280264/"
+   },
+   {
+    "name": "SAND+FOG 香氛除臭噴霧",
+    "item_no": "163134",
+    "orig": 479,
+    "off": 100,
+    "sale": 379,
+    "pct": 20.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280261/"
+   },
+   {
+    "name": "TEMPUR 星動枕",
+    "item_no": "159280",
+    "orig": 3249,
+    "off": 650,
+    "sale": 2599,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/273852/"
+   },
+   {
+    "name": "LIFE COMFORT 兒童舒適毯",
+    "item_no": "162280",
+    "orig": 329,
+    "off": 70,
+    "sale": 259,
+    "pct": 21.3,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/272626/"
+   },
+   {
+    "name": "CALIPHIL 科技長纖雲朵被",
+    "item_no": "162981",
+    "orig": 2199,
+    "off": 440,
+    "sale": 1759,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280433/"
+   },
+   {
+    "name": "LIFETIME 工業級六呎折疊桌",
+    "item_no": "1375005",
+    "orig": 1499,
+    "off": 350,
+    "sale": 1149,
+    "pct": 23.3,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/41289/"
+   },
+   {
+    "name": "ANIMATED 聖誕玩偶音樂裝飾2件組",
+    "item_no": "693793",
+    "orig": 999,
+    "off": 400,
+    "sale": 599,
+    "pct": 40.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/271067/"
+   },
+   {
+    "name": "STAKMORE 實木摺疊椅",
+    "item_no": "1783020",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/256231/"
+   },
+   {
+    "name": "4.5吋聖誕絨毛裝飾6件組",
+    "item_no": "1851470",
+    "orig": 429,
+    "off": 110,
+    "sale": 319,
+    "pct": 25.6,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/211771/"
+   },
+   {
+    "name": "PLAY-DOH 培樂多早餐吧遊戲組",
+    "item_no": "8527319",
+    "orig": 779,
+    "off": 200,
+    "sale": 579,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/273008/"
+   },
+   {
+    "name": "LEGO DISNEY 43248 腦筋急轉彎2 情感方塊",
+    "item_no": "156723",
+    "orig": 899,
+    "off": 250,
+    "sale": 649,
+    "pct": 27.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/216424/"
+   },
+   {
+    "name": "DISNEY WINNIE THE POOH 卡通拼圖 20入",
+    "item_no": "8527601",
+    "orig": 679,
+    "off": 166,
+    "sale": 513,
+    "pct": 24.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/279934/"
+   },
+   {
+    "name": "DISNEY Q版公主含造型配件",
+    "item_no": "1784991",
+    "orig": 749,
+    "off": 190,
+    "sale": 559,
+    "pct": 25.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214289/"
+   },
+   {
+    "name": "MINI FORCE 超級戰警 審判泰坦",
+    "item_no": "164260",
+    "orig": 3799,
+    "off": 800,
+    "sale": 2999,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/272000/"
+   },
+   {
+    "name": "LEGO SUPER HEROS 76356 猛毒胸像",
+    "item_no": "163210",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282552/"
+   },
+   {
+    "name": "LEGO DISNEY 43269 101忠狗小狗",
+    "item_no": "163213",
+    "orig": 3449,
+    "off": 700,
+    "sale": 2749,
+    "pct": 20.3,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/282567/"
+   },
+   {
+    "name": "ASTON MARTIN F1兒童電動玩具車",
+    "item_no": "150557",
+    "orig": 4999,
+    "off": 1500,
+    "sale": 3499,
+    "pct": 30.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/167097/"
+   },
+   {
+    "name": "TOMMY HILFIGER 女內褲五入組",
+    "item_no": "1941418",
+    "orig": 749,
+    "off": 160,
+    "sale": 589,
+    "pct": 21.4,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/259540/"
+   },
+   {
+    "name": "ADIDAS 遮陽帽(UPF50)",
+    "item_no": "1307681",
+    "orig": 539,
+    "off": 140,
+    "sale": 399,
+    "pct": 26.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/46900/"
+   },
+   {
+    "name": "HALSTON 女保暖褲襪兩入組",
+    "item_no": "1925490",
+    "orig": 599,
+    "off": 130,
+    "sale": 469,
+    "pct": 21.7,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/272672/"
+   },
+   {
+    "name": "NEW BALANCE 男中筒襪五入",
+    "item_no": "161376",
+    "orig": 425,
+    "off": 90,
+    "sale": 335,
+    "pct": 21.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/272686/"
+   },
+   {
+    "name": "BEARPAW 女中筒襪六入組",
+    "item_no": "1908122",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/274472/"
+   },
+   {
+    "name": "32 DEGREES 兒童保暖衣兩件組",
+    "item_no": "144743",
+    "orig": 399,
+    "off": 100,
+    "sale": 299,
+    "pct": 25.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/153621/"
+   },
+   {
+    "name": "CODES COMBINE 女內褲五入組",
+    "item_no": "681993",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/280063/"
+   },
+   {
+    "name": "CODES COMBINE 女無網圈內衣兩入組",
+    "item_no": "686974",
+    "orig": 899,
+    "off": 180,
+    "sale": 719,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/280011/"
+   },
+   {
+    "name": "HAVAIANAS 男夾腳拖鞋",
+    "item_no": "1763737",
+    "orig": 549,
+    "off": 150,
+    "sale": 399,
+    "pct": 27.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/263536/"
+   },
+   {
+    "name": "HEAD 女用可觸屏運動保暖手套",
+    "item_no": "1601706",
+    "orig": 439,
+    "off": 170,
+    "sale": 269,
+    "pct": 38.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/45172/"
+   },
+   {
+    "name": "HEAD 可觸屏運動保暖手套",
+    "item_no": "1601707",
+    "orig": 489,
+    "off": 170,
+    "sale": 319,
+    "pct": 34.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/45170/"
+   },
+   {
+    "name": "HEAD 防潑水可觸屏手套 黑色",
+    "item_no": "1601703",
+    "orig": 549,
+    "off": 190,
+    "sale": 359,
+    "pct": 34.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/45168/"
+   },
+   {
+    "name": "PALLADIUM 男鯊齒鞋",
+    "item_no": "156946",
+    "orig": 2799,
+    "off": 600,
+    "sale": 2199,
+    "pct": 21.4,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/246514/"
+   },
+   {
+    "name": "PUMA 男慢跑鞋",
+    "item_no": "2006970",
+    "orig": 1569,
+    "off": 340,
+    "sale": 1229,
+    "pct": 21.7,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/278822/"
+   },
+   {
+    "name": "STEVE MADDEN 女針織布面拖鞋",
+    "item_no": "1953732",
+    "orig": 799,
+    "off": 200,
+    "sale": 599,
+    "pct": 25.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/261703/"
+   },
+   {
+    "name": "PALLADIUM 女鯊齒鞋",
+    "item_no": "156947",
+    "orig": 2799,
+    "off": 600,
+    "sale": 2199,
+    "pct": 21.4,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/246510/"
+   },
+   {
+    "name": "CATERPILLAR 棒球帽",
+    "item_no": "159689",
+    "orig": 549,
+    "off": 150,
+    "sale": 399,
+    "pct": 27.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/264688/"
+   },
+   {
+    "name": "AS 100% 男日本製純羊毛衛生衣",
+    "item_no": "153819",
+    "orig": 1499,
+    "off": 300,
+    "sale": 1199,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/282657/"
+   },
+   {
+    "name": "PUMA 男機能型保暖底層衣褲套組",
+    "item_no": "1930280",
+    "orig": 769,
+    "off": 170,
+    "sale": 599,
+    "pct": 22.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/277423/"
+   },
+   {
+    "name": "32 DEGREES 男保暖褲兩件組",
+    "item_no": "1307819",
+    "orig": 579,
+    "off": 130,
+    "sale": 449,
+    "pct": 22.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280116/"
+   },
+   {
+    "name": "32 DEGREES 女羽絨背心",
+    "item_no": "2010332",
+    "orig": 799,
+    "off": 170,
+    "sale": 629,
+    "pct": 21.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/266150/"
+   },
+   {
+    "name": "SHL BY SAHOLEA 森歐黎漾山茶花洗髮露",
+    "item_no": "160698",
+    "orig": 559,
+    "off": 130,
+    "sale": 429,
+    "pct": 23.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/283124/"
+   },
+   {
+    "name": "SOFY 蘇菲超熟睡夜用安心褲 XL號",
+    "item_no": "160908",
+    "orig": 789,
+    "off": 170,
+    "sale": 619,
+    "pct": 21.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283163/"
+   },
+   {
+    "name": "LISTERINE 李施德霖全效護理漱口水",
+    "item_no": "141516",
+    "orig": 779,
+    "off": 230,
+    "sale": 549,
+    "pct": 29.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/88254/"
+   },
+   {
+    "name": "SOFY 蘇菲超熟睡夜用安心褲 M-L號",
+    "item_no": "160907",
+    "orig": 789,
+    "off": 170,
+    "sale": 619,
+    "pct": 21.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283157/"
+   },
+   {
+    "name": "CATH KIDSTON 身體保濕霜",
+    "item_no": "596356",
+    "orig": 499,
+    "off": 120,
+    "sale": 379,
+    "pct": 24.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/265817/"
+   },
+   {
+    "name": "CREST 隨身牙齒美白筆",
+    "item_no": "161599",
+    "orig": 1099,
+    "off": 300,
+    "sale": 799,
+    "pct": 27.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282641/"
+   },
+   {
+    "name": "ELIZABETH ARDEN 白茶香氛組",
+    "item_no": "159478",
+    "orig": 1999,
+    "off": 500,
+    "sale": 1499,
+    "pct": 25.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/257081/"
+   },
+   {
+    "name": "PANTENE 潘婷3分鐘奇蹟護髮精華素",
+    "item_no": "259620",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280891/"
+   },
+   {
+    "name": "OLAY 膠原胜肽精華液",
+    "item_no": "152949",
+    "orig": 1299,
+    "off": 310,
+    "sale": 989,
+    "pct": 23.9,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/220051/"
+   },
+   {
+    "name": "BIODERMA 貝膚黛瑪舒敏潔膚液組合",
+    "item_no": "236795",
+    "orig": 1849,
+    "off": 450,
+    "sale": 1399,
+    "pct": 24.3,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281898/"
+   },
+   {
+    "name": "BELIF 紫芹潤澤炸彈霜",
+    "item_no": "254032",
+    "orig": 949,
+    "off": 230,
+    "sale": 719,
+    "pct": 24.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282465/"
+   },
+   {
+    "name": "SOFY 蘇菲輕薄貼合衛生棉 30公分",
+    "item_no": "160910",
+    "orig": 689,
+    "off": 150,
+    "sale": 539,
+    "pct": 21.8,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/278772/"
+   },
+   {
+    "name": "CNP 微導粉潤安瓶",
+    "item_no": "159748",
+    "orig": 979,
+    "off": 210,
+    "sale": 769,
+    "pct": 21.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282697/"
+   },
+   {
+    "name": "L’OREAL 巴黎萊雅金緻護髮精油組",
+    "item_no": "1328989",
+    "orig": 839,
+    "off": 180,
+    "sale": 659,
+    "pct": 21.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280997/"
+   },
+   {
+    "name": "GILLETTE 吉列極光賽車系列刮鬍刀組",
+    "item_no": "246137",
+    "orig": 1339,
+    "off": 420,
+    "sale": 919,
+    "pct": 31.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280394/"
+   },
+   {
+    "name": "SOFY 蘇菲輕薄貼合衛生棉 26公分",
+    "item_no": "160909",
+    "orig": 519,
+    "off": 120,
+    "sale": 399,
+    "pct": 23.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/278755/"
+   },
+   {
+    "name": "RED COW 紅牛聰勁濃縮乳清蛋白 烏龍奶茶",
+    "item_no": "161377",
+    "orig": 1999,
+    "off": 400,
+    "sale": 1599,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/265258/"
+   },
+   {
+    "name": "JAMIESON 維生素C+D咀嚼錠",
+    "item_no": "223351",
+    "orig": 869,
+    "off": 270,
+    "sale": 599,
+    "pct": 31.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/248054/"
+   },
+   {
+    "name": "MON PETIT 貓倍麗小鮮肉泥",
+    "item_no": "117068",
+    "orig": 699,
+    "off": 200,
+    "sale": 499,
+    "pct": 28.6,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/51872/"
+   },
+   {
+    "name": "MON PETIT 貓倍麗雙拼主食罐組",
+    "item_no": "147228",
+    "orig": 569,
+    "off": 150,
+    "sale": 419,
+    "pct": 26.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/150373/"
+   },
+   {
+    "name": "GRANTCLASSIC 八力架機車手機架含定位倉",
+    "item_no": "163085",
+    "orig": 899,
+    "off": 230,
+    "sale": 669,
+    "pct": 25.6,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/279517/"
+   },
+   {
+    "name": "ORANGE 胎壓監測系統 P520",
+    "item_no": "163090",
+    "orig": 3749,
+    "off": 950,
+    "sale": 2799,
+    "pct": 25.3,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/280367/"
+   },
+   {
+    "name": "SKECHERS 人體工學腰靠坐墊套組",
+    "item_no": "163512",
+    "orig": 979,
+    "off": 200,
+    "sale": 779,
+    "pct": 20.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/278704/"
+   },
+   {
+    "name": "M2R 全罩式雙鏡安全帽 ST-303",
+    "item_no": "148152",
+    "orig": 1999,
+    "off": 600,
+    "sale": 1399,
+    "pct": 30.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/154556/"
+   },
+   {
+    "name": "SOFT99 爆撥水噴槍鍍膜劑",
+    "item_no": "163148",
+    "orig": 879,
+    "off": 224,
+    "sale": 655,
+    "pct": 25.5,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/277384/"
+   },
+   {
+    "name": "MAXSTAR 太星電工速噴滅水基型滅火劑兩入",
+    "item_no": "135059",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/281037/"
+   },
+   {
+    "name": "KC 多功能充電式工具燈 3500流明",
+    "item_no": "2015637",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/278046/"
+   },
+   {
+    "name": "BOSCH 博世12V鋰電震動電鑽附鑽頭",
+    "item_no": "138535",
+    "orig": 4179,
+    "off": 900,
+    "sale": 3279,
+    "pct": 21.5,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/49679/"
+   },
+   {
+    "name": "KITCHENWAY 陶瓷塗層萬用IH烤盤 34公分",
+    "item_no": "162872",
+    "orig": 1099,
+    "off": 224,
+    "sale": 875,
+    "pct": 20.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/268685/"
+   },
+   {
+    "name": "LEGO 保溫保冷袋",
+    "item_no": "159727",
+    "orig": 639,
+    "off": 140,
+    "sale": 499,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/252928/"
+   },
+   {
+    "name": "ACER ES SERIES 7 電動滑板車",
+    "item_no": "151497",
+    "orig": 24999,
+    "off": 6000,
+    "sale": 18999,
+    "pct": 24.0,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/222001/"
+   },
+   {
+    "name": "IGLOO 18.9公升保冷桶",
+    "item_no": "1872201",
+    "orig": 1659,
+    "off": 860,
+    "sale": 799,
+    "pct": 51.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/254270/"
+   }
+  ],
+  "2026-11-27": [
+   {
+    "name": "LG AIR PURIFIER 360度空氣清淨機 AS651DWHO",
+    "item_no": "136662",
+    "orig": 15399,
+    "off": 3400,
+    "sale": 11999,
+    "pct": 22.1,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/48152/"
+   },
+   {
+    "name": "ELECTROLUX 伊萊克斯微波爐 20公升 EMM20K26B",
+    "item_no": "162973",
+    "orig": 2189,
+    "off": 650,
+    "sale": 1539,
+    "pct": 29.7,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/281928/"
+   },
+   {
+    "name": "ELECTROLUX 11/7KG蒸氣滾筒洗脫烘衣機 EWW1123P5WC",
+    "item_no": "151339",
+    "orig": 24999,
+    "off": 6000,
+    "sale": 18999,
+    "pct": 24.0,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/183171/"
+   },
+   {
+    "name": "BOSE 兩件式家庭劇院組",
+    "item_no": "142073",
+    "orig": 29999,
+    "off": 9000,
+    "sale": 20999,
+    "pct": 30.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/89530/"
+   },
+   {
+    "name": "UE WONDERBOOM 4 防水無線藍牙揚聲器二入",
+    "item_no": "148471",
+    "orig": 3999,
+    "off": 1000,
+    "sale": 2999,
+    "pct": 25.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/194478/"
+   },
+   {
+    "name": "DREAME 追覓洗地機 H14 PRO",
+    "item_no": "164629",
+    "orig": 8999,
+    "off": 1800,
+    "sale": 7199,
+    "pct": 20.0,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/282477/"
+   },
+   {
+    "name": "RECOLTE 溫控電熱水杯 REK-1",
+    "item_no": "160453",
+    "orig": 1539,
+    "off": 320,
+    "sale": 1219,
+    "pct": 20.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/283102/"
+   },
+   {
+    "name": "INFINITY X1 充電感應式櫥櫃燈3入",
+    "item_no": "1938108",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/271435/"
+   },
+   {
+    "name": "CUISINART 美膳雅全自動義式咖啡機 EM-550TW",
+    "item_no": "162338",
+    "orig": 12499,
+    "off": 2800,
+    "sale": 9699,
+    "pct": 22.4,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/283501/"
+   },
+   {
+    "name": "BALMUDA REBAKER 烤麵包機",
+    "item_no": "162974",
+    "orig": 6489,
+    "off": 1500,
+    "sale": 4989,
+    "pct": 23.1,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/282964/"
+   },
+   {
+    "name": "LAIFEN 徠芬高速吹風機 MINI",
+    "item_no": "163035",
+    "orig": 2559,
+    "off": 570,
+    "sale": 1989,
+    "pct": 22.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282523/"
+   },
+   {
+    "name": "PHILIPS 飛利浦充電式護齦音波牙刷 雙握柄/四刷頭 HX3792",
+    "item_no": "144255",
+    "orig": 8499,
+    "off": 1910,
+    "sale": 6589,
+    "pct": 22.5,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/119346/"
+   },
+   {
+    "name": "PHILIPS 電動沖牙機 單入組/六噴嘴 HX3286",
+    "item_no": "161124",
+    "orig": 3279,
+    "off": 700,
+    "sale": 2579,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/256069/"
+   },
+   {
+    "name": "PANASONIC 溫感氣動足腿按摩靴 EW-RA190",
+    "item_no": "164161",
+    "orig": 9899,
+    "off": 2000,
+    "sale": 7899,
+    "pct": 20.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280920/"
+   },
+   {
+    "name": "EUFY 三合一掃地機器人E20 T2070",
+    "item_no": "157135",
+    "orig": 9789,
+    "off": 2000,
+    "sale": 7789,
+    "pct": 20.4,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/223837/"
+   },
+   {
+    "name": "ELECTROLUX 伊萊克斯集塵無線吸塵器 EFP92715SW",
+    "item_no": "163009",
+    "orig": 16989,
+    "off": 5250,
+    "sale": 11739,
+    "pct": 30.9,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/280931/"
+   },
+   {
+    "name": "LAIFEN 徠芬P3攜帶型刮鬍刀",
+    "item_no": "163007",
+    "orig": 2899,
+    "off": 600,
+    "sale": 2299,
+    "pct": 20.7,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280387/"
+   },
+   {
+    "name": "PHILIPS 飛利浦手持式蒸氣掛燙機 STH5030",
+    "item_no": "162969",
+    "orig": 1499,
+    "off": 320,
+    "sale": 1179,
+    "pct": 21.3,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/279539/"
+   },
+   {
+    "name": "ELECTROLUX 伊萊克斯玻璃智能溫控壺 E7GK1-73BP",
+    "item_no": "164155",
+    "orig": 1499,
+    "off": 320,
+    "sale": 1179,
+    "pct": 21.3,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280957/"
+   },
+   {
+    "name": "ORAL-B 歐樂B 微震科技電動牙刷 IO 3",
+    "item_no": "161458",
+    "orig": 5599,
+    "off": 1170,
+    "sale": 4429,
+    "pct": 20.9,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280951/"
+   },
+   {
+    "name": "ELECTROLUX 伊萊克斯電水壺1.7公升",
+    "item_no": "162972",
+    "orig": 1479,
+    "off": 440,
+    "sale": 1039,
+    "pct": 29.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/283096/"
+   },
+   {
+    "name": "CUISINART 美膳雅17公升氣炸烤箱 CTOA-130PC3TW",
+    "item_no": "136546",
+    "orig": 8199,
+    "off": 2200,
+    "sale": 5999,
+    "pct": 26.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/47952/"
+   },
+   {
+    "name": "KARCHER 德國凱馳高壓清洗機 K3",
+    "item_no": "148768",
+    "orig": 6699,
+    "off": 1400,
+    "sale": 5299,
+    "pct": 20.9,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/167360/"
+   },
+   {
+    "name": "OSRAM 歐司朗晶燦搖控吸頂燈",
+    "item_no": "155091",
+    "orig": 2699,
+    "off": 750,
+    "sale": 1949,
+    "pct": 27.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/221472/"
+   },
+   {
+    "name": "PHILIPS 飛利浦調光調色吸頂燈",
+    "item_no": "147349",
+    "orig": 6599,
+    "off": 1700,
+    "sale": 4899,
+    "pct": 25.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/154516/"
+   },
+   {
+    "name": "SHARP 夏普清淨除濕機12公升 DW-CA12FT-S 能效一級",
+    "item_no": "158448",
+    "orig": 14399,
+    "off": 3900,
+    "sale": 10499,
+    "pct": 27.1,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/235269/"
+   },
+   {
+    "name": "PHILIPS P1 PRO 護眼檯燈",
+    "item_no": "162218",
+    "orig": 1449,
+    "off": 300,
+    "sale": 1149,
+    "pct": 20.7,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/282606/"
+   },
+   {
+    "name": "SOODATEK GAN PD140W 氮化鎵急速充電USB-C套裝",
+    "item_no": "157488",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/245942/"
+   },
+   {
+    "name": "ACER 15.6吋可攜帶式螢幕 PM161QJ",
+    "item_no": "1884152",
+    "orig": 2559,
+    "off": 560,
+    "sale": 1999,
+    "pct": 21.9,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/198904/"
+   },
+   {
+    "name": "MONOCOZZI 手機殼含保護貼IPHONE 17 / 18 PRO/PRO MAX",
+    "item_no": "162942",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/268299/"
+   },
+   {
+    "name": "TP-LINK 旋轉式WI-FI攝影機 C212",
+    "item_no": "154100",
+    "orig": 799,
+    "off": 170,
+    "sale": 629,
+    "pct": 21.3,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/218205/"
+   },
+   {
+    "name": "JBL 便攜式派對藍牙喇叭麥克風",
+    "item_no": "159705",
+    "orig": 9999,
+    "off": 2000,
+    "sale": 7999,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/254530/"
+   },
+   {
+    "name": "ASUS PROART 無線滑鼠 MD301",
+    "item_no": "164028",
+    "orig": 2779,
+    "off": 590,
+    "sale": 2189,
+    "pct": 21.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281912/"
+   },
+   {
+    "name": "PREDATOR 有線青軸鍵盤中文注音 AETHON 303",
+    "item_no": "159185",
+    "orig": 1099,
+    "off": 224,
+    "sale": 875,
+    "pct": 20.4,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/249898/"
+   },
+   {
+    "name": "STEELSERIES 有線電競耳機麥克風 ARCTIS NOVA PRO X",
+    "item_no": "163536",
+    "orig": 5499,
+    "off": 1100,
+    "sale": 4399,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281921/"
+   },
+   {
+    "name": "ROG 無線藍牙耳機",
+    "item_no": "163533",
+    "orig": 4899,
+    "off": 1000,
+    "sale": 3899,
+    "pct": 20.4,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/281859/"
+   },
+   {
+    "name": "SENNHEISER 真無線半開放式耳機 OTW1",
+    "item_no": "156155",
+    "orig": 3699,
+    "off": 1300,
+    "sale": 2399,
+    "pct": 35.1,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/235342/"
+   },
+   {
+    "name": "ORANGE HOUSE 橘子工坊天然制菌除臭酵素洗衣膠囊",
+    "item_no": "149481",
+    "orig": 589,
+    "off": 180,
+    "sale": 409,
+    "pct": 30.6,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/177757/"
+   },
+   {
+    "name": "IRIS OHYAMA 手握式暖暖包 16小時持續恆溫/60入",
+    "item_no": "145579",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/145882/"
+   },
+   {
+    "name": "KOBAYASHI 小白兔貼式暖暖包",
+    "item_no": "101046",
+    "orig": 419,
+    "off": 90,
+    "sale": 329,
+    "pct": 21.5,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/42725/"
+   },
+   {
+    "name": "IMABARI TOWEL JAPAN 日本今治純棉毛巾三入組",
+    "item_no": "126387",
+    "orig": 465,
+    "off": 140,
+    "sale": 325,
+    "pct": 30.1,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/42463/"
+   },
+   {
+    "name": "湯悅雙人一泊三食住宿券",
+    "item_no": "145693",
+    "orig": 6999,
+    "off": 1400,
+    "sale": 5599,
+    "pct": 20.0,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/143429/"
+   },
+   {
+    "name": "KUNDAL 塔羅香氛擴香組",
+    "item_no": "163115",
+    "orig": 749,
+    "off": 150,
+    "sale": 599,
+    "pct": 20.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283074/"
+   },
+   {
+    "name": "CLEVERMADE 摺疊購物車",
+    "item_no": "2796150",
+    "orig": 1155,
+    "off": 256,
+    "sale": 899,
+    "pct": 22.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/237392/"
+   },
+   {
+    "name": "KOHLER UNDERSCORE 電熱毛巾架110V",
+    "item_no": "164044",
+    "orig": 7999,
+    "off": 1700,
+    "sale": 6299,
+    "pct": 21.3,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/281031/"
+   },
+   {
+    "name": "DORMAKABA 四合一推拉智慧鎖 AS850",
+    "item_no": "147390",
+    "orig": 18999,
+    "off": 4100,
+    "sale": 14899,
+    "pct": 21.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/238861/"
+   },
+   {
+    "name": "SPACEMADE 多功能摺疊推車",
+    "item_no": "1937904",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/241468/"
+   },
+   {
+    "name": "I-MEI 義美生機甜心草莓",
+    "item_no": "144658",
+    "orig": 299,
+    "off": 60,
+    "sale": 239,
+    "pct": 20.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/113879/"
+   },
+   {
+    "name": "產銷履歷椪柑",
+    "item_no": "79533",
+    "orig": 199,
+    "off": 30,
+    "sale": 169,
+    "pct": 15.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/33524/"
+   },
+   {
+    "name": "熟凍松葉蟹拼盤",
+    "item_no": "415653",
+    "orig": 1699,
+    "off": 500,
+    "sale": 1199,
+    "pct": 29.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/265440/"
+   },
+   {
+    "name": "JINBO 貓山王海鹽榴槤冰淇淋",
+    "item_no": "144661",
+    "orig": 679,
+    "off": 150,
+    "sale": 529,
+    "pct": 22.1,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/115900/"
+   },
+   {
+    "name": "RED DRAGON 紅龍冷凍雞塊",
+    "item_no": "18382",
+    "orig": 479,
+    "off": 100,
+    "sale": 379,
+    "pct": 20.9,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/34575/"
+   },
+   {
+    "name": "WANCHAI 灣仔碼頭脆皮煎餃四包組",
+    "item_no": "163357",
+    "orig": 479,
+    "off": 110,
+    "sale": 369,
+    "pct": 23.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/211954/"
+   },
+   {
+    "name": "QUAKER 黃金麩片燕麥片",
+    "item_no": "108128",
+    "orig": 239,
+    "off": 50,
+    "sale": 189,
+    "pct": 20.9,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/36645/"
+   },
+   {
+    "name": "BREWER’S ADVENT CALENDAR 2026德國綜合啤酒組",
+    "item_no": "612833",
+    "orig": 1899,
+    "off": 380,
+    "sale": 1519,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/37732/"
+   },
+   {
+    "name": "KOH 酷椰嶼純椰子水",
+    "item_no": "154461",
+    "orig": 439,
+    "off": 100,
+    "sale": 339,
+    "pct": 22.8,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/208478/"
+   },
+   {
+    "name": "MAN VINTNERS 南非紅葡萄酒",
+    "item_no": "74940",
+    "orig": 249,
+    "off": 64,
+    "sale": 185,
+    "pct": 25.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/38011/"
+   },
+   {
+    "name": "MAN VINTNERS 南非白葡萄酒",
+    "item_no": "69378",
+    "orig": 249,
+    "off": 64,
+    "sale": 185,
+    "pct": 25.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/38001/"
+   },
+   {
+    "name": "JIM BEAM 金賓波本威士忌黑櫻桃利口酒",
+    "item_no": "161346",
+    "orig": 599,
+    "off": 149,
+    "sale": 450,
+    "pct": 24.9,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/275439/"
+   },
+   {
+    "name": "JACK DANIEL’S 傑克丹尼田納西肉桂風味利口酒",
+    "item_no": "163965",
+    "orig": 839,
+    "off": 210,
+    "sale": 629,
+    "pct": 25.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/278224/"
+   },
+   {
+    "name": "IRIS OHYAMA 富士山檸檬風味強氣泡水 環保無標纖款",
+    "item_no": "150350",
+    "orig": 369,
+    "off": 74,
+    "sale": 295,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/188386/"
+   },
+   {
+    "name": "TEFAL 特福巧變精靈鍋具奶茶色含蓋6件組",
+    "item_no": "141472",
+    "orig": 3899,
+    "off": 1100,
+    "sale": 2799,
+    "pct": 28.2,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/220865/"
+   },
+   {
+    "name": "HENCKELS ARAGON 不鏽鋼蒸籠+單柄湯鍋含蓋3件組",
+    "item_no": "162380",
+    "orig": 1759,
+    "off": 360,
+    "sale": 1399,
+    "pct": 20.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281024/"
+   },
+   {
+    "name": "OXO POP 按壓密封塑膠保鮮盒含蓋及湯匙10件組",
+    "item_no": "1901779",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280978/"
+   },
+   {
+    "name": "LE CREUSET 鑄鐵圓形燉鍋含蓋 24公分/3.4公升",
+    "item_no": "161973",
+    "orig": 5699,
+    "off": 1200,
+    "sale": 4499,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/283493/"
+   },
+   {
+    "name": "OXO 單耳塑膠輕鬆看量杯3件組",
+    "item_no": "1326070",
+    "orig": 649,
+    "off": 150,
+    "sale": 499,
+    "pct": 23.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266546/"
+   },
+   {
+    "name": "THERMOFLASK 不鏽鋼保冷保溫馬克杯2件組",
+    "item_no": "1327684",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266849/"
+   },
+   {
+    "name": "ZOJIRUSHI 象印不鏽鋼真空保冷保溫瓶",
+    "item_no": "146824",
+    "orig": 1559,
+    "off": 400,
+    "sale": 1159,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/142699/"
+   },
+   {
+    "name": "PYREX x MOOMIN 方形玻璃保鮮盒含蓋8件組",
+    "item_no": "170374",
+    "orig": 869,
+    "off": 180,
+    "sale": 689,
+    "pct": 20.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280264/"
+   },
+   {
+    "name": "SAND+FOG 香氛除臭噴霧",
+    "item_no": "163134",
+    "orig": 479,
+    "off": 100,
+    "sale": 379,
+    "pct": 20.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280261/"
+   },
+   {
+    "name": "AIRIA LIVING 旅行記憶棉頸枕",
+    "item_no": "696648",
+    "orig": 379,
+    "off": 80,
+    "sale": 299,
+    "pct": 21.1,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280911/"
+   },
+   {
+    "name": "FRYE LUXE FAUX FUR THROW 仿毛皮保暖毯",
+    "item_no": "286997",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/277804/"
+   },
+   {
+    "name": "KENSINGTON 長型地毯",
+    "item_no": "1901577",
+    "orig": 489,
+    "off": 100,
+    "sale": 389,
+    "pct": 20.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/276857/"
+   },
+   {
+    "name": "TEMPUR 星動枕",
+    "item_no": "159280",
+    "orig": 3249,
+    "off": 650,
+    "sale": 2599,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/273852/"
+   },
+   {
+    "name": "BEURER 博依長效型電熱墊 TS23單人",
+    "item_no": "592905",
+    "orig": 1999,
+    "off": 410,
+    "sale": 1589,
+    "pct": 20.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214860/"
+   },
+   {
+    "name": "MORISHITA 科技纖維支撐單人床墊",
+    "item_no": "661888",
+    "orig": 3599,
+    "off": 770,
+    "sale": 2829,
+    "pct": 21.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/202387/"
+   },
+   {
+    "name": "CASUAL LIVING 絨毛長抱枕",
+    "item_no": "162283",
+    "orig": 629,
+    "off": 130,
+    "sale": 499,
+    "pct": 20.7,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/274817/"
+   },
+   {
+    "name": "LIFETIME 工業級六呎折疊桌",
+    "item_no": "1375005",
+    "orig": 1499,
+    "off": 350,
+    "sale": 1149,
+    "pct": 23.3,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/41289/"
+   },
+   {
+    "name": "MAMY POKO 滿意寶寶 寶可夢晚安褲 男孩L號 男孩XL-XXL 女孩L號 女孩XL-XXL",
+    "item_no": "153638",
+    "orig": 1245,
+    "off": 256,
+    "sale": 989,
+    "pct": 20.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/222356/"
+   },
+   {
+    "name": "LEGO DISNEY 43248 腦筋急轉彎2 情感方塊",
+    "item_no": "156723",
+    "orig": 899,
+    "off": 250,
+    "sale": 649,
+    "pct": 27.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/216424/"
+   },
+   {
+    "name": "PLAY-DOH 培樂多早餐吧遊戲組",
+    "item_no": "8527319",
+    "orig": 779,
+    "off": 200,
+    "sale": 579,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/273008/"
+   },
+   {
+    "name": "DISNEY WINNIE THE POOH 卡通拼圖 20入",
+    "item_no": "8527601",
+    "orig": 679,
+    "off": 166,
+    "sale": 513,
+    "pct": 24.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/279934/"
+   },
+   {
+    "name": "MINI FORCE 超級戰警 審判泰坦",
+    "item_no": "164260",
+    "orig": 3799,
+    "off": 800,
+    "sale": 2999,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/272000/"
+   },
+   {
+    "name": "3M 兒童安全防撞地墊",
+    "item_no": "140907",
+    "orig": 1265,
+    "off": 266,
+    "sale": 999,
+    "pct": 21.0,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/73549/"
+   },
+   {
+    "name": "LEGO SUPER HEROS 76356 猛毒胸像",
+    "item_no": "163210",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282552/"
+   },
+   {
+    "name": "LEGO BOTANICALS 11513 暗黑插花擺飾",
+    "item_no": "163209",
+    "orig": 1439,
+    "off": 300,
+    "sale": 1139,
+    "pct": 20.8,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/273024/"
+   },
+   {
+    "name": "LEGO DISNEY 43269 101忠狗小狗",
+    "item_no": "163213",
+    "orig": 3449,
+    "off": 700,
+    "sale": 2749,
+    "pct": 20.3,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/282567/"
+   },
+   {
+    "name": "LEGO FRIENDS 42701 無尾熊保育中心",
+    "item_no": "160557",
+    "orig": 1665,
+    "off": 366,
+    "sale": 1299,
+    "pct": 22.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/254599/"
+   },
+   {
+    "name": "MAMYPOKO 滿意寶寶三麗鷗輕巧褲 L號 XL號",
+    "item_no": "160901",
+    "orig": 1089,
+    "off": 224,
+    "sale": 865,
+    "pct": 20.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281889/"
+   },
+   {
+    "name": "NEW BALANCE 996女慢跑鞋",
+    "item_no": "160661",
+    "orig": 2499,
+    "off": 500,
+    "sale": 1999,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/276886/"
+   },
+   {
+    "name": "NEW BALANCE 996男慢跑鞋",
+    "item_no": "160660",
+    "orig": 2499,
+    "off": 500,
+    "sale": 1999,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/276896/"
+   },
+   {
+    "name": "LAYER ZERO 男保暖衣兩件組",
+    "item_no": "1307818",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/273546/"
+   },
+   {
+    "name": "AS 100% 男日本製純羊毛衛生衣",
+    "item_no": "153819",
+    "orig": 1499,
+    "off": 300,
+    "sale": 1199,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/282657/"
+   },
+   {
+    "name": "CATERPILLAR 棒球帽",
+    "item_no": "159689",
+    "orig": 549,
+    "off": 150,
+    "sale": 399,
+    "pct": 27.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/264688/"
+   },
+   {
+    "name": "32 DEGREES 男保暖褲兩件組",
+    "item_no": "1307819",
+    "orig": 579,
+    "off": 130,
+    "sale": 449,
+    "pct": 22.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280116/"
+   },
+   {
+    "name": "PUMA 男機能型保暖底層衣褲套組",
+    "item_no": "1930280",
+    "orig": 769,
+    "off": 170,
+    "sale": 599,
+    "pct": 22.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/277423/"
+   },
+   {
+    "name": "SOFY 蘇菲輕薄貼合衛生棉 30公分",
+    "item_no": "160910",
+    "orig": 689,
+    "off": 150,
+    "sale": 539,
+    "pct": 21.8,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/278772/"
+   },
+   {
+    "name": "SOFY 蘇菲超熟睡夜用安心褲 XL號",
+    "item_no": "160908",
+    "orig": 789,
+    "off": 170,
+    "sale": 619,
+    "pct": 21.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283163/"
+   },
+   {
+    "name": "SILCOT 絲花美顏洗臉巾",
+    "item_no": "158787",
+    "orig": 499,
+    "off": 120,
+    "sale": 379,
+    "pct": 24.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/239946/"
+   },
+   {
+    "name": "SOFY 蘇菲導管式衛生棉條 量多型",
+    "item_no": "160829",
+    "orig": 539,
+    "off": 140,
+    "sale": 399,
+    "pct": 26.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/282627/"
+   },
+   {
+    "name": "AHC 保濕B5微導化妝水",
+    "item_no": "159745",
+    "orig": 825,
+    "off": 226,
+    "sale": 599,
+    "pct": 27.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283116/"
+   },
+   {
+    "name": "KAO 花王泡澡錠",
+    "item_no": "144451",
+    "orig": 599,
+    "off": 200,
+    "sale": 399,
+    "pct": 33.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/142326/"
+   },
+   {
+    "name": "L’OREAL 巴黎萊雅金緻護髮精油組",
+    "item_no": "1328989",
+    "orig": 839,
+    "off": 180,
+    "sale": 659,
+    "pct": 21.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280997/"
+   },
+   {
+    "name": "MEGRHYTHM 美舒律蒸氣眼罩舒緩氛享組",
+    "item_no": "146985",
+    "orig": 685,
+    "off": 166,
+    "sale": 519,
+    "pct": 24.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/154522/"
+   },
+   {
+    "name": "GUM 牙周護理牙膏",
+    "item_no": "344212",
+    "orig": 569,
+    "off": 120,
+    "sale": 449,
+    "pct": 21.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281003/"
+   },
+   {
+    "name": "AVEDA 蘊活煥新組合",
+    "item_no": "159970",
+    "orig": 6999,
+    "off": 1500,
+    "sale": 5499,
+    "pct": 21.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/260914/"
+   },
+   {
+    "name": "GILLETTE 吉列極光賽車系列刮鬍刀組",
+    "item_no": "246137",
+    "orig": 1339,
+    "off": 420,
+    "sale": 919,
+    "pct": 31.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280394/"
+   },
+   {
+    "name": "LISTERINE 李施德霖全效護理漱口水",
+    "item_no": "141516",
+    "orig": 779,
+    "off": 230,
+    "sale": 549,
+    "pct": 29.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/88254/"
+   },
+   {
+    "name": "HADA LABO 肌研極潤完美多效凝露",
+    "item_no": "301004",
+    "orig": 729,
+    "off": 160,
+    "sale": 569,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/279338/"
+   },
+   {
+    "name": "PANTENE 潘婷3分鐘奇蹟護髮精華素",
+    "item_no": "259620",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280891/"
+   },
+   {
+    "name": "BIODERMA 貝膚黛瑪舒敏潔膚液組合",
+    "item_no": "236795",
+    "orig": 1849,
+    "off": 450,
+    "sale": 1399,
+    "pct": 24.3,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281898/"
+   },
+   {
+    "name": "OLAY 膠原胜肽精華液",
+    "item_no": "152949",
+    "orig": 1299,
+    "off": 310,
+    "sale": 989,
+    "pct": 23.9,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/220051/"
+   },
+   {
+    "name": "CETAPHIL 舒特膚HA玻尿酸精華露",
+    "item_no": "139821",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/99932/"
+   },
+   {
+    "name": "ELIZABETH ARDEN 白茶香氛組",
+    "item_no": "159478",
+    "orig": 1999,
+    "off": 500,
+    "sale": 1499,
+    "pct": 25.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/257081/"
+   },
+   {
+    "name": "PHILIPS 飛利浦悅采LED化妝鏡 66254",
+    "item_no": "163416",
+    "orig": 1269,
+    "off": 270,
+    "sale": 999,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/277110/"
+   },
+   {
+    "name": "CNP 微導粉潤安瓶",
+    "item_no": "159748",
+    "orig": 979,
+    "off": 210,
+    "sale": 769,
+    "pct": 21.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282697/"
+   },
+   {
+    "name": "PREGAINE 落建頭皮洗髮露",
+    "item_no": "148675",
+    "orig": 999,
+    "off": 210,
+    "sale": 789,
+    "pct": 21.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/186759/"
+   },
+   {
+    "name": "AHC 溫感面膜組20入 透亮玫瑰金+緊緻鉑金",
+    "item_no": "230691",
+    "orig": 1035,
+    "off": 240,
+    "sale": 795,
+    "pct": 23.2,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283110/"
+   },
+   {
+    "name": "BELIF 紫芹潤澤炸彈霜",
+    "item_no": "254032",
+    "orig": 949,
+    "off": 230,
+    "sale": 719,
+    "pct": 24.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282465/"
+   },
+   {
+    "name": "M2 膠原飲+新生飲+水光飲",
+    "item_no": "249523",
+    "orig": 1749,
+    "off": 400,
+    "sale": 1349,
+    "pct": 22.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/281009/"
+   },
+   {
+    "name": "RED COW 紅牛聰勁濃縮乳清蛋白 烏龍奶茶",
+    "item_no": "161377",
+    "orig": 1999,
+    "off": 400,
+    "sale": 1599,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/265258/"
+   },
+   {
+    "name": "FANTTIK X200 無線四合一真空吸塵器",
+    "item_no": "1825869",
+    "orig": 1599,
+    "off": 350,
+    "sale": 1249,
+    "pct": 21.9,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/255781/"
+   },
+   {
+    "name": "MAXSTAR 太星電工速噴滅水基型滅火劑兩入",
+    "item_no": "135059",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/281037/"
+   },
+   {
+    "name": "BOSCH 博世12V鋰電震動電鑽附鑽頭",
+    "item_no": "138535",
+    "orig": 4179,
+    "off": 900,
+    "sale": 3279,
+    "pct": 21.5,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/49679/"
+   },
+   {
+    "name": "SOFT99 爆撥水噴槍鍍膜劑",
+    "item_no": "163148",
+    "orig": 879,
+    "off": 224,
+    "sale": 655,
+    "pct": 25.5,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/277384/"
+   },
+   {
+    "name": "L’ORIGINAL 宇鈦銀經典車香禮盒",
+    "item_no": "164294",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/279347/"
+   },
+   {
+    "name": "FARCENT 去味大師車用備長炭消臭易",
+    "item_no": "131052",
+    "orig": 329,
+    "off": 84,
+    "sale": 245,
+    "pct": 25.5,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/49934/"
+   },
+   {
+    "name": "MIKASA V330W 室內合成皮排球 5號球",
+    "item_no": "152418",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/191817/"
+   }
+  ],
+  "2026-11-28": [
+   {
+    "name": "LG 16L UV抑菌雙變頻除濕機 MD161QBE0 能效一級",
+    "item_no": "146161",
+    "orig": 15699,
+    "off": 3400,
+    "sale": 12299,
+    "pct": 21.7,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/47942/"
+   },
+   {
+    "name": "SOODATEK GAN PD140W 氮化鎵急速充電USB-C套裝",
+    "item_no": "157488",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/245942/"
+   },
+   {
+    "name": "DYSON 強效極靜空氣清淨機BP02 涼風 HEPA淨化",
+    "item_no": "154675",
+    "orig": 16899,
+    "off": 1700,
+    "sale": 15199,
+    "pct": 10.1,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/203760/"
+   },
+   {
+    "name": "FEIT 7.5W LED可調色溫球泡燈 5入組",
+    "item_no": "142186",
+    "orig": 349,
+    "off": 150,
+    "sale": 199,
+    "pct": 43.0,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/161820/"
+   },
+   {
+    "name": "OSRAM 歐司朗晶燦搖控吸頂燈",
+    "item_no": "155091",
+    "orig": 2699,
+    "off": 750,
+    "sale": 1949,
+    "pct": 27.8,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/221472/"
+   },
+   {
+    "name": "ELECTROLUX 伊萊克斯玻璃智能溫控壺 E7GK1-73BP",
+    "item_no": "164155",
+    "orig": 1499,
+    "off": 320,
+    "sale": 1179,
+    "pct": 21.3,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280957/"
+   },
+   {
+    "name": "RECOLTE 溫控電熱水杯 REK-1",
+    "item_no": "160453",
+    "orig": 1539,
+    "off": 320,
+    "sale": 1219,
+    "pct": 20.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/283102/"
+   },
+   {
+    "name": "ILLY 電動奶泡機 F280G",
+    "item_no": "162968",
+    "orig": 2899,
+    "off": 600,
+    "sale": 2299,
+    "pct": 20.7,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/280964/"
+   },
+   {
+    "name": "KARCHER 德國凱馳高壓清洗機 K3",
+    "item_no": "148768",
+    "orig": 6699,
+    "off": 1400,
+    "sale": 5299,
+    "pct": 20.9,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/167360/"
+   },
+   {
+    "name": "SHARP 夏普清淨除濕機12公升 DW-CA12FT-S 能效一級",
+    "item_no": "158448",
+    "orig": 14399,
+    "off": 3900,
+    "sale": 10499,
+    "pct": 27.1,
+    "cat": "大家電",
+    "url": "https://www.daybuy.tw/costco/235269/"
+   },
+   {
+    "name": "CUISINART 美膳雅17公升氣炸烤箱 CTOA-130PC3TW",
+    "item_no": "136546",
+    "orig": 8199,
+    "off": 2200,
+    "sale": 5999,
+    "pct": 26.8,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/47952/"
+   },
+   {
+    "name": "BOSE 兩件式家庭劇院組",
+    "item_no": "142073",
+    "orig": 29999,
+    "off": 9000,
+    "sale": 20999,
+    "pct": 30.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/89530/"
+   },
+   {
+    "name": "UE WONDERBOOM 4 防水無線藍牙揚聲器二入",
+    "item_no": "148471",
+    "orig": 3999,
+    "off": 1000,
+    "sale": 2999,
+    "pct": 25.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/194478/"
+   },
+   {
+    "name": "DREAME 追覓洗地機 H14 PRO",
+    "item_no": "164629",
+    "orig": 8999,
+    "off": 1800,
+    "sale": 7199,
+    "pct": 20.0,
+    "cat": "清潔家务",
+    "url": "https://www.daybuy.tw/costco/282477/"
+   },
+   {
+    "name": "PAMP 999.9財富女神金條500克",
+    "item_no": "145248",
+    "orig": 1976999,
+    "off": 30000,
+    "sale": 1946999,
+    "pct": 1.5,
+    "cat": "珠宝金飾",
+    "url": "https://www.daybuy.tw/costco/223008/"
+   },
+   {
+    "name": "ACER FLAT 27吋平面電競螢幕",
+    "item_no": "164029",
+    "orig": 10399,
+    "off": 2100,
+    "sale": 8299,
+    "pct": 20.2,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/282612/"
+   },
+   {
+    "name": "MSI 23.8吋平面電競螢幕 G242L E14",
+    "item_no": "163462",
+    "orig": 2499,
+    "off": 500,
+    "sale": 1999,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/282459/"
+   },
+   {
+    "name": "MONOCOZZI 手機殼含保護貼IPHONE 17 / 18 PRO/PRO MAX",
+    "item_no": "162942",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/268299/"
+   },
+   {
+    "name": "ACER 15.6吋可攜帶式螢幕 PM161QJ",
+    "item_no": "1884152",
+    "orig": 2559,
+    "off": 560,
+    "sale": 1999,
+    "pct": 21.9,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/198904/"
+   },
+   {
+    "name": "JBL 便攜式派對藍牙喇叭麥克風",
+    "item_no": "159705",
+    "orig": 9999,
+    "off": 2000,
+    "sale": 7999,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/254530/"
+   },
+   {
+    "name": "SWAAN 4K NVR無線攝影機",
+    "item_no": "145710",
+    "orig": 14999,
+    "off": 4600,
+    "sale": 10399,
+    "pct": 30.7,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/153324/"
+   },
+   {
+    "name": "KOHLER UNDERSCORE 電熱毛巾架110V",
+    "item_no": "164044",
+    "orig": 7999,
+    "off": 1700,
+    "sale": 6299,
+    "pct": 21.3,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/281031/"
+   },
+   {
+    "name": "IMABARI TOWEL JAPAN 日本今治純棉毛巾三入組",
+    "item_no": "126387",
+    "orig": 465,
+    "off": 140,
+    "sale": 325,
+    "pct": 30.1,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/42463/"
+   },
+   {
+    "name": "寶可夢/酷洛米後背包",
+    "item_no": "163121",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/282544/"
+   },
+   {
+    "name": "COCODOR 旋轉燭罩+大豆蠟燭X4",
+    "item_no": "163201",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280971/"
+   },
+   {
+    "name": "KUNDAL 塔羅香氛擴香組",
+    "item_no": "163115",
+    "orig": 749,
+    "off": 150,
+    "sale": 599,
+    "pct": 20.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283074/"
+   },
+   {
+    "name": "LIFANT 雙層金屬抽屜式置物籃架",
+    "item_no": "689965",
+    "orig": 799,
+    "off": 160,
+    "sale": 639,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/278430/"
+   },
+   {
+    "name": "SPACEMADE 多功能摺疊推車",
+    "item_no": "1937904",
+    "orig": 899,
+    "off": 200,
+    "sale": 699,
+    "pct": 22.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/241468/"
+   },
+   {
+    "name": "ALLSPACE 收納整理盒三入",
+    "item_no": "1901782",
+    "orig": 549,
+    "off": 120,
+    "sale": 429,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266527/"
+   },
+   {
+    "name": "INFINITY X1 可充電手電筒10000流明",
+    "item_no": "1938087",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/276866/"
+   },
+   {
+    "name": "FEBREZE 風倍清浴廁用防霉防臭劑",
+    "item_no": "144061",
+    "orig": 589,
+    "off": 154,
+    "sale": 435,
+    "pct": 26.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/116031/"
+   },
+   {
+    "name": "ESSENTIAL SPA 浴室浴簾地墊4件組",
+    "item_no": "1796218",
+    "orig": 695,
+    "off": 300,
+    "sale": 395,
+    "pct": 43.2,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/276670/"
+   },
+   {
+    "name": "CRAISINS 全果蔓越莓乾",
+    "item_no": "620856",
+    "orig": 379,
+    "off": 90,
+    "sale": 289,
+    "pct": 23.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/33504/"
+   },
+   {
+    "name": "I-MEI 義美生機甜心草莓",
+    "item_no": "144658",
+    "orig": 299,
+    "off": 60,
+    "sale": 239,
+    "pct": 20.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/113879/"
+   },
+   {
+    "name": "HWA YUAN 華元薯格格酸奶洋蔥口味",
+    "item_no": "117731",
+    "orig": 159,
+    "off": 34,
+    "sale": 125,
+    "pct": 21.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/35920/"
+   },
+   {
+    "name": "CHERRY GRANDFATHER 櫻桃爺爺南棗核桃糕",
+    "item_no": "121126",
+    "orig": 489,
+    "off": 110,
+    "sale": 379,
+    "pct": 22.5,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/34395/"
+   },
+   {
+    "name": "產銷履歷椪柑",
+    "item_no": "79533",
+    "orig": 199,
+    "off": 30,
+    "sale": 169,
+    "pct": 15.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/33524/"
+   },
+   {
+    "name": "AUNT STELLA 詩特莉台茶精選餅乾組",
+    "item_no": "251754",
+    "orig": 369,
+    "off": 74,
+    "sale": 295,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/228725/"
+   },
+   {
+    "name": "歐式高纖穀粒長棍麵包4入",
+    "item_no": "151993",
+    "orig": 299,
+    "off": 45,
+    "sale": 254,
+    "pct": 15.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/200984/"
+   },
+   {
+    "name": "綜合舒芙蕾夾心捲12入",
+    "item_no": "160988",
+    "orig": 349,
+    "off": 70,
+    "sale": 279,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/249198/"
+   },
+   {
+    "name": "刻花魷魚",
+    "item_no": "701333",
+    "orig": 425,
+    "off": 86,
+    "sale": 339,
+    "pct": 20.2,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/265786/"
+   },
+   {
+    "name": "醃漬蜜汁五花燒肉片",
+    "item_no": "164836",
+    "orig": 355,
+    "off": 70,
+    "sale": 285,
+    "pct": 19.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/276407/"
+   },
+   {
+    "name": "HLY 新來源嚴選黃金泡菜",
+    "item_no": "1123349",
+    "orig": 349,
+    "off": 70,
+    "sale": 279,
+    "pct": 20.1,
+    "cat": "珠宝金飾",
+    "url": "https://www.daybuy.tw/costco/33706/"
+   },
+   {
+    "name": "WANCHAI 灣仔碼頭脆皮煎餃四包組",
+    "item_no": "163357",
+    "orig": 479,
+    "off": 110,
+    "sale": 369,
+    "pct": 23.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/211954/"
+   },
+   {
+    "name": "GODIVA 牛奶巧克力冰淇淋",
+    "item_no": "160965",
+    "orig": 739,
+    "off": 150,
+    "sale": 589,
+    "pct": 20.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/261638/"
+   },
+   {
+    "name": "HAAGENDAZS 哈根達斯濃醇雙享雪酥",
+    "item_no": "160877",
+    "orig": 799,
+    "off": 170,
+    "sale": 629,
+    "pct": 21.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/264614/"
+   },
+   {
+    "name": "NESTLE 雀巢美祿牛奶流心雪糕",
+    "item_no": "351256",
+    "orig": 339,
+    "off": 100,
+    "sale": 239,
+    "pct": 29.5,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/245805/"
+   },
+   {
+    "name": "I-MEI 義美QQ糖巧克球",
+    "item_no": "665558",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/97151/"
+   },
+   {
+    "name": "MEIJI 明治杏仁可可球",
+    "item_no": "124372",
+    "orig": 579,
+    "off": 120,
+    "sale": 459,
+    "pct": 20.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/33472/"
+   },
+   {
+    "name": "HERSHEY’S 好時綜合KISSES巧克力",
+    "item_no": "6005755",
+    "orig": 419,
+    "off": 104,
+    "sale": 315,
+    "pct": 24.8,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/171921/"
+   },
+   {
+    "name": "SNICKERS 士力架迷你花生巧克力",
+    "item_no": "63005",
+    "orig": 529,
+    "off": 170,
+    "sale": 359,
+    "pct": 32.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/36883/"
+   },
+   {
+    "name": "COLONA 香辣甜洋蔥醬",
+    "item_no": "8588657",
+    "orig": 349,
+    "off": 80,
+    "sale": 269,
+    "pct": 22.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/260525/"
+   },
+   {
+    "name": "NESTLE 雀巢纖怡莓果＆草莓穀物棒",
+    "item_no": "227818",
+    "orig": 479,
+    "off": 110,
+    "sale": 369,
+    "pct": 23.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/105382/"
+   },
+   {
+    "name": "QUAKER 黃金麩片燕麥片",
+    "item_no": "108128",
+    "orig": 239,
+    "off": 50,
+    "sale": 189,
+    "pct": 20.9,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/36645/"
+   },
+   {
+    "name": "BREWER’S ADVENT CALENDAR 2026德國綜合啤酒組",
+    "item_no": "612833",
+    "orig": 1899,
+    "off": 380,
+    "sale": 1519,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/37732/"
+   },
+   {
+    "name": "GLICO 格力高無糖杏仁果飲",
+    "item_no": "235621",
+    "orig": 339,
+    "off": 84,
+    "sale": 255,
+    "pct": 24.8,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/283169/"
+   },
+   {
+    "name": "AGV 愛之味油切分解茶",
+    "item_no": "160589",
+    "orig": 469,
+    "off": 100,
+    "sale": 369,
+    "pct": 21.3,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/247452/"
+   },
+   {
+    "name": "KRONENBOURG 可倫堡1664白啤酒",
+    "item_no": "162401",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/267766/"
+   },
+   {
+    "name": "CHATEAU LYNCH BAGES 法國波爾多紅葡萄酒",
+    "item_no": "142095",
+    "orig": 5249,
+    "off": 1050,
+    "sale": 4199,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/283887/"
+   },
+   {
+    "name": "SAN PELLEGRINO 聖沛黎洛寶特瓶氣泡礦泉水",
+    "item_no": "56570",
+    "orig": 419,
+    "off": 100,
+    "sale": 319,
+    "pct": 23.9,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/34005/"
+   },
+   {
+    "name": "KOH 酷椰嶼純椰子水",
+    "item_no": "154461",
+    "orig": 439,
+    "off": 100,
+    "sale": 339,
+    "pct": 22.8,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/208478/"
+   },
+   {
+    "name": "IRIS OHYAMA 富士山檸檬風味強氣泡水 環保無標纖款",
+    "item_no": "150350",
+    "orig": 369,
+    "off": 74,
+    "sale": 295,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/188386/"
+   },
+   {
+    "name": "MATSU 馬祖高梁酒58度",
+    "item_no": "132202",
+    "orig": 369,
+    "off": 100,
+    "sale": 269,
+    "pct": 27.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/37600/"
+   },
+   {
+    "name": "GRANT’S 格蘭夏艷香橙威士忌風味酒",
+    "item_no": "143732",
+    "orig": 599,
+    "off": 160,
+    "sale": 439,
+    "pct": 26.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/130293/"
+   },
+   {
+    "name": "MAN VINTNERS 南非白葡萄酒",
+    "item_no": "69378",
+    "orig": 249,
+    "off": 64,
+    "sale": 185,
+    "pct": 25.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/38001/"
+   },
+   {
+    "name": "MAN VINTNERS 南非紅葡萄酒",
+    "item_no": "74940",
+    "orig": 249,
+    "off": 64,
+    "sale": 185,
+    "pct": 25.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/38011/"
+   },
+   {
+    "name": "NESCAFE 雀巢金牌冰萃濾袋雙口味組",
+    "item_no": "332545",
+    "orig": 429,
+    "off": 130,
+    "sale": 299,
+    "pct": 30.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/241236/"
+   },
+   {
+    "name": "CAFFITALY 咖啡膠囊組100顆 適用NESPRESSO咖啡機",
+    "item_no": "139643",
+    "orig": 1169,
+    "off": 260,
+    "sale": 909,
+    "pct": 22.2,
+    "cat": "廚房家電",
+    "url": "https://www.daybuy.tw/costco/55790/"
+   },
+   {
+    "name": "YUKIHIRA 日本製不鏽鋼木把湯鍋兩件組 18公分/20公分",
+    "item_no": "168190",
+    "orig": 1075,
+    "off": 216,
+    "sale": 859,
+    "pct": 20.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/86359/"
+   },
+   {
+    "name": "MARI STEIGER 雙面砧板",
+    "item_no": "676043",
+    "orig": 589,
+    "off": 140,
+    "sale": 449,
+    "pct": 23.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/213853/"
+   },
+   {
+    "name": "LE CREUSET 鑄鐵圓形燉鍋含蓋 24公分/3.4公升",
+    "item_no": "161973",
+    "orig": 5699,
+    "off": 1200,
+    "sale": 4499,
+    "pct": 21.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/283493/"
+   },
+   {
+    "name": "OXO POP 按壓密封塑膠保鮮盒含蓋及湯匙10件組",
+    "item_no": "1901779",
+    "orig": 1399,
+    "off": 400,
+    "sale": 999,
+    "pct": 28.6,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/280978/"
+   },
+   {
+    "name": "THERMOFLASK 不鏽鋼保冷保溫馬克杯2件組",
+    "item_no": "1327684",
+    "orig": 599,
+    "off": 120,
+    "sale": 479,
+    "pct": 20.0,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266849/"
+   },
+   {
+    "name": "TEFAL 鈦金系列不沾刀具附刀套 3件組",
+    "item_no": "665347",
+    "orig": 689,
+    "off": 160,
+    "sale": 529,
+    "pct": 23.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/218843/"
+   },
+   {
+    "name": "ROLLKITCHEN 不鏽鋼盆沙拉蔬果脫水器",
+    "item_no": "670475",
+    "orig": 499,
+    "off": 100,
+    "sale": 399,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/233505/"
+   },
+   {
+    "name": "OXO 單耳塑膠輕鬆看量杯3件組",
+    "item_no": "1326070",
+    "orig": 649,
+    "off": 150,
+    "sale": 499,
+    "pct": 23.1,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/266546/"
+   },
+   {
+    "name": "ZWILLING BBQ+二合一止滑竹製砧板附不鏽鋼托盤",
+    "item_no": "160927",
+    "orig": 1149,
+    "off": 250,
+    "sale": 899,
+    "pct": 21.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/278712/"
+   },
+   {
+    "name": "TEFAL RENEW BLACK系列 不沾鍋瓷鍋具三件組",
+    "item_no": "142941",
+    "orig": 3479,
+    "off": 880,
+    "sale": 2599,
+    "pct": 25.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/119544/"
+   },
+   {
+    "name": "ZOJIRUSHI 象印不鏽鋼真空保冷保溫瓶",
+    "item_no": "146824",
+    "orig": 1559,
+    "off": 400,
+    "sale": 1159,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/142699/"
+   },
+   {
+    "name": "AIRIA LIVING 旅行記憶棉頸枕",
+    "item_no": "696648",
+    "orig": 379,
+    "off": 80,
+    "sale": 299,
+    "pct": 21.1,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280911/"
+   },
+   {
+    "name": "BEURER 博依長效型電熱墊 TS23單人",
+    "item_no": "592905",
+    "orig": 1999,
+    "off": 410,
+    "sale": 1589,
+    "pct": 20.5,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214860/"
+   },
+   {
+    "name": "FRYE LUXE FAUX FUR THROW 仿毛皮保暖毯",
+    "item_no": "286997",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/277804/"
+   },
+   {
+    "name": "經典卡通石墨烯被",
+    "item_no": "162765",
+    "orig": 1125,
+    "off": 230,
+    "sale": 895,
+    "pct": 20.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/279640/"
+   },
+   {
+    "name": "HOYACASA 雙人素色床包枕套三件組",
+    "item_no": "162669",
+    "orig": 1129,
+    "off": 230,
+    "sale": 899,
+    "pct": 20.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280273/"
+   },
+   {
+    "name": "HOYACASA 雙加素色床包枕套三件組",
+    "item_no": "162672",
+    "orig": 1199,
+    "off": 240,
+    "sale": 959,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/280398/"
+   },
+   {
+    "name": "HOUSE＆HOME 泡泡毛舒適毯",
+    "item_no": "6536972",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/273046/"
+   },
+   {
+    "name": "LIFETIME 工業級六呎折疊桌",
+    "item_no": "1375005",
+    "orig": 1499,
+    "off": 350,
+    "sale": 1149,
+    "pct": 23.3,
+    "cat": "五金工具",
+    "url": "https://www.daybuy.tw/costco/41289/"
+   },
+   {
+    "name": "LEGO DISNEY 43269 101忠狗小狗",
+    "item_no": "163213",
+    "orig": 3449,
+    "off": 700,
+    "sale": 2749,
+    "pct": 20.3,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/282567/"
+   },
+   {
+    "name": "LEGO DISNEY 43248 腦筋急轉彎2 情感方塊",
+    "item_no": "156723",
+    "orig": 899,
+    "off": 250,
+    "sale": 649,
+    "pct": 27.8,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/216424/"
+   },
+   {
+    "name": "PLAY-DOH 培樂多早餐吧遊戲組",
+    "item_no": "8527319",
+    "orig": 779,
+    "off": 200,
+    "sale": 579,
+    "pct": 25.7,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/273008/"
+   },
+   {
+    "name": "DISNEY WINNIE THE POOH 卡通拼圖 20入",
+    "item_no": "8527601",
+    "orig": 679,
+    "off": 166,
+    "sale": 513,
+    "pct": 24.4,
+    "cat": "家居寢飾",
+    "url": "https://www.daybuy.tw/costco/279934/"
+   },
+   {
+    "name": "DISNEY Q版公主含造型配件",
+    "item_no": "1784991",
+    "orig": 749,
+    "off": 190,
+    "sale": 559,
+    "pct": 25.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/214289/"
+   },
+   {
+    "name": "蔬果絨毛玩偶",
+    "item_no": "679750",
+    "orig": 449,
+    "off": 310,
+    "sale": 139,
+    "pct": 69.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/225279/"
+   },
+   {
+    "name": "CALVIN KLEIN 女無鋼圈內衣兩件組",
+    "item_no": "1956385",
+    "orig": 959,
+    "off": 200,
+    "sale": 759,
+    "pct": 20.9,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/269546/"
+   },
+   {
+    "name": "HALSTON 女保暖褲襪兩入組",
+    "item_no": "1925490",
+    "orig": 599,
+    "off": 130,
+    "sale": 469,
+    "pct": 21.7,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/272672/"
+   },
+   {
+    "name": "NEW BALANCE 男中筒襪五入",
+    "item_no": "161376",
+    "orig": 425,
+    "off": 90,
+    "sale": 335,
+    "pct": 21.2,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/272686/"
+   },
+   {
+    "name": "LUCKY BRAND 女長袖睡衣兩件套組",
+    "item_no": "701260",
+    "orig": 539,
+    "off": 120,
+    "sale": 419,
+    "pct": 22.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/280003/"
+   },
+   {
+    "name": "PUMA 男慢跑鞋",
+    "item_no": "2006970",
+    "orig": 1569,
+    "off": 340,
+    "sale": 1229,
+    "pct": 21.7,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/278822/"
+   },
+   {
+    "name": "ADIDAS 遮陽帽(UPF50)",
+    "item_no": "1307681",
+    "orig": 539,
+    "off": 140,
+    "sale": 399,
+    "pct": 26.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/46900/"
+   },
+   {
+    "name": "CATERPILLAR 棒球帽",
+    "item_no": "159689",
+    "orig": 549,
+    "off": 150,
+    "sale": 399,
+    "pct": 27.3,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/264688/"
+   },
+   {
+    "name": "AS 100% 男日本製純羊毛衛生衣",
+    "item_no": "153819",
+    "orig": 1499,
+    "off": 300,
+    "sale": 1199,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/282657/"
+   },
+   {
+    "name": "TRUE NORTH 男100%美麗諾羊毛上衣",
+    "item_no": "2025450",
+    "orig": 779,
+    "off": 160,
+    "sale": 619,
+    "pct": 20.5,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/278449/"
+   },
+   {
+    "name": "TOMMY HILFIGER 男刷毛長袖上衣",
+    "item_no": "2010534",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/269140/"
+   },
+   {
+    "name": "TOMMY HILFIGER 女長版連帽外套",
+    "item_no": "2010471",
+    "orig": 2699,
+    "off": 550,
+    "sale": 2149,
+    "pct": 20.4,
+    "cat": "服飾鞋帽",
+    "url": "https://www.daybuy.tw/costco/281881/"
+   },
+   {
+    "name": "SOFY 蘇菲輕薄貼合衛生棉 30公分",
+    "item_no": "160910",
+    "orig": 689,
+    "off": 150,
+    "sale": 539,
+    "pct": 21.8,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/278772/"
+   },
+   {
+    "name": "SOFY 蘇菲超熟睡夜用安心褲 XL號",
+    "item_no": "160908",
+    "orig": 789,
+    "off": 170,
+    "sale": 619,
+    "pct": 21.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283163/"
+   },
+   {
+    "name": "SOFY 蘇菲超熟睡夜用安心褲 M-L號",
+    "item_no": "160907",
+    "orig": 789,
+    "off": 170,
+    "sale": 619,
+    "pct": 21.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283157/"
+   },
+   {
+    "name": "AHC 保濕B5微導化妝水",
+    "item_no": "159745",
+    "orig": 825,
+    "off": 226,
+    "sale": 599,
+    "pct": 27.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283116/"
+   },
+   {
+    "name": "CREST 隨身牙齒美白筆",
+    "item_no": "161599",
+    "orig": 1099,
+    "off": 300,
+    "sale": 799,
+    "pct": 27.3,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282641/"
+   },
+   {
+    "name": "CETAPHIL 舒特膚HA玻尿酸精華露",
+    "item_no": "139821",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/99932/"
+   },
+   {
+    "name": "AHC 溫感面膜組20入 透亮玫瑰金+緊緻鉑金",
+    "item_no": "230691",
+    "orig": 1035,
+    "off": 240,
+    "sale": 795,
+    "pct": 23.2,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/283110/"
+   },
+   {
+    "name": "GILLETTE 吉列極光賽車系列刮鬍刀組",
+    "item_no": "246137",
+    "orig": 1339,
+    "off": 420,
+    "sale": 919,
+    "pct": 31.4,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280394/"
+   },
+   {
+    "name": "BIODERMA 貝膚黛瑪舒敏潔膚液組合",
+    "item_no": "236795",
+    "orig": 1849,
+    "off": 450,
+    "sale": 1399,
+    "pct": 24.3,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281898/"
+   },
+   {
+    "name": "BELIF 紫芹潤澤炸彈霜",
+    "item_no": "254032",
+    "orig": 949,
+    "off": 230,
+    "sale": 719,
+    "pct": 24.2,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/282465/"
+   },
+   {
+    "name": "L’OREAL 巴黎萊雅金緻護髮精油組",
+    "item_no": "1328989",
+    "orig": 839,
+    "off": 180,
+    "sale": 659,
+    "pct": 21.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/280997/"
+   },
+   {
+    "name": "PREGAINE 落建頭皮洗髮露",
+    "item_no": "148675",
+    "orig": 999,
+    "off": 210,
+    "sale": 789,
+    "pct": 21.0,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/186759/"
+   },
+   {
+    "name": "LISTERINE 李施德霖全效護理漱口水",
+    "item_no": "141516",
+    "orig": 779,
+    "off": 230,
+    "sale": 549,
+    "pct": 29.5,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/88254/"
+   },
+   {
+    "name": "TRYALL 分離豌豆植物蛋白 芝麻奶風味",
+    "item_no": "155642",
+    "orig": 1299,
+    "off": 300,
+    "sale": 999,
+    "pct": 23.1,
+    "cat": "美妝保養",
+    "url": "https://www.daybuy.tw/costco/281076/"
+   },
+   {
+    "name": "MON PETIT 貓倍麗雙拼主食罐組",
+    "item_no": "147228",
+    "orig": 569,
+    "off": 150,
+    "sale": 419,
+    "pct": 26.4,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/150373/"
+   },
+   {
+    "name": "MON PETIT 貓倍麗小鮮肉泥",
+    "item_no": "117068",
+    "orig": 699,
+    "off": 200,
+    "sale": 499,
+    "pct": 28.6,
+    "cat": "旅遊其他",
+    "url": "https://www.daybuy.tw/costco/51872/"
+   },
+   {
+    "name": "ORANGE 胎壓監測系統 P520",
+    "item_no": "163090",
+    "orig": 3749,
+    "off": 950,
+    "sale": 2799,
+    "pct": 25.3,
+    "cat": "汽車機車",
+    "url": "https://www.daybuy.tw/costco/280367/"
+   },
+   {
+    "name": "SKECHERS 人體工學腰靠坐墊套組",
+    "item_no": "163512",
+    "orig": 979,
+    "off": 200,
+    "sale": 779,
+    "pct": 20.4,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/278704/"
+   },
+   {
+    "name": "KC 多功能充電式工具燈 3500流明",
+    "item_no": "2015637",
+    "orig": 999,
+    "off": 200,
+    "sale": 799,
+    "pct": 20.0,
+    "cat": "3C家電",
+    "url": "https://www.daybuy.tw/costco/278046/"
+   }
+  ]
+ }
+}
