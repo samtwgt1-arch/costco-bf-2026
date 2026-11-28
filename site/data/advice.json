@@ -119,13 +119,23 @@
    }
   ]
  },
- "142557": {
+ "130474": {
   "v": "wait",
   "note": "Whirlpool 洗脫烘+乾衣組省 19,500（-25%）是本季家電折價王，但 Whirlpool 台灣售後口碑兩極，下手前先查維修通路。",
   "srcs": [
    {
     "t": "Daybuy",
     "u": "https://www.daybuy.tw/costco/281746/"
+   }
+  ]
+ },
+ "151339": {
+  "v": "buy",
+  "note": "伊萊克斯 11/7KG 蒸氣滾筒洗脫烘省 6,000（-24%）；NOWnews 列為 11/24 必買亮點，黑五期間買洗脫烘是討論區公認甜時點。",
+  "srcs": [
+   {
+    "t": "NOWnews",
+    "u": "https://www.nownews.com/news/6894989"
    }
   ]
  }
