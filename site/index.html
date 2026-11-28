@@ -122,12 +122,13 @@ function render(){
   if(!list.length){$('grid').innerHTML='<div class="empty">沒有符合條件的商品</div>';return;}
   $('grid').innerHTML=list.map(i=>{
     const a=adviceOf(i);
-    const pcls=i.pct>=25?'':i.pct>=12?'mid':'low';
+    const noprice=i.sale==null;
+    const pcls=noprice?'low':(i.pct>=25?'':i.pct>=12?'mid':'low');
     const vmap={buy:['👍 值得買','buy'],wait:['🤔 觀望','wait'],skip:['⛔ 不建議','skip']};
-    const hot=i.pct>=25||i.off>=3000;
-    return `<div class="card ${hot?'hot':''}">
-      <div class="top"><div class="name">${i.name}</div><div class="pct ${pcls}">-${i.pct}%</div></div>
-      <div class="prices"><span class="sale">$${nf(i.sale)}</span><span class="orig">原價 $${nf(i.orig)}</span><span class="off">現省 $${nf(i.off)}</span></div>
+    const hot=!noprice&&(i.pct>=25||i.off>=3000);
+    return `<div class="card ${hot?'hot':''} ${noprice?'nopr':''}">
+      <div class="top"><div class="name">${i.name}</div><div class="pct ${pcls}">${noprice?'未公布':'-'+i.pct+'%'}</div></div>
+      <div class="prices">${noprice?'<span class="orig">目擊品項，價格待彙整</span>':`<span class="sale">$${nf(i.sale)}</span><span class="orig">原價 $${nf(i.orig)}</span><span class="off">現省 $${nf(i.off)}</span>`}</div>
       <div class="meta">${curDay==='all'?`<span class="daychip">${i.day.slice(5)} 上市</span>`:''}<span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
       ${a&&a.note?`<div class="advice ${a.v||''}">${a.v&&vmap[a.v]?`<span class="vtag">${vmap[a.v][0]}</span>`:''}${a.note}${a.srcs&&a.srcs.length?`<div class="srcs">來源：${a.srcs.map(s=>`<a href="${s.u}" target="_blank">${s.t}</a>`).join('　')}</div>`:''}</div>`:''}
     </div>`;

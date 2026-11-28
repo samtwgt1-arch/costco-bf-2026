@@ -37,7 +37,8 @@ def cat_of(name):
 def fmt(d):  return d.replace("-", "")
 
 def parse_page(h):
-    rows = []
+    rows, seen = [], set()
+    priced_urls = set()
     for m in re.finditer(r'<p><a href="(https://www\.daybuy\.tw/costco/\d+/)">(.*?)</a><br\s*/?>\s*\n?\s*(原價:[^<]*)</p>', h):
         url, name, prices = m.group(1), H.unescape(m.group(2)).strip(), m.group(3)
         pm = re.search(r'原價:\s*([\d,]+)元\s*折價:\s*([\d,]+)元\s*特價:\s*([\d,]+)元', prices)
@@ -46,12 +47,25 @@ def parse_page(h):
         g = lambda s: int(s.replace(',', ''))
         orig, off, sale = g(pm.group(1)), g(pm.group(2)), g(pm.group(3))
         num = re.search(r'#(\d+)', name)
+        priced_urls.add(url)
         rows.append({"name": re.sub(r'\s+#\d+.*$', '', name), "item_no": num.group(1) if num else "",
                      "orig": orig, "off": off, "sale": sale,
                      "pct": round(off / orig * 100, 1), "cat": cat_of(name), "url": url})
-    seen, ded = set(), []
+    # 無價格目擊品（拍照區／尚未整理）：列名稱、標記價格未公布（限有 # 編號的商品連結）
+    for m in re.finditer(r'<a href="(https://www\.daybuy\.tw/costco/\d+/)">([^<]{4,150}?)</a>', h):
+        url, name = m.group(1), H.unescape(m.group(2)).strip()
+        if url in priced_urls or not re.search(r'#\d+', name):
+            continue
+        if not re.search(r'[\u4e00-\u9fffA-Za-z]{3}', name) or '原價' in name:
+            continue
+        num = re.search(r'#(\d+)', name)
+        clean = re.sub(r'\s+#\d+.*$', '', name)
+        rows.append({"name": clean, "item_no": num.group(1) if num else "",
+                     "orig": None, "off": None, "sale": None, "pct": None,
+                     "cat": cat_of(clean), "url": url})
+    ded = []
     for r in rows:
-        k = (r["item_no"], r["name"])
+        k = (r["item_no"] or r["name"])
         if k in seen:
             continue
         seen.add(k)
