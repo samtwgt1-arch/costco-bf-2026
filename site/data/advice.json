@@ -39,7 +39,7 @@
  },
  "142073": {
   "v": "buy",
-  "note": "Mobile01 網友：去年黑五 550+Bass500 要 $21,999，今年 $20,999 更低；風傳媒報導 BOSCH/BOSE 劇院組是黑五「最多人搬貨」冠軍；Costco 退貨機制完善，不適合可退。",
+  "note": "Mobile01 網友：去年黑五 550+Bass500 要 $21,999，今年 $20,999 更低；風傳媒：BOSE 劇院組是黑五「最多人搬貨」冠軍；01 討論亦提『2 萬 3 入手很香、虛擬天空聲道非實體後環繞，要直升機感得直上 JBL 800 MK2』。",
   "srcs": [
    {
     "t": "Mobile01",
@@ -136,6 +136,86 @@
    {
     "t": "NOWnews",
     "u": "https://www.nownews.com/news/6894989"
+   }
+  ]
+ },
+ "163011": {
+  "v": "buy",
+  "note": "石頭 F25 ACE Pro 官網定價 $15,888（早鳥 $15,688），黑五 $9,799 比官網低約 6 千；NOWNEWS/UDN 開箱：泡沫清潔力強、零纏繞、95 度自清潔；缺點：強力模式噪音明顯、清潔液限原廠。",
+  "srcs": [
+   {
+    "t": "NOWnews開箱",
+    "u": "https://nownews.com/news/6771875"
+   },
+   {
+    "t": "UDN開箱",
+    "u": "https://tech.udn.com/tech/story/123156/9229303"
+   },
+   {
+    "t": "冰蹦拉實測",
+    "u": "https://miha.tw/roborock-f25-acepro"
+   }
+  ]
+ },
+ "136546": {
+  "v": "buy",
+  "note": "daybuy 歷史價 2023/2024/2025/2026 全是 $8,199，黑五 $5,999（-27%）是多年首見低；Costco 線上同系列評分 4.2-4.7，部落格實測「冷凍食品無腦烤、操作簡單小孩也會用」。",
+  "srcs": [
+   {
+    "t": "Daybuy歷史價",
+    "u": "https://www.daybuy.tw/costco/47952"
+   },
+   {
+    "t": "momo開箱文",
+    "u": "https://www.momoshop.com.tw/blog/3c-appliance/70114/"
+   }
+  ]
+ },
+ "146161": {
+  "v": "buy",
+  "note": "Dcard 除濕機比較文：LG MD161QBE0「水箱好拿、1111 被搶購一空」，缺點僅水箱 4L 偏小；雙變頻能效一級＋UVnano，黑五省 3,400 屬今年合理低檔。",
+  "srcs": [
+   {
+    "t": "Dcard",
+    "u": "https://dcard.tw/f/house/p/257245846"
+   },
+   {
+    "t": "LG官方",
+    "u": "https://lg.com/tw/air-care/dehumidifiers/md161qbe0"
+   }
+  ]
+ },
+ "163213": {
+  "v": "buy",
+  "note": "LEGO 101忠狗小狗原價 $3,449 平時不打折，黑五 8 折 $2,749；缺貨款式在網路通路多溢價出售，收藏族群黑五必拿。",
+  "srcs": [
+   {
+    "t": "Daybuy",
+    "u": "https://www.daybuy.tw/costco/282567/"
+   }
+  ]
+ },
+ "164629": {
+  "v": "buy",
+  "note": "追覓 H14 PRO 洗地機原價 $8,999 降至 $7,199（-20%）；洗地機話題品牌，比石头 F25 便宜一半的入門價位，11/27 起買得到。",
+  "srcs": [
+   {
+    "t": "Daybuy",
+    "u": "https://www.daybuy.tw/costco/282477/"
+   }
+  ]
+ },
+ "142557": {
+  "v": "wait",
+  "note": "日本A4和牛紐約客 11/25 單日限折 550/KG（约 2,099/KG）：IG 開箱「修清损耗少、油花漂亮」；FB 討論串有人問「有牛腥味嗎」評價分歧——喜歡油脂焦香划算，怕膩可選其他部位。",
+  "srcs": [
+   {
+    "t": "FB討論",
+    "u": "https://www.facebook.com/groups/costcotaiwancom/posts/30429081310014349/"
+   },
+   {
+    "t": "IG開箱",
+    "u": "https://www.instagram.com/reel/DDwkvBWPHgf/"
    }
   ]
  }
