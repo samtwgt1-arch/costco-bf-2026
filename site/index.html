@@ -97,7 +97,8 @@ function renderHeader(){
 }
 function renderTabs(){
   const days=Object.keys(DATA.days).sort();
-  let h=`<div class="tab ${curDay==='all'?'on':''}" data-d="all">全部<span class="dn">${days.length} 天累加</span></div>`;
+  const uniq=new Set();days.forEach(d=>DATA.days[d].forEach(i=>uniq.add(i.item_no||i.name)));
+  let h=`<div class="tab ${curDay==='all'?'on':''}" data-d="all">全部<span class="dn">${uniq.size} 檔／${days.length} 天</span></div>`;
   for(const d of days){
     const n=new Date(d+'T00:00:00').getDay();
     h+=`<div class="tab ${curDay===d?'on':''}" data-d="${d}">${d.slice(5)} ${'日一二三四五六'[n]}<span class="dn">${DATA.days[d].length} 項</span></div>`;
@@ -110,22 +111,32 @@ function fillCats(){
   $('cat').innerHTML='<option value="">全部分類</option>'+[...s].map(c=>`<option>${c}</option>`).join('');
 }
 function items(){
-  let list = curDay==='all' ? Object.entries(DATA.days).flatMap(([d,a])=>a.map(i=>({...i,day:d}))) : DATA.days[curDay].map(i=>({...i,day:curDay}));
+  let raw = curDay==='all' ? Object.entries(DATA.days).sort().flatMap(([d,a])=>a.map(i=>({...i,day:d}))) : DATA.days[curDay].map(i=>({...i,day:curDay}));
+  // 全部視圖：依 item_no 去重（黑五累加制，同檔每日重複列出），保留首見日＋累計出現日
+  const list=[];
+  if(curDay==='all'){
+    const seen=new Map();
+    for(const i of raw){
+      const k=i.item_no||i.name;
+      if(seen.has(k)){const f=seen.get(k);if(!f.days.includes(i.day))f.days.push(i.day);}
+      else{i.days=[i.day];seen.set(k,i);list.push(i);}
+    }
+  }else list.push(...raw);
   const q=$('q').value.trim().toLowerCase(), c=$('cat').value, v=$('verdict').value;
-  list=list.filter(i=>(!c||i.cat===c)&&(!q||i.name.toLowerCase().includes(q)||i.item_no.includes(q)));
-  if(v)list=list.filter(i=>{const a=adviceOf(i);return a&&a.v===v;});
+  let out=list.filter(i=>(!c||i.cat===c)&&(!q||i.name.toLowerCase().includes(q)||i.item_no.includes(q)));
+  if(v)out=out.filter(i=>{const a=adviceOf(i);return a&&a.v===v;});
   const s=$('sort').value, z=i=>i.sale==null;
-  list.sort((a,b)=>{
+  out.sort((a,b)=>{
     if(s==='sale'){if(z(a)!==z(b))return z(a)?1:-1;return a.sale-b.sale}
     if(s==='saleD'){if(z(a)!==z(b))return z(a)?1:-1;return b.sale-a.sale}
     const av=a.off||0,bv=b.off||0, ap=a.pct||0,bp=b.pct||0;
     return s==='pct'?bp-ap:bv-av;
   });
-  return list;
+  return out;
 }
 function render(){
   const list=items();
-  $('stats').textContent=`顯示 ${list.length} 項商品｜👍值得買 ${list.filter(i=>{const a=adviceOf(i);return a&&a.v==='buy'}).length}｜🤔觀望 ${list.filter(i=>{const a=adviceOf(i);return a&&a.v==='wait'}).length}｜⛔不建議 ${list.filter(i=>{const a=adviceOf(i);return a&&a.v==='skip'}).length}`;
+  $('stats').textContent=`顯示 ${list.length} 項商品（同檔跨日已合併；累計促銷天數見卡片標籤）｜👍值得買 ${list.filter(i=>{const a=adviceOf(i);return a&&a.v==='buy'}).length}｜🤔觀望 ${list.filter(i=>{const a=adviceOf(i);return a&&a.v==='wait'}).length}｜⛔不建議 ${list.filter(i=>{const a=adviceOf(i);return a&&a.v==='skip'}).length}`;
   if(!list.length){$('grid').innerHTML='<div class="empty">沒有符合條件的商品</div>';return;}
   $('grid').innerHTML=list.map(i=>{
     const a=adviceOf(i);
@@ -137,7 +148,7 @@ function render(){
       ${i.img?`<a href="${i.url}" target="_blank"><img class="thumb" src="${i.img}" loading="lazy" alt="" onerror="this.style.display='none'"></a>`:''}
       <div class="top"><div class="name">${i.name}</div><div class="pct ${pcls}">${noprice?'未公布':'-'+i.pct+'%'}</div></div>
       <div class="prices">${noprice?'<span class="orig">目擊品項，價格待彙整</span>':`<span class="sale">$${nf(i.sale)}</span><span class="orig">原價 $${nf(i.orig)}</span><span class="off">現省 $${nf(i.off)}</span>`}</div>
-      <div class="meta">${curDay==='all'?`<span class="daychip">${i.day.slice(5)} 上市</span>`:''}<span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
+      <div class="meta">${curDay==='all'?`<span class="daychip">${i.day.slice(5)} 上市${i.days&&i.days.length>1?`／沿用到 ${i.days[i.days.length-1].slice(5)}`:''}</span>`:''}<span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
       ${a&&a.note?`<div class="advice ${a.v||''}">${a.v&&vmap[a.v]?`<span class="vtag">${vmap[a.v][0]}</span>`:''}${a.note}${a.srcs&&a.srcs.length?`<div class="srcs">來源：${a.srcs.map(s=>`<a href="${s.u}" target="_blank">${s.t}</a>`).join('　')}</div>`:''}</div>`:''}
     </div>`;
   }).join('');
