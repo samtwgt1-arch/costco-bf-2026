@@ -11,7 +11,8 @@ DAYS = {  # date -> daybuy post id (DAY1..DAY6 published so far; discovery adds 
     "2026-12-05": None, "2026-12-06": None,
 }
 已知ID = {"2026-11-23": 281746, "2026-11-24": 282315, "2026-11-25": 282907,
-          "2026-11-26": 283386, "2026-11-27": 283765, "2026-11-28": 284043}
+          "2026-11-26": 283386, "2026-11-27": 283765, "2026-11-28": 284043,
+          "2026-11-29": 284362}
 
 CATS = [
     ("3C家電", r"顯示器|電視|笔记型|筆電|筆記型|電競|螢幕|滑鼠|鍵盤|耳機|喇叭|劇院|路由|攝影機|NVR|手機殼|充電|延長線|旅充|NB|Mac|Switch"),
@@ -89,7 +90,7 @@ def discover(date):
         h = subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0",
                             "https://www.daybuy.tw/costco/hypermarket-news/hypermarket-sale/"],
                            capture_output=True, text=True).stdout
-        mm = re.search(r'href="(https://www\.daybuy\.tw/costco/(\d+)/)"[^>]*>Costco好市多 2026黑色購物節' + fmt(date) + r' DAY\d+\(優惠目擊情報\)', h)
+        mm = re.search(r'href="(https://www\.daybuy\.tw/costco/(\d+)/)"[^>]*>Costco好市多 2026黑色購物節' + date[5:].replace("-", "/") + r' DAY\d+\(優惠目擊情報\)', h)
         return int(mm.group(2)) if mm else None
     except Exception:
         return None
