@@ -252,17 +252,183 @@
  "159705": "JBL PartyBox 系低音量感足、戶外高 CP 值（Reddit/YT 實測正面），大音量高音略失真屬系列通病；折 2,000 至 $7,999，常用戶外聚會可入手，純室內使用可再考慮。",
  "156155": {
   "v": "buy",
-  "note": "此型號為 Sennheiser Conversation Clear Plus「通話助聽」耳機，定價 US$399/HK$7,499，黑五 $2,399 是清倉級價位；外媒一致稱人聲增強效果驚人、續航 9 小時，適合聴力退化或常處吵雑會議場景者，當一般音樂耳機則不划算。",
+  "note": "SENNHEISER ACCENTUM Open 真無線半開放 2399折1300：Mobile01/Jazznews試聽稱佩戴舒適、中高音細膩，但低頻偏弱且APP不可調EQ；若追求開放感與久戴舒適這個價可入手，重低音愛好者續留。",
   "srcs": [
    {
-    "t": "unwire 評測",
-    "u": "https://unwire.hk/2023-10-06/sennheiser-conversation-clear-plus/mobile-music"
+    "t": "Mobile01",
+    "u": "https://m.mobile01.com/topicdetail.php?f=180&t=7151229"
    },
    {
-    "t": "Headphonecheck",
-    "u": "https://headphonecheck.com/test/sennheiser-conversation-clear-plus"
+    "t": "Jazznews",
+    "u": "https://jazznews.com.tw/sennheiser-accentum-open-unbox/"
    }
   ]
  },
- "148471": "daybuy 歷史：原價 $3,999（2026/02）／$4,389（2025/06），黑五二入 $2,999 看似便宜，但 PChome 單入已賣 $2,790——先比單賣通路現價再決定。"
+ "148471": "daybuy 歷史：原價 $3,999（2026/02）／$4,389（2025/06），黑五二入 $2,999 看似便宜，但 PChome 單入已賣 $2,790——先比單賣通路現價再決定。",
+ "149284": {
+  "v": "wait",
+  "note": "24K項鍊花飛蝶舞省1.8萬看似多，但好市多金飾工錢屢遭社羣吐槽「高到離譜」（LTNews 2025實例5錢項鍊工錢1.5萬），建議先以「(特價-金重×當日金價)算出工錢」再決定，勿只看在折價。",
+  "srcs": [
+   {
+    "t": "LTNews",
+    "u": "https://news.ltn.com.tw/news/life/breakingnews/5248053"
+   },
+   {
+    "t": "ETtoday",
+    "u": "https://ettoday.net/news/20261128/3279886.htm"
+   }
+  ]
+ },
+ "163105": {
+  "v": "buy",
+  "note": "TCL 75吋QD-MiniLED 31999：好市多實買開箱（張尚誠IG/YouTube 75C7K）大讚黑位控光與Google TV流暢「CP值很高」；惟FB社團有資深網友提醒屬中階規格（亮度/分區中等），若追求畫質極致建議上探C系列旗艦，一般客廳追劇這價很甜。",
+  "srcs": [
+   {
+    "t": "FB老實說社團",
+    "u": "https://www.facebook.com/groups/2469367233335424/posts/4815565882048869/"
+   },
+   {
+    "t": "YouTube開箱",
+    "u": "https://www.youtube.com/watch?v=A9h_aQhtWvw"
+   }
+  ]
+ },
+ "151497": {
+  "v": "buy",
+  "note": "ACER ES7電動滑板車18999：daybuy歷史價追蹤2025/12～2026/01都是24999，本次直6000是追蹤以來新低；海外Root-Nation同系列評測9.3分（懸吊/做工/續航優），注意車重約25kg與後勤保修。",
+  "srcs": [
+   {
+    "t": "Daybuy",
+    "u": "https://www.daybuy.tw/costco/222001"
+   },
+   {
+    "t": "Root-Nation",
+    "u": "https://zh-tw.root-nation.com/en/other-en/transport-en/en-acer-nitro-es-series-4-select-review"
+   }
+  ]
+ },
+ "163019": {
+  "v": "buy",
+  "note": "SAMSUNG 65吋MiniLED 19999折5900，11/25黑五第2波即引發搶購討論；美國Costco同級M70H系列用戶評「畫質出色值得買」，65吋跌破2萬屬近年低檔。",
+  "srcs": [
+   {
+    "t": "Facebook",
+    "u": "https://www.facebook.com/61595066944503/videos/1182883768029216/"
+   },
+   {
+    "t": "Costco",
+    "u": "https://www.costco.com/p/-/samsung-65-class---m70h-series---4k-mini-led---smart-tv/4201000571"
+   }
+  ]
+ },
+ "163018": {
+  "v": "buy",
+  "note": "SAMSUNG 55吋NEO QLED 19999折6000（23%），同級尺寸常見特價落在2萬出頭，本次跌破2萬；Neural量子處理器+MiniLED控光，小客厅高CP選擇。",
+  "srcs": [
+   {
+    "t": "FB影片",
+    "u": "https://www.facebook.com/61595066944503/videos/1182883768029216/"
+   }
+  ]
+ },
+ "162870": {
+  "v": "wait",
+  "note": "LG 65吋QNED 23199折5800：QNED屬LG中階（Edge LED非Full Array），同日SAMSUNG 65吋MiniLED只要19999、TCL 65吋23199規格更直接，同預算建議先比畫質再挑品牌。",
+  "srcs": [
+   {
+    "t": "FB老實說社團",
+    "u": "https://www.facebook.com/groups/2469367233335424/posts/4120149988257132/"
+   }
+  ]
+ },
+ "157314": {
+  "v": "buy",
+  "note": "ROBOROCK掃拖機器人19399折3500：FB老實說社團對好市多石頭掃地機評價正面（「必買」「避障脫困比LG/科沃斯強」），UDN報導過往型號降3萬遭搶購；石頭在PTT/Dcard口碑穩定，旗艦級打折可入手。",
+  "srcs": [
+   {
+    "t": "UDN",
+    "u": "https://tech.udn.com/tech/story/123152/7524435"
+   },
+   {
+    "t": "Dcard",
+    "u": "https://dcard.tw/f/buyonline/p/260764241"
+   }
+  ]
+ },
+ "163415": {
+  "v": "wait",
+  "note": "WINIX DXW17L除濕機11099折2800：便宜大碗但Mob01有使用者回報2個月除濕失效送修、品牌型號汰換快（群光代理），Dcard稱評價「還OK」；同預算LG/夏普一级能效折後價位相近，求穩可先比保固。",
+  "srcs": [
+   {
+    "t": "Mobile01",
+    "u": "https://mobile01.com/topicdetail.php?f=731&t=6237880"
+   },
+   {
+    "t": "Dcard",
+    "u": "https://dcard.tw/f/buyonline/p/254261193"
+   }
+  ]
+ },
+ "148769": {
+  "v": "buy",
+  "note": "飛利浦AC0917清淨除濕合一5399折2500（原價7999）：好市多官網4.2星（31評），部落格長測大推除甲醛+抗敏效果（過敏兒改善有感），CADR 320適用15-17坪；同級飛利浦清淨機市價多在6千以上，五折出頭算真低。",
+  "srcs": [
+   {
+    "t": "Costco",
+    "u": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/Philips-Air-Purifier-AC0917/p/148769"
+   },
+   {
+    "t": "部落格",
+    "u": "https://enlifesun.com/philips-ac0917"
+   }
+  ]
+ },
+ "3062725": {
+  "v": "buy",
+  "note": "BOSE Solo TV Speaker II 5999折2000：比價站指出好市多原标价8149比蝦皮5990贵，本次特恰5999直接降到全网最低档；對白清晰度公認優（Tom's Guide同系好評），小客厅升級首選，但要重低音需另配。",
+  "srcs": [
+   {
+    "t": "爆紅好物站",
+    "u": "https://baohong.com.tw/bose-solo-soundbar-2-review"
+   },
+   {
+    "t": "凱子凱",
+    "u": "https://ksk.tw/2020-11-28-1490"
+   }
+  ]
+ },
+ "154097": {
+  "v": "wait",
+  "note": "SAMSONITE 22+29吋二入組4799：Threads網友直言「Costco的新秀麗便宜但不好推」，FB社團也有人實測規格與官網標示不符；品牌行李箱型號規格常為賣場特供版，建議現場試推輪子靜音度再決定。",
+  "srcs": [
+   {
+    "t": "Threads",
+    "u": "https://www.threads.com/@ulltwsc/post/C9H4OSJBJfE"
+   },
+   {
+    "t": "FB社團",
+    "u": "https://www.facebook.com/groups/1260448967306807/posts/8684429831575313/"
+   }
+  ]
+ },
+ "163127": {
+  "v": "buy",
+  "note": "TCL 65吋QD-MiniLED 23199折5800：同門75吋實買口碑佳（1152區控光/黑位深邃），65吋尺寸若剛需這個價合理；但同場SAMSUNG 65吋MiniLED 19999更便宜，比完再下手。",
+  "srcs": [
+   {
+    "t": "YouTube",
+    "u": "https://www.youtube.com/watch?v=A9h_aQhtWvw"
+   }
+  ]
+ },
+ "164029": {
+  "v": "wait",
+  "note": "ACER FLAT 27吋電競螢幕8299：社羣暫無針對此型號的具體驗評，同規格27吋平面電競市面上多落在6-8千，建議先比市價；黑五期間電競螢幕常有第二波更低價。",
+  "srcs": [
+   {
+    "t": "Threads",
+    "u": "https://www.threads.com/@decentaudiolab/post/DgL0P3RCJwc"
+   }
+  ]
+ }
 }
