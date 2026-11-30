@@ -151,6 +151,17 @@ function items(){
   });
   return out;
 }
+function prevDay(d){const t=new Date(d+'T00:00:00');t.setDate(t.getDate()-1);return (t.getMonth()+1)+'/'+t.getDate();}
+function fmtMD(d){return d.slice(5).replace('-','/');}
+function lastDataDay(){return Object.keys(DATA.days).sort().pop();}
+function promoRange(i){
+  const days=i.days&&i.days.length?i.days:[i.day];
+  const lastSeen=days[days.length-1];
+  const today=new Date(); today.setHours(0,0,0,0);
+  const ls=new Date(lastSeen+'T00:00:00');
+  if(ls<today) return `至 ${fmtMD(lastSeen)} 止${days.length===1?'（單日限定）':''}｜已結束`;
+  return `進行中，有效至 ${fmtMD(DATA.event.end)} 活動結束`;
+}
 function render(){
   if(curDay==='vac'){renderVac();return;}
   $('grid').className='';$('grid').style.display='';$('grid').style.maxWidth='';$('grid').style.margin='';$('stats').style.display='';
@@ -167,18 +178,29 @@ function render(){
       ${i.img?`<a href="${i.url}" target="_blank"><img class="thumb" src="${i.img}" loading="lazy" alt="" onerror="this.style.display='none'"></a>`:''}
       <div class="top"><div class="name">${i.name}</div><div class="pct ${pcls}">${noprice?'未公布':'-'+i.pct+'%'}</div></div>
       <div class="prices">${noprice?'<span class="orig">目擊品項，價格待彙整</span>':`<span class="sale">$${nf(i.sale)}</span><span class="orig">原價 $${nf(i.orig)}</span><span class="off">現省 $${nf(i.off)}</span>`}</div>
-      <div class="meta">${curDay==='all'?`<span class="daychip">${i.day.slice(5)} 上市${i.days&&i.days.length>1?`／沿用到 ${i.days[i.days.length-1].slice(5)}`:''}</span>`:''}<span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
+      <div class="meta"><span class="daychip">🕐 ${fmtMD(i.day)} 生效（前一日 16:00 FB 公告）→ ${promoRange(i)}</span><span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
       ${a&&a.note?`<div class="advice ${a.v||''}">${a.v&&vmap[a.v]?`<span class="vtag">${vmap[a.v][0]}</span>`:''}${a.note}${a.srcs&&a.srcs.length?`<div class="srcs">來源：${a.srcs.map(s=>`<a href="${s.u}" target="_blank">${s.t}</a>`).join('　')}</div>`:''}</div>`:''}
     </div>`;
   }).join('');
+}
+function firstSeenMap(){
+  const m={};
+  for(const d of Object.keys(DATA.days).sort())for(const i of DATA.days[d])if(i.item_no&&!(i.item_no in m))m[i.item_no]=d;
+  return m;
 }
 function renderVac(){
   $('stats').style.display='none';
   const g=$('grid');
   g.style.display='block';g.style.maxWidth='1100px';g.style.margin='0 auto';
   if(!VAC){g.innerHTML='<div class="empty">比較資料載入中…</div>';return;}
+  const FS=firstSeenMap(), LAST=lastDataDay();
+  const promoTag=r=>{
+    if(!r.no)return '';
+    if(FS[r.no]){const f=FS[r.no];const today=new Date();today.setHours(0,0,0,0);const live=new Date(f+'T00:00:00')<=today;return `<span class="daychip" style="margin-left:8px">🕐 ${fmtMD(f)} 生效（前一日 16:00 FB 公告）→ ${live?`進行中，有效至 ${fmtMD(DATA.event.end)}`:'已結束'}</span>`;}
+    return `<span class="daychip" style="margin-left:8px;background:#2a2410;border-color:#5a4a1a;color:#d8c47a">非黑五清單：市售常態價</span>`;
+  };
   const row=r=>`<div class="vrow ${r.no==='163009'?'win':''}">
-    <div class="vhead"><div class="vname">${r.name}${r.no?` <span class="no">#${r.no}</span>`:''}${r.no==='163009'?'<span class="vrec">本輪性價比冠軍</span>':''}</div>
+    <div class="vhead"><div class="vname">${r.name}${r.no?` <span class="no">#${r.no}</span>`:''}${promoTag(r)}${r.no==='163009'?'<span class="vrec">本輪性價比冠軍</span>':''}</div>
     <div class="vprice">${r.orig?`<span class="vorig">$${nf(r.orig)}</span>`:''}${r.sale!=null?`$${nf(r.sale)}`:'價格請比價'}${r.pct?` <span class="pct" style="font-size:12px">-${r.pct}%</span>`:''}</div></div>
     <div class="vspec">${r.spec}</div>
     <div class="vwhy ${r.verdict}"><span class="vtag2">${VAC.verdict_text[r.verdict]||''}</span>${r.why}</div>
