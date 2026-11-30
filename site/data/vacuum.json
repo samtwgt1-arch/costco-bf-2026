@@ -17,12 +17,12 @@
    "tier": "costco",
    "name": "SHARK 自動集塵無線吸塵器 CS150TWAE",
    "no": "155616",
-   "orig": 9999,
+   "orig": 14800,
    "sale": 7799,
-   "pct": 22,
-   "spec": "225W｜30 天免倒塵自動集塵座｜抗毛纏結｜本體 1.9kg（手持 0.9kg）｜窄縫/除蟎吸頭",
+   "pct": 47,
+   "spec": "225W｜本體 1.9kg（手持 0.9kg）｜PowerFins 抗纏結吸頭｜HEPA 99.97%｜自動集塵座 1L 塵盒最多 30 天｜充電 3.5hr｜⚠️續航：直立式僅約 13 min／手持約 17 min｜保固 1 年",
    "verdict": "buy",
-   "why": "輕量＋30 天免清理是賣點；門市試用討論「打折才 7,799 滿便宜，隔壁推車直接扛兩台」。適合小的家庭/怕清塵盒的人。"
+   "why": "黑五 $7,799 vs 官網定價 $14,800（-47%，官網現貨也只挂 -32% 缺貨中）、momo 福利品還 $9,999、Costco 平日線上 $10,099——全通路最低確認。 ringan＋抗纏結＋30 天免倒塵是養毛孩小宅利器；⚠️但續航僅 13 分鐘，適合小坪數快速清潔，大坪數請加預算上伊萊克斯（95 min）。韓國 blogger 9 個月长期使用：「優點分明、動力夠日常用，但跟高階 PowerClean 的差距在吸力持續性」。"
   },
   {
    "tier": "costco",
@@ -144,11 +144,55 @@
    "spec": "整體平衡第一：伊萊克斯 EFP92715SW｜三年最省：米家 4 Pro（NT$9,196 持有成本）｜吸力最高：Dyson V16 Piston Animal 315AW",
    "verdict": "buy",
    "why": "獨立評測站的三個第一剛好驗證本頁結論：高階買伊萊克斯黑五價、長期省錢買米家、追極致吸力才上看 Dyson 新品（$3 萬＋）。"
+  },
+  {
+   "tier": "shark",
+   "name": "Roborock H60 Hub Plus（Costco 現貨 #162023）",
+   "no": "162023",
+   "orig": null,
+   "sale": 10099,
+   "pct": null,
+   "spec": "170AW｜鯊齒防纏繞｜自動集塵半基座 2L 塵袋｜H13 HEPA 五重過濾｜續航約 80 min（標準）",
+   "verdict": "buy",
+   "why": "同為 Costco 貨架的直球對手：比 Shark 多 67 分鐘續航＋半基座設計，代價是多 $2,300。大坪數／常用全屋清潔選它，Shark 贏在輕 200g 與便宜。"
+  },
+  {
+   "tier": "shark",
+   "name": "Roborock H60 Hub Pro（momo 市價）",
+   "no": null,
+   "orig": null,
+   "sale": 9999,
+   "pct": null,
+   "spec": "170AW｜綠光顯塵｜3L HEPA 密封塵袋｜80 min｜可拆電池",
+   "verdict": "wait",
+   "why": "雙11 曾殺 $9,111；黑五 Shark $7,799 出現後，Pro 的溢價只剩綠光顯塵＋大塵袋，除非看重这两項否則 Shark 黑五價更直接。"
+  },
+  {
+   "tier": "shark",
+   "name": "伊萊克斯 極適家居600 EFP61712（Costco 現貨）",
+   "no": null,
+   "orig": null,
+   "sale": 7399,
+   "pct": null,
+   "spec": "伊萊克斯中階無線｜比旗艦 EFP92715SW 少自動集塵塔與 UV 吸頭",
+   "verdict": "wait",
+   "why": "Costco 線上 $7,399 僅比 Shark 黑五便宜 $400，但 Shark 有自動集塵座；且加 $4,340 就能上黑五冠軍 EFP92715SW（自動集塵塔＋95min），這檔位置尷尬。Costco 評分僅 3.7★(15評) 需注意。"
+  },
+  {
+   "tier": "shark",
+   "name": "Shark 高階 PowerClean 系列（官網）",
+   "no": null,
+   "orig": null,
+   "sale": null,
+   "pct": null,
+   "spec": "CS150 的上位階：更強吸力＋持續性",
+   "verdict": "skip",
+   "why": "韓國 9 個月實測結論：多花約 NT$13,000 upgrade 到 PowerClean「只提升吸力持續性」，日常清潔差異有限——CS150 黑五價 $7,799 正處於甜點，不必追高階。"
   }
  ],
  "verdict_text": {
   "buy": "👍 值得買",
   "wait": "🤔 觀望",
-  "skip": "⛔ 不建議"
+  "skip": "⛔ 不必追"
  }
 }
