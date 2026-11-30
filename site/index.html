@@ -183,10 +183,11 @@ function renderVac(){
     <div class="vspec">${r.spec}</div>
     <div class="vwhy ${r.verdict}"><span class="vtag2">${VAC.verdict_text[r.verdict]||''}</span>${r.why}</div>
   </div>`;
-  const co=VAC.rows.filter(r=>r.tier==='costco'), xm=VAC.rows.filter(r=>r.tier==='xiaomi');
-  g.innerHTML=`<div class="vnote">📌 ${VAC.note}<br>結論：<b>黑五主場 $11,739 買伊萊克斯 EFP92715SW</b>（官網 $24,900 對照 -53%，評測站 25 款整體平衡第一名）；$7-8 千檔 Shark CS150 輕量免倒塵勝過同價小米 G10 Plus；$2 千預算直接買小米 G11 市價貨，不用等黑五。</div>
-  <div class="vsec">🛒 Costco 黑五清單（5 檔）— 依建議排序</div>${co.map(row).join('')}
+  const co=VAC.rows.filter(r=>r.tier==='costco'), xm=VAC.rows.filter(r=>r.tier==='xiaomi'), mk=VAC.rows.filter(r=>r.tier==='market');
+  g.innerHTML=`<div class="vnote">📌 ${VAC.note}<br>結論：<b>黑五主場 $11,739 買伊萊克斯 EFP92715SW</b>（官網 $24,900 對照 -53%，評測站 25 款整體平衡第一名）；$7-8 千檔 Shark CS150 輕量免倒塵勝過同價小米 G10 Plus 與 LG A9 Air 裸機；$2 千預算直接買小米 G11 市價貨，不用等黑五。</div>
+  <div class="vsec">🛒 Costco 黑五清單（${co.length} 檔）— 依建議排序</div>${co.map(row).join('')}
   <div class="vsec">🍚 小米家族基準（不在黑五清單，列市價對照）</div>${xm.map(row).join('')}
+  ${mk.length?`<div class="vsec">🏬 其他市售品牌基準（Dyson／LG／評測榜，2026-11 查證）</div>${mk.map(row).join('')}`:''}
   <div class="vnote">比較邏輯：同規格檔位互比「黑五價 vs 官網/比價網現價」；AW（空氣瓦）與 Pa 為不同測量單位，僅同品牌內比較。資料查證日：${VAC.updated}。</div>`;
 }
 $('q').oninput=render;$('cat').onchange=render;$('sort').onchange=render;$('verdict').onchange=render;

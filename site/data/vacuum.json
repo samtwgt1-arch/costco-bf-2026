@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-28",
- "note": "小米家族不在黑五清單內，列市價供基準比較（小米官網/比價網 2026-11 查證）。AW 與 Pa 單位不同不可直接換算。",
+ "note": "比價範圍：Costco 黑五清單 × 小米家族 × 台灣市售主流品牌（Dyson／LG／Panasonic 等，官網與比價網 2026-11 查證）。AW 與 Pa 單位不同不可直接換算。",
  "rows": [
   {
    "tier": "costco",
@@ -89,10 +89,66 @@
    "spec": "27,000Pa｜ClearPick 評測「三年持有成本最省」NT$9,196",
    "verdict": "buy",
    "why": "評測站認證長期最省；不過是水貨通路為主，保固要自己衡量。"
+  },
+  {
+   "tier": "market",
+   "name": "Dyson V15 Detect（市售基準）",
+   "no": null,
+   "orig": null,
+   "sale": 20900,
+   "pct": null,
+   "spec": "240AW Hyperdymium 馬達｜雷射綠光顯塵｜壓電感測particle計數｜60 min 續航｜HEPA 99.99%｜3.1kg",
+   "verdict": "wait",
+   "why": "台灣公司貨約 $20,900 起（香港行貨約 $19K 折算）。感測與吸頂黑科技最完整，但同規格里伊萊克斯黑五 $11,739 不到六折就能拿到自動集塵塔＋UV 吸頭——V15 贏在顯塵感測，輸在價格。"
+  },
+  {
+   "tier": "market",
+   "name": "Dyson V8 Slim／V8 系列（市售基準）",
+   "no": null,
+   "orig": null,
+   "sale": 11900,
+   "pct": null,
+   "spec": "V8 馬達｜兩段吸力｜約 40 min 續航｜1.5-2.6kg",
+   "verdict": "wait",
+   "why": "特賣常態 $9,900-11,900——代表 Costco 黑五 V8 Fluffy $7,199 確實低於市面特賣價，是 Dyson 入門最甜管道；但平台終究是 2016 世代的。"
+  },
+  {
+   "tier": "market",
+   "name": "LG CordZero A9 Air（市售基準）",
+   "no": null,
+   "orig": null,
+   "sale": 7290,
+   "pct": null,
+   "spec": "LG 最輕主力｜主機約 1.1kg｜可換電池｜斜口設計免裝隙縫吸頭",
+   "verdict": "wait",
+   "why": "比價網 $7,290 起（高階 A9X 蒸氣款要 $38,900）。輕量舉高不累是主打；同 $7 千檔 Shark 黑五有自動集塵座，LG 這價是裸機＋基本吸頭。"
+  },
+  {
+   "tier": "market",
+   "name": "LG A9X All-in-One 蒸氣濕拖（市售基準）",
+   "no": null,
+   "orig": null,
+   "sale": 38900,
+   "pct": null,
+   "spec": "蒸氣＋濕拖＋吸塵三合一｜自動集塵｜旗艦規格",
+   "verdict": "skip",
+   "why": "$38,900 旗艦價；黑五清單的伊萊克斯洗脫烘＋吸塵器組合总价還比較低。除非堅持一機三合一，否則不是這個預算區該看的。"
+  },
+  {
+   "tier": "market",
+   "name": "ClearPick 評測榜對照（25 款台銷機種）",
+   "no": null,
+   "orig": null,
+   "sale": null,
+   "pct": null,
+   "spec": "整體平衡第一：伊萊克斯 EFP92715SW｜三年最省：米家 4 Pro（NT$9,196 持有成本）｜吸力最高：Dyson V16 Piston Animal 315AW",
+   "verdict": "buy",
+   "why": "獨立評測站的三個第一剛好驗證本頁結論：高階買伊萊克斯黑五價、長期省錢買米家、追極致吸力才上看 Dyson 新品（$3 萬＋）。"
   }
  ],
  "verdict_text": {
   "buy": "👍 值得買",
-  "wait": "🤔 觀望"
+  "wait": "🤔 觀望",
+  "skip": "⛔ 不建議"
  }
 }
