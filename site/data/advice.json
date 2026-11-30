@@ -458,5 +458,153 @@
     "u": "https://www.facebook.com/groups/1260448967306807/posts/26463186349939721/"
    }
   ]
+ },
+ "163129": {
+  "v": "buy",
+  "note": "TCL C6K 系列 PTT 評『55吋 MiniLED 性價比之王』，144Hz/HDMI2.1 打 PS5 適配，面窗反光也比 OLED 低；18699 優於其他通路同級報價",
+  "srcs": [
+   {
+    "t": "PTT Digitalhome",
+    "u": "https://www.ptt.cc/bbs/Digitalhome/M.1775917908.A.185.html"
+   },
+   {
+    "t": "ePrice評測",
+    "u": "https://www.eprice.com.hk/tech/talk/1142/30247/1"
+   }
+  ]
+ },
+ "159328": {
+  "v": "buy",
+  "note": "daybuy 歷史價僅 15999 兩筆，12799 為新低（-20%）；4K/USB-C 65W/可旋轉附三遙控，3 年保固，屬新形态商品社群樣本少但價格確實破盤",
+  "srcs": [
+   {
+    "t": "daybuy",
+    "u": "https://daybuy.tw/costco/221721"
+   },
+   {
+    "t": "ETtoday",
+    "u": "https://ettoday.net/news/20261130/3280846.htm"
+   }
+  ]
+ },
+ "164298": {
+  "v": "buy",
+  "note": "Arpha 為好市多電子鎖常年特展品牌，家電達人486 代言、24hr 客服、不挑門型；十二合一旗艦規格一次折 6000 是黑五少見的幅度",
+  "srcs": [
+   {
+    "t": "Arpha官網",
+    "u": "https://arpha.com.tw/us/about/news"
+   },
+   {
+    "t": "FB社團",
+    "u": "https://www.facebook.com/groups/1260448967306807/"
+   }
+  ]
+ },
+ "162794": {
+  "v": "buy",
+  "note": "BRITA Cube Cool 冰霸方官方商城 1機1芯 14,288、momo 1機13芯 12,999；好市多 1機6芯 8,699 明顯最低，5°C真冰水+UVC 口碑佳（缺点：冰水僅約900ml 需等製冷）",
+  "srcs": [
+   {
+    "t": "BRITA eShop",
+    "u": "https://store.brita.tw/products/cube-cool-white-maxtra-pro"
+   },
+   {
+    "t": "推薦王評測",
+    "u": "https://review.com.tw/飲水機推薦"
+   }
+  ]
+ },
+ "164627": {
+  "v": "buy",
+  "note": "PTT e-shopping H14 系列心得『超好用回不去了』：180度平躺、熱水洗+5分鐘烘乾不發臭；美國 H14 定價 $599（約1.9萬），6,399 大幅低於行情（注意汙水箱要當天清）",
+  "srcs": [
+   {
+    "t": "PTT e-shopping",
+    "u": "https://www.ptt.cc/bbs/e-shopping/M.1724152261.A.17F.html"
+   },
+   {
+    "t": "TechHive",
+    "u": "https://www.techhive.com/article/2368697/dreame-h14-review.html"
+   }
+  ]
+ },
+ "164151": {
+  "v": "buy",
+  "note": "PetAir Pro 美國定價 $499（約1.5萬）、泰國 20,700 泰銖；7,999 不到半價。評測一致讚吸毛力強、濾芯便宜一年一換，但屬養寵利基品，無寵家庭不必湊熱鬧",
+  "srcs": [
+   {
+    "t": "CNN Underscored",
+    "u": "https://cnn.com/cnn-underscored/reviews/blueair-petair-pro"
+   },
+   {
+    "t": "ZDNET",
+    "u": "https://zdnet.com/home-and-office/i-found-a-smart-air-purifier-that-doubles-as-a-pet-bed-and-my-cat-loves-it"
+   }
+  ]
+ },
+ "163885": {
+  "v": "buy",
+  "note": "BigGo 比價 Mac mini M4 16G/256G 約 26,900，好市多 25,699 略低且含 Costco 退貨保障；若為高規格版則更划算，入手前確認記憶體/SSD 規格",
+  "srcs": [
+   {
+    "t": "BigGo比價",
+    "u": "https://biggo.com.tw/s/mac%20mini%2016G"
+   },
+   {
+    "t": "瘋先生評測",
+    "u": "https://mrmad.com.tw/mac-mini-m4-unboxing"
+   }
+  ]
+ },
+ "161148": {
+  "v": "buy",
+  "note": "STAUB 24cm 鑄鐵鍋常態市價約 7 折起，4,499 約 6 折；與 Le Creuset 並列口碑雙雄，同黑五 L 鍋 4,499 同價，可現場比較後擇一",
+  "srcs": [
+   {
+    "t": "daybuy",
+    "u": "https://daybuy.tw/costco/221721"
+   }
+  ]
+ },
+ "143848": {
+  "v": "wait",
+  "note": "暫無社群評價（同類文獻多推 TOTO；FB 社團心得『要試坐再決定』）；科勒品質不差但馬桶座舒適度因人而異，建議賣場試坐再出手",
+  "srcs": [
+   {
+    "t": "FB社團",
+    "u": "https://www.facebook.com/groups/1260448967306807/posts/3045003175518035/"
+   }
+  ]
+ },
+ "164147": {
+  "v": "wait",
+  "note": "暫無社群評價；SOLAR GARD 為舒熱佳代理奈米陶瓷膜，隔熱紙效果高度依賴施工品質，建議先問清保固與施工門市再評估",
+  "srcs": [
+   {
+    "t": "daybuy",
+    "u": "https://daybuy.tw/costco/221721"
+   }
+  ]
+ },
+ "163984": {
+  "v": "wait",
+  "note": "暫無社群評價；WAYMAX 為新興品牌，折 2000 後 7,999 仍非明顯低價，電動滑板車續航/售後資料不足",
+  "srcs": [
+   {
+    "t": "daybuy",
+    "u": "https://daybuy.tw/costco/221721"
+   }
+  ]
+ },
+ "150989": {
+  "v": "wait",
+  "note": "暫無社群評價；兒童電動車類安全與電池品質重要，建議現場試車確認限速與刹车再決定",
+  "srcs": [
+   {
+    "t": "daybuy",
+    "u": "https://daybuy.tw/costco/221721"
+   }
+  ]
  }
 }
