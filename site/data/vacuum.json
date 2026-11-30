@@ -1,0 +1,98 @@
+{
+ "updated": "2026-11-28",
+ "note": "小米家族不在黑五清單內，列市價供基準比較（小米官網/比價網 2026-11 查證）。AW 與 Pa 單位不同不可直接換算。",
+ "rows": [
+  {
+   "tier": "costco",
+   "name": "伊萊克斯 極淨塔Plus 900 EFP92715SW",
+   "no": "163009",
+   "orig": 16989,
+   "sale": 11739,
+   "pct": 31,
+   "spec": "110,000RPM 無刷變頻｜續航最長 95 min｜0.6L＋3.5L 自動集塵塔｜UV 床墊吸頭｜LCD｜主機 2.77kg",
+   "verdict": "buy",
+   "why": "黑五 $11,739 vs 官網 $24,900（-53%）/ PChome $18,888；ClearPick 評測台灣 25 款「整體平衡第一名」；FB 社團「Dyson 壞了換這台像發現新世界」。今年最強檔無線吸塵器折扣。"
+  },
+  {
+   "tier": "costco",
+   "name": "SHARK 自動集塵無線吸塵器 CS150TWAE",
+   "no": "155616",
+   "orig": 9999,
+   "sale": 7799,
+   "pct": 22,
+   "spec": "225W｜30 天免倒塵自動集塵座｜抗毛纏結｜本體 1.9kg（手持 0.9kg）｜窄縫/除蟎吸頭",
+   "verdict": "buy",
+   "why": "輕量＋30 天免清理是賣點；門市試用討論「打折才 7,799 滿便宜，隔壁推車直接扛兩台」。適合小的家庭/怕清塵盒的人。"
+  },
+  {
+   "tier": "costco",
+   "name": "DYSON V8 Fluffy SV25",
+   "no": "163491",
+   "orig": 7999,
+   "sale": 7199,
+   "pct": 10,
+   "spec": "V8 數位馬達｜兩段吸力｜軟绒滾筒吸頭｜續航約 40 min｜1.5kg",
+   "verdict": "wait",
+   "why": "FB 社團：「和網路約 13K 比還是便宜」「用了 6 年還在服役，推」；但 V8 是 2016 平台，今年折扣僅 -10%（省 $800），且同預算可買 Shark 新品含自動集塵。追求 Dyson 生態可入手，論 CP 不值。"
+  },
+  {
+   "tier": "costco",
+   "name": "IRIS OHYAMA 手持充電吸塵器 HCD-22M",
+   "no": "151572",
+   "orig": 2289,
+   "sale": 1789,
+   "pct": 22,
+   "spec": "日系入門手持｜輕量｜續航約 20-25 min",
+   "verdict": "wait",
+   "why": "車用/桌面補位可以，主用吸塵器建議加預算。"
+  },
+  {
+   "tier": "costco",
+   "name": "FANTTIK X200 無線四合一",
+   "no": "1825869",
+   "orig": 1599,
+   "sale": 1249,
+   "pct": 22,
+   "spec": "四合一吸頭｜入門無線",
+   "verdict": "wait",
+   "why": "$1,249 玩具級預算；性能面無第三方評測背書。"
+  },
+  {
+   "tier": "xiaomi",
+   "name": "Xiaomi 無線吸塵器 G11（市價參考）",
+   "no": null,
+   "orig": null,
+   "sale": 2185,
+   "pct": null,
+   "spec": "185AW｜防纏繞三段刀片滾刷｜紅外線灰塵感測自動吸力｜續航最長 60 min｜LCD｜可換電池",
+   "verdict": "buy",
+   "why": "比價網 2026-11 約 $2,185-2,500（公司貨）。2 千價位吸力規格最猛（185AW＋感測），小米家族首選；缺點：維修據點少、馬達壽命令長期使用者保守。"
+  },
+  {
+   "tier": "xiaomi",
+   "name": "Xiaomi G10 Plus（官網市價）",
+   "no": null,
+   "orig": null,
+   "sale": 7495,
+   "pct": null,
+   "spec": "150AW｜12 錐旋風離塵｜續航最長 65 min｜0.6L 集塵杯｜99.9% 細塵過濾",
+   "verdict": "wait",
+   "why": "官網 $7,495 與 Shark 黑五 $7,799 只差 $300——同預算 Shark 多自動集塵座，小米這檔不占優。"
+  },
+  {
+   "tier": "xiaomi",
+   "name": "米家 Vacuum Cleaner 4 Pro（比價參考）",
+   "no": null,
+   "orig": null,
+   "sale": null,
+   "pct": null,
+   "spec": "27,000Pa｜ClearPick 評測「三年持有成本最省」NT$9,196",
+   "verdict": "buy",
+   "why": "評測站認證長期最省；不過是水貨通路為主，保固要自己衡量。"
+  }
+ ],
+ "verdict_text": {
+  "buy": "👍 值得買",
+  "wait": "🤔 觀望"
+ }
+}
