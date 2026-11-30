@@ -179,7 +179,7 @@ function renderVac(){
   if(!VAC){g.innerHTML='<div class="empty">比較資料載入中…</div>';return;}
   const row=r=>`<div class="vrow ${r.no==='163009'?'win':''}">
     <div class="vhead"><div class="vname">${r.name}${r.no?` <span class="no">#${r.no}</span>`:''}${r.no==='163009'?'<span class="vrec">本輪性價比冠軍</span>':''}</div>
-    <div class="vprice">${r.orig?`<span class="vorig">$${nf(r.orig)}</span>`:''}$${nf(r.sale)}${r.pct?` <span class="pct" style="font-size:12px">-${r.pct}%</span>`:''}</div></div>
+    <div class="vprice">${r.orig?`<span class="vorig">$${nf(r.orig)}</span>`:''}${r.sale!=null?`$${nf(r.sale)}`:'價格請比價'}${r.pct?` <span class="pct" style="font-size:12px">-${r.pct}%</span>`:''}</div></div>
     <div class="vspec">${r.spec}</div>
     <div class="vwhy ${r.verdict}"><span class="vtag2">${VAC.verdict_text[r.verdict]||''}</span>${r.why}</div>
   </div>`;
