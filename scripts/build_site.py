@@ -90,7 +90,8 @@ def discover(date):
         h = subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0",
                             "https://www.daybuy.tw/costco/hypermarket-news/hypermarket-sale/"],
                            capture_output=True, text=True).stdout
-        mm = re.search(r'href="(https://www\.daybuy\.tw/costco/(\d+)/)"[^>]*>Costco好市多 2026黑色購物節' + date[5:].replace("-", "/") + r' DAY\d+\(優惠目擊情報\)', h)
+        # daybuy 標題日期不補零（12/1 非 12/01），兩種格式都要匹配
+        mm = re.search(r'href="(https://www\.daybuy\.tw/costco/(\d+)/)"[^>]*>Costco好市多 2026黑色購物節' + str(int(date[5:7])) + "/" + str(int(date[8:])) + r' DAY\d+\(優惠目擊情報\)', h)
         return int(mm.group(2)) if mm else None
     except Exception:
         return None
