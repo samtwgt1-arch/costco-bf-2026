@@ -8,7 +8,7 @@
   "official": "https://www.costco.com.tw/blackfriday",
   "fb": "https://www.facebook.com/TAIWAN.COSTCO/"
  },
- "updated": "2026-12-02 17:00 CST",
+ "updated": "2026-12-02 17:21 CST",
  "days": {
   "2026-11-23": [
    {
@@ -17683,6 +17683,118 @@
     "cat": "汽車機車",
     "url": "https://www.daybuy.tw/costco/222001/",
     "img": "https://static.daybuy.tw/wp-content/uploads/2026/12/IMG_20261202_090533.jpg"
+   }
+  ],
+  "2026-12-03": [
+   {
+    "name": "SAPUTO 乾酪條",
+    "item_no": "7068950",
+    "orig": 365,
+    "off": 80,
+    "sale": 285,
+    "pct": 21.9,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/32059/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2021/05/IMG_8722-scaled.jpeg"
+   },
+   {
+    "name": "WEIDER 威德馬卡精力飲",
+    "item_no": "218676",
+    "orig": null,
+    "off": null,
+    "sale": null,
+    "pct": null,
+    "cat": "其他",
+    "url": "https://www.daybuy.tw/costco/177010/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2025/03/IMG_7495.jpeg"
+   },
+   {
+    "name": "SENKA 專科超微米潔顏乳",
+    "item_no": "163544",
+    "orig": 399,
+    "off": 80,
+    "sale": 319,
+    "pct": 20.1,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/285503/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2026/12/IMG_2633.jpeg"
+   },
+   {
+    "name": "SENNARIDO 千成堂柚子杏仁果",
+    "item_no": "162022",
+    "orig": 259,
+    "off": 54,
+    "sale": 205,
+    "pct": 20.8,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/266121/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2026/12/20261203_bf_dm_05.jpg"
+   },
+   {
+    "name": "NATURE MADE 萊萃美魚油軟膠囊",
+    "item_no": "379207",
+    "orig": null,
+    "off": null,
+    "sale": null,
+    "pct": null,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/179572/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2025/03/IMG_9371.jpeg"
+   },
+   {
+    "name": "HONG YU 宏裕行冷凍花枝蝦排",
+    "item_no": "128592",
+    "orig": null,
+    "off": null,
+    "sale": null,
+    "pct": null,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/32589/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2020/11/IMG_7077.jpeg"
+   },
+   {
+    "name": "CHATEAU SOCLANDO MALLET 法國紅葡萄酒",
+    "item_no": "141859",
+    "orig": 1549,
+    "off": 310,
+    "sale": 1239,
+    "pct": 20.0,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/249867/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2026/05/20260508_020123776_iOS.jpg"
+   },
+   {
+    "name": "FORMOSA 台塑生醫山苦瓜複方膠囊",
+    "item_no": "322524",
+    "orig": 919,
+    "off": 190,
+    "sale": 729,
+    "pct": 20.7,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/263247/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2026/12/20261203_bf_dm_09.jpg"
+   },
+   {
+    "name": "澳洲羊梅花火鍋片",
+    "item_no": "80253",
+    "orig": null,
+    "off": null,
+    "sale": null,
+    "pct": null,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/36127/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2014/09/IMG_3788.jpeg"
+   },
+   {
+    "name": "WEILIH 維力香菜牛肉風味麵",
+    "item_no": "157231",
+    "orig": null,
+    "off": null,
+    "sale": null,
+    "pct": null,
+    "cat": "食品飲料",
+    "url": "https://www.daybuy.tw/costco/220280/",
+    "img": "https://static.daybuy.tw/wp-content/uploads/2025/11/IMG_9080.jpeg"
    }
   ]
  }

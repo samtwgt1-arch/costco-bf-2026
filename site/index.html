@@ -117,7 +117,8 @@ function renderTabs(){
   let h=`<div class="tab ${curDay==='all'?'on':''}" data-d="all">全部<span class="dn">${uniq.size} 檔／${days.length} 天</span></div>`;
   for(const d of days){
     const n=new Date(d+'T00:00:00').getDay();
-    h+=`<div class="tab ${curDay===d?'on':''}" data-d="${d}">${d.slice(5)} ${'日一二三四五六'[n]}<span class="dn">${DATA.days[d].length} 項</span></div>`;
+    const fut=d>todayStr();
+    h+=`<div class="tab ${curDay===d?'on':''}" data-d="${d}">${d.slice(5)} ${'日一二三四五六'[n]}${fut?' ⏳':''}<span class="dn">${DATA.days[d].length} 項${fut?'・預覽':''}</span></div>`;
   }
   h+=`<div class="tab vac ${curDay==='vac'?'on':''}" data-d="vac">🧹 吸塵器比較<span class="dn">黑五×小米家族</span></div>`;
   $('tabs').innerHTML=h;
@@ -158,10 +159,12 @@ function promoRange(i){
   const days=i.days&&i.days.length?i.days:[i.day];
   const lastSeen=days[days.length-1];
   const today=new Date(); today.setHours(0,0,0,0);
+  if(new Date(i.day+'T00:00:00')>today) return `明日開賣（尚未開始）`;
   const ls=new Date(lastSeen+'T00:00:00');
   if(ls<today) return `至 ${fmtMD(lastSeen)} 止${days.length===1?'（單日限定）':''}｜已結束`;
   return `進行中，有效至 ${fmtMD(DATA.event.end)} 活動結束`;
 }
+function todayStr(){const t=new Date();return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');}
 function render(){
   if(curDay==='vac'){renderVac();return;}
   $('grid').className='';$('grid').style.display='';$('grid').style.maxWidth='';$('grid').style.margin='';$('stats').style.display='';
@@ -178,7 +181,7 @@ function render(){
       ${i.img?`<a href="${i.url}" target="_blank"><img class="thumb" src="${i.img}" loading="lazy" alt="" onerror="this.style.display='none'"></a>`:''}
       <div class="top"><div class="name">${i.name}</div><div class="pct ${pcls}">${noprice?'未公布':'-'+i.pct+'%'}</div></div>
       <div class="prices">${noprice?'<span class="orig">目擊品項，價格待彙整</span>':`<span class="sale">$${nf(i.sale)}</span><span class="orig">原價 $${nf(i.orig)}</span><span class="off">現省 $${nf(i.off)}</span>`}</div>
-      <div class="meta"><span class="daychip">🕐 ${fmtMD(i.day)} 生效（前一日 16:00 FB 公告）→ ${promoRange(i)}</span><span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
+      <div class="meta">${i.day>todayStr()?'<span class="daychip" style="background:#3d2a10;border-color:#6b4d1d;color:var(--gold);font-weight:bold">⏳ 明天 '+fmtMD(i.day)+' 才開賣</span>':''}<span class="daychip">🕐 ${fmtMD(i.day)} 生效（前一日 16:00 FB 公告）→ ${promoRange(i)}</span><span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
       ${a&&a.note?`<div class="advice ${a.v||''}">${a.v&&vmap[a.v]?`<span class="vtag">${vmap[a.v][0]}</span>`:''}${a.note}${a.srcs&&a.srcs.length?`<div class="srcs">來源：${a.srcs.map(s=>`<a href="${s.u}" target="_blank">${s.t}</a>`).join('　')}</div>`:''}</div>`:''}
     </div>`;
   }).join('');

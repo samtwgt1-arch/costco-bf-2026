@@ -91,8 +91,20 @@ def discover(date):
                             "https://www.daybuy.tw/costco/hypermarket-news/hypermarket-sale/"],
                            capture_output=True, text=True).stdout
         # daybuy 標題日期不補零（12/1 非 12/01），兩種格式都要匹配
-        mm = re.search(r'href="(https://www\.daybuy\.tw/costco/(\d+)/)"[^>]*>Costco好市多 2026黑色購物節' + str(int(date[5:7])) + "/" + str(int(date[8:])) + r' DAY\d+\(優惠目擊情報\)', h)
-        return int(mm.group(2)) if mm else None
+        ds = str(int(date[5:7])) + "/" + str(int(date[8:]))
+        mm = re.search(r'href="https://www\.daybuy\.tw/costco/(\d+)/"[^>]*>Costco好市多 2026黑色購物節' + ds + r' DAY\d+\(優惠目擊情報\)', h)
+        if mm:
+            return int(mm.group(1))
+        # 尚未出「目擊情報」時，退回當天 16:00 公布的「預告中」貼文（＝明日清單）
+        mm = re.search(r'href="https://www\.daybuy\.tw/costco/(\d+)/"[^>]*>Costco好市多 2026黑色購物節' + ds + r' DAY\d+\(優惠預告中\)', h)
+        if mm:
+            return int(mm.group(1))
+        # 預告貼文可能只出現在 /costco/ 首頁列表（尚未進 hypermarket-sale 分頁）
+        h2 = subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0",
+                             "https://www.daybuy.tw/costco/"],
+                            capture_output=True, text=True).stdout
+        mm = re.search(r'href="https://www\.daybuy\.tw/costco/(\d+)/"[^>]*>Costco好市多 2026黑色購物節' + ds + r' DAY\d+\(優惠預告中\)', h2)
+        return int(mm.group(1)) if mm else None
     except Exception:
         return None
 
