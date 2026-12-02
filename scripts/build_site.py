@@ -108,35 +108,79 @@ def discover(date):
     except Exception:
         return None
 
+def discover2(date):
+    """回傳 (目擊情報id, 預告中id)；預告貼文是前一日 16:00 公告的明日清單"""
+    ds = str(int(date[5:7])) + "/" + str(int(date[8:]))
+    h = subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0",
+                        "https://www.daybuy.tw/costco/hypermarket-news/hypermarket-sale/"],
+                       capture_output=True, text=True).stdout
+    hit = re.search(r'href="https://www\.daybuy\.tw/costco/(\d+)/"[^>]*>Costco好市多 2026黑色購物節' + ds + r' DAY\d+\(優惠目擊情報\)', h)
+    mid = int(hit.group(1)) if hit else None
+    hit = re.search(r'href="https://www\.daybuy\.tw/costco/(\d+)/"[^>]*>Costco好市多 2026黑色購物節' + ds + r' DAY\d+\(優惠預告中\)', h)
+    tid = int(hit.group(1)) if hit else None
+    if tid is None:
+        h2 = subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0",
+                             "https://www.daybuy.tw/costco/"],
+                            capture_output=True, text=True).stdout
+        hit = re.search(r'href="https://www\.daybuy\.tw/costco/(\d+)/"[^>]*>Costco好市多 2026黑色購物節' + ds + r' DAY\d+\(優惠預告中\)', h2)
+        tid = int(hit.group(1)) if hit else None
+    return mid, tid
+
+def fetch_rows(pid):
+    h = subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0",
+                        f"https://www.daybuy.tw/costco/{pid}/"],
+                       capture_output=True, text=True).stdout
+    return parse_page(h)
+
 def main():
     os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     ids = dict(已知ID)
-    for d in DAYS:
-        if d not in ids:
-            nid = discover(d)
-            if nid:
-                ids[d] = nid
     data = {"event": {"name": "Costco 台灣 2026 黑色購物節", "start": "2026-11-23", "end": "2026-12-06",
                       "hours": "黑鑽會員 07:30 優先入場／金星・商業會員 08:30 開放入場",
                       "extra": "黑鑽卡 2% + 富邦信用卡 2% 共 4% 回饋；11/27 線上單筆滿 $8,800 代碼 26black 折 $880",
                       "official": "https://www.costco.com.tw/blackfriday",
                       "fb": "https://www.facebook.com/TAIWAN.COSTCO/"},
             "updated": datetime.datetime.now().astimezone().strftime("%Y-%m-%d %H:%M CST"), "days": {}}
+    first_src = {}  # item_no -> 首次出現時的來源標記（累加制沿用）
     for d in sorted(DAYS):
         pid = ids.get(d)
+        mid, tid = None, None
+        try:
+            mid, tid = discover2(d)
+        except Exception as e:
+            print(f"{d} discover fail: {e}", file=sys.stderr)
+        pid = mid or tid or pid
         if not pid:
             continue
+        rows = []
         try:
-            h = subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0",
-                                f"https://www.daybuy.tw/costco/{pid}/"],
-                               capture_output=True, text=True).stdout
-            rows = parse_page(h)
+            rows = fetch_rows(pid)
         except Exception as e:
             print(f"{d} fetch fail: {e}", file=sys.stderr)
-            rows = []
+        # 來源標注（累加制）：
+        #  a) 出現在本日「優惠預告中」貼文（＝前一日 16:00 官方公告品）→ announced
+        #  b) 以前出現過 → 沿用首次出現時的來源（沿用品的原始公告日在前面的迭代已標好）
+        #  c) 首次出現且不在本日預告貼文 → sighting（當日賣場目擊加碼）
+        announced = set()
+        if tid:
+            try:
+                announced = {r["item_no"] for r in fetch_rows(tid)}
+            except Exception as e:
+                print(f"{d} teaser fetch fail: {e}", file=sys.stderr)
+        for r in rows:
+            no = r["item_no"]
+            if no in announced or not tid:
+                # 在本日預告貼文內，或該日無預告貼文資料（早期天數）→ 官方公告
+                r["source"] = "announced"
+            elif no in first_src:
+                r["source"] = first_src[no]
+            else:
+                r["source"] = "sighting"
+            first_src.setdefault(no, r["source"])
         if rows:
             data["days"][d] = rows
-            print(d, len(rows))
+            na = sum(1 for r in rows if r["source"] == "announced")
+            print(d, len(rows), f"(官方公告 {na}／賣場目擊 {len(rows)-na})")
         else:
             print(f"{d} parsed 0 items", file=sys.stderr)
     os.makedirs("site/data", exist_ok=True)

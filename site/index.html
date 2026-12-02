@@ -108,7 +108,7 @@ function key(it){return it.item_no||it.name;}
 function adviceOf(it){return ADV[key(it)]||null;}
 function renderHeader(){
   const e=DATA.event;
-  $('hdr').innerHTML=`<span class="badge">活動期間 ${e.start} ～ ${e.end}</span><span class="badge">共 ${Object.keys(DATA.days).length} 天已更新</span><br>${e.hours}<br>${e.extra}<br>資料更新：${DATA.updated} ｜ <a href="${e.official}" target="_blank">Costco 官方黑五頁</a> ｜ <a href="${e.fb}" target="_blank">官方 FB（每日 16:00 公布明日清單）</a>`;
+  $('hdr').innerHTML=`<span class="badge">活動期間 ${e.start} ～ ${e.end}</span><span class="badge">共 ${Object.keys(DATA.days).length} 天已更新</span><br>${e.hours}<br>${e.extra}<br>資料更新：${DATA.updated} ｜ <a href="${e.official}" target="_blank">Costco 官方黑五頁</a> ｜ <a href="${e.fb}" target="_blank">官方 FB（每日 16:00 公布明日清單）</a><br><span style="font-size:12px">標注說明：「前一日 16:00 FB 公告」＝官方明日清單品；「當日賣場目擊」＝目擊情報加碼品，非前一日公告。</span>`;
   $('foot').innerHTML='每日清單來源：Costco 官方 FB 16:00 公布（經今購百科等社群整理彙整）；購買心得於隔天 06:00 彙整 FB 社團／PTT／網路評價補上。<br>本頁為個人整理工具，非好市多官方網站；實際價格與庫存以門市公告為準。';
 }
 function renderTabs(){
@@ -181,7 +181,7 @@ function render(){
       ${i.img?`<a href="${i.url}" target="_blank"><img class="thumb" src="${i.img}" loading="lazy" alt="" onerror="this.style.display='none'"></a>`:''}
       <div class="top"><div class="name">${i.name}</div><div class="pct ${pcls}">${noprice?'未公布':'-'+i.pct+'%'}</div></div>
       <div class="prices">${noprice?'<span class="orig">目擊品項，價格待彙整</span>':`<span class="sale">$${nf(i.sale)}</span><span class="orig">原價 $${nf(i.orig)}</span><span class="off">現省 $${nf(i.off)}</span>`}</div>
-      <div class="meta">${i.day>todayStr()?'<span class="daychip" style="background:#3d2a10;border-color:#6b4d1d;color:var(--gold);font-weight:bold">⏳ 明天 '+fmtMD(i.day)+' 才開賣</span>':''}<span class="daychip">🕐 ${fmtMD(i.day)} 生效（前一日 16:00 FB 公告）→ ${promoRange(i)}</span><span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
+      <div class="meta">${i.day>todayStr()?'<span class="daychip" style="background:#3d2a10;border-color:#6b4d1d;color:var(--gold);font-weight:bold">⏳ 明天 '+fmtMD(i.day)+' 才開賣</span>':''}<span class="daychip">🕐 ${fmtMD(i.day)} 生效${i.source==='sighting'?'（當日賣場目擊）':'（前一日 16:00 FB 公告）'}→ ${promoRange(i)}</span><span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
       ${a&&a.note?`<div class="advice ${a.v||''}">${a.v&&vmap[a.v]?`<span class="vtag">${vmap[a.v][0]}</span>`:''}${a.note}${a.srcs&&a.srcs.length?`<div class="srcs">來源：${a.srcs.map(s=>`<a href="${s.u}" target="_blank">${s.t}</a>`).join('　')}</div>`:''}</div>`:''}
     </div>`;
   }).join('');
@@ -199,7 +199,7 @@ function renderVac(){
   const FS=firstSeenMap(), LAST=lastDataDay();
   const promoTag=r=>{
     if(!r.no)return '';
-    if(FS[r.no]){const f=FS[r.no];const today=new Date();today.setHours(0,0,0,0);const live=new Date(f+'T00:00:00')<=today;return `<span class="daychip" style="margin-left:8px">🕐 ${fmtMD(f)} 生效（前一日 16:00 FB 公告）→ ${live?`進行中，有效至 ${fmtMD(DATA.event.end)}`:'已結束'}</span>`;}
+    if(FS[r.no]){const f=FS[r.no];const today=new Date();today.setHours(0,0,0,0);const live=new Date(f+'T00:00:00')<=today;return `<span class="daychip" style="margin-left:8px">🕐 ${fmtMD(f)} 生效 → ${live?`進行中，有效至 ${fmtMD(DATA.event.end)}`:'已結束'}</span>`;}
     return `<span class="daychip" style="margin-left:8px;background:#2a2410;border-color:#5a4a1a;color:#d8c47a">非黑五清單：市售常態價</span>`;
   };
   const row=r=>`<div class="vrow ${r.no==='163009'?'win':''}">
