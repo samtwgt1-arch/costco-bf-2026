@@ -12,7 +12,18 @@ DAYS = {  # date -> daybuy post id (DAY1..DAY6 published so far; discovery adds 
 }
 已知ID = {"2026-11-23": 281746, "2026-11-24": 282315, "2026-11-25": 282907,
           "2026-11-26": 283386, "2026-11-27": 283765, "2026-11-28": 284043,
-          "2026-11-29": 284362}
+          "2026-11-29": 284362, "2026-12-03": 286177}
+
+def load_id_cache():
+    """持久化的 post id 快取：discover 偶爾限流失敗時，已發現的日期不能從站上消失"""
+    p = "scripts/known_ids.json"
+    try:
+        return json.load(open(p, encoding="utf-8"))
+    except Exception:
+        return {}
+
+def save_id_cache(cache):
+    json.dump(cache, open("scripts/known_ids.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 CATS = [
     ("3C家電", r"顯示器|電視|笔记型|筆電|筆記型|電競|螢幕|滑鼠|鍵盤|耳機|喇叭|劇院|路由|攝影機|NVR|手機殼|充電|延長線|旅充|NB|Mac|Switch"),
@@ -142,14 +153,22 @@ def main():
                       "fb": "https://www.facebook.com/TAIWAN.COSTCO/"},
             "updated": datetime.datetime.now().astimezone().strftime("%Y-%m-%d %H:%M CST"), "days": {}}
     first_src = {}  # item_no -> 首次出現時的來源標記（累加制沿用）
+    id_cache = load_id_cache()
+    for d, pidv in ids.items():
+        id_cache.setdefault(d + ":m", pidv)
     for d in sorted(DAYS):
-        pid = ids.get(d)
         mid, tid = None, None
         try:
             mid, tid = discover2(d)
         except Exception as e:
             print(f"{d} discover fail: {e}", file=sys.stderr)
-        pid = mid or tid or pid
+        # 限流/抓取失敗時退回快取，已公布的日期不可從站上消失
+        cm = id_cache.get(d + ":m"); ct = id_cache.get(d + ":t")
+        mid = mid or cm
+        tid = tid or ct
+        if mid: id_cache[d + ":m"] = mid
+        if tid: id_cache[d + ":t"] = tid
+        pid = mid or tid
         if not pid:
             continue
         rows = []
@@ -184,6 +203,7 @@ def main():
         else:
             print(f"{d} parsed 0 items", file=sys.stderr)
     os.makedirs("site/data", exist_ok=True)
+    save_id_cache(id_cache)
     json.dump(data, open("site/data/deals.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     total = sum(len(v) for v in data["days"].values())
     print(f"WROTE site/data/deals.json: {len(data['days'])} days, {total} items")
