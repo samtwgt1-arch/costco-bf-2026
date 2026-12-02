@@ -99,9 +99,15 @@ let DATA=null, ADV={}, VAC=null, curDay='all';
 const $=id=>document.getElementById(id);
 const nf=n=>n.toLocaleString('zh-TW');
 async function load(){
-  DATA=await (await fetch('data/deals.json')).json();
-  try{ADV=await (await fetch('data/advice.json')).json();}catch(e){ADV={};}
-  try{VAC=await (await fetch('data/vacuum.json')).json();}catch(e){VAC=null;}
+  const bust='?v='+Date.now();
+  try{
+    DATA=await (await fetch('data/deals.json'+bust,{cache:'no-cache'})).json();
+  }catch(e){
+    $('hdr').innerHTML='<span class="badge">資料載入失敗，5 秒後自動重試…</span>';
+    setTimeout(load,5000);return;
+  }
+  try{ADV=await (await fetch('data/advice.json'+bust)).json();}catch(e){ADV={};}
+  try{VAC=await (await fetch('data/vacuum.json'+bust)).json();}catch(e){VAC=null;}
   renderHeader(); renderTabs(); fillCats(); render();
 }
 function key(it){return it.item_no||it.name;}
