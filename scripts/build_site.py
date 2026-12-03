@@ -202,6 +202,24 @@ def main():
             print(d, len(rows), f"(官方公告 {na}／賣場目擊 {len(rows)-na})")
         else:
             print(f"{d} parsed 0 items", file=sys.stderr)
+    # 人工回填（官方 FB 已公告但 daybuy 尚未整理發文的日子；來源＝官方 16:00 公告）
+    try:
+        manual = json.load(open("scripts/manual_days.json", encoding="utf-8"))
+        for d, rows in manual.items():
+            cur = data["days"].get(d, [])
+            have = {r["name"][:12] for r in cur}
+            added = 0
+            for r in rows:
+                r["source"] = "announced"
+                r.setdefault("img", "")
+                if r["name"][:12] not in have:
+                    cur.append(r); added += 1
+            if cur:
+                data["days"][d] = cur
+            if added:
+                print(d, "manual +%d（官方 FB 公告回填，daybuy 尚未發文）" % added)
+    except FileNotFoundError:
+        pass
     os.makedirs("site/data", exist_ok=True)
     save_id_cache(id_cache)
     json.dump(data, open("site/data/deals.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
