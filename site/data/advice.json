@@ -417,15 +417,15 @@
  },
  "3062725": {
   "v": "buy",
-  "note": "BOSE Solo TV Speaker II 5999折2000：比價站指出好市多原標價8149比蝦皮5990贵，本次特恰5999直接降到全網最低檔；對白清晰度公認優（Tom's Guide同系好評），小客厅升級首選，但要重低音需另配。",
+  "note": "連上客廳後對白清晰度公認優，Threads 用戶稱黑五不到 6500 已超划算、本次 5999 更低；但 FB 社團有人反應播放鋼琴等純淨樂器曲時出現機殼共振、低頻單體偏小，聽古典挑剔者考慮，看新聞一般視聽首選。",
   "srcs": [
    {
-    "t": "爆紅好物站",
-    "u": "https://baohong.com.tw/bose-solo-soundbar-2-review"
+    "t": "FB 社團心得",
+    "u": "https://www.facebook.com/groups/1260448967306807/posts/7668907059794267/"
    },
    {
-    "t": "凱子凱",
-    "u": "https://ksk.tw/2020-11-28-1490"
+    "t": "Threads 划算分享",
+    "u": "https://www.threads.com/@loveflyingcats/post/DRwUEAPkUxd/"
    }
   ]
  },
@@ -915,6 +915,146 @@
    {
     "t": "daybuy",
     "u": "https://www.daybuy.tw/costco/286229/"
+   }
+  ]
+ },
+ "145710": {
+  "v": "buy",
+  "note": "daybuy 歷史價 14999 出現過三次（2024/11、2025/09、2026/03），10399 是紀錄上首次大幅低價；momo 單顆 4K 擴充攝影機市價就要 4890，此組含 NVR 主機＋3 顆鏡頭，做戶外監視划算。",
+  "srcs": [
+   {
+    "t": "daybuy 歷史價",
+    "u": "https://www.daybuy.tw/costco/153324"
+   },
+   {
+    "t": "momo 市價基準",
+    "u": "https://www.momoshop.com.tw/product/13733839"
+   }
+  ]
+ },
+ "156953": {
+  "v": "buy",
+  "note": "八電極（手握+腳踩）家用體脂計，準確度遠勝四電極入門款，是健身房級技術下放；momo 同型常態 8999、C Plus 記錄好市多原價 7799，6199 為明顯低價，想認真管理體位值得入手。",
+  "srcs": [
+   {
+    "t": "ETtoday 黑五報導",
+    "u": "https://ettoday.net/news/20261201/3281379.htm"
+   },
+   {
+    "t": "UPTOGO 八電極分析",
+    "u": "https://uptogo.com.tw/%E5%B1%85%E5%AE%B6/costco%E6%9C%89%E8%B3%A3%E9%AB%94%E9%87%8D%E8%A8%88%E5%97%8E%EF%BC%9F"
+   }
+  ]
+ },
+ "164596": {
+  "v": "buy",
+  "note": "Ninja Crispi 美國 WIRED 評測大讚「最實用的compact氣炸鍋」、常缺貨，玻璃容器可直接上桌/進洗碗機是最大賣點；缺點是不能手調溫度只有四模式。台灣代理官方開箱口碑正面，4499 含玻璃組算合理入手價。",
+  "srcs": [
+   {
+    "t": "WIRED 評測",
+    "u": "https://wired.com/review/ninja-crispi-portable-glass-air-fryer"
+   },
+   {
+    "t": "Mobile01 實測",
+    "u": "https://mobile01.com/topicdetail.php?f=729&t=7299889"
+   }
+  ]
+ },
+ "158553": {
+  "v": "buy",
+  "note": "官方 SharkNinja 開箱與 Reddit 用戶回報正面：上下雙層獨立控溫不串味、比單缸省檯面空間；6399 對 7.6 公升雙層定位算划算。若一人小家庭傳統單層氣炸鍋已夠用，不必多花錢上雙層。",
+  "srcs": [
+   {
+    "t": "SharkNinja 官方心得",
+    "u": "https://sharkninja.tw/blogs/reviews/ninja-crispi-review-20261101"
+   },
+   {
+    "t": "Reddit 雙層使用回報",
+    "u": "https://www.reddit.com/r/airfryer/comments/1cicb4i/"
+   }
+  ]
+ },
+ "155629": {
+  "v": "wait",
+  "note": "Mobile01 有「特福氣炸鍋勸退」文：單一出風口設計部分模式受熱不均、靠近出風口先烤焦；同規格 6L 紅外線款其他通路促銷 5990。4199 價格不算爛，但口碑有疑慮，建議先上社團確認近期品況再決定。",
+  "srcs": [
+   {
+    "t": "Mobile01 勸退文",
+    "u": "https://m.mobile01.com/topicdetail.php?f=729&t=6586117"
+   },
+   {
+    "t": "同規格市價參考",
+    "u": "https://www.tk3c.com/product/260365"
+   }
+  ]
+ },
+ "153350": {
+  "v": "buy",
+  "note": "Sonicare 入門 2300 系列雙柄組，美國官網 879 則評價 4.4 星、88% 推薦；好市多線上僅 3.8 星（23 則，多為對入門功能期待過高）。daybuy 歷史價 3999 兩次，2899 省 1100 是明顯低價，入門音波牙刷 CP 值高。",
+  "srcs": [
+   {
+    "t": "Philips 官網評價",
+    "u": "https://www.usa.philips.com/c-p/HX3665_04/srs2300-hi-wt-mt-bk-2sc"
+   },
+   {
+    "t": "daybuy 歷史價",
+    "u": "https://www.daybuy.tw/costco/222041"
+   }
+  ]
+ },
+ "158040": {
+  "v": "buy",
+  "note": "算濾芯單價最划算：本組含壺＋14 顆 MAXTRA PRO 約每顆 175 元，好市多自己 8 入組都要 1659（207/顆）、momo 12 入 2299（192/顆）。濾芯每 4 週必換是消耗品，量大價低直接收。",
+  "srcs": [
+   {
+    "t": "好市多 8 入組價",
+    "u": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Filtration/Brita-Maxtra-Pro-Pure-Performance-Filter-8-Piece-Set/p/144345"
+   },
+   {
+    "t": "momo 12 入價",
+    "u": "https://www.momoshop.com.tw/TP/TP0002650/goodsDetail/TP00026500000082"
+   }
+  ]
+ },
+ "163533": {
+  "v": "buy",
+  "note": "即 ROG SpeedNova 真無線電競耳機，黑五限定 4899→3899，Threads/FB 都有開箱文推薦：2.4GHz 低延遲＋藍牙雙連、骨傳導 AI 麥克風、續航 46 小時；同級電競真無線市價多在 4500 以上，3899 算低標。純聽音樂非強項。",
+  "srcs": [
+   {
+    "t": "Threads 黑五開箱文",
+    "u": "https://www.threads.com/@guangguangbadfood/post/DgHXSf2Ed2L/"
+   },
+   {
+    "t": "ROG 真無線月得",
+    "u": "https://www.youtube.com/watch?v=k5gdOKouXIk"
+   }
+  ]
+ },
+ "163536": {
+  "v": "buy",
+  "note": "Arctis Nova Pro X 有線版：GadgetGuy 8.7 分評「最好的電競耳機之一」、GameDAC Gen2 支援 Hi-Res；注意是有線非無線、高頻偏刺。海外同規格約 NT8500 起，4399 明顯低於水貨行情，PC／主機玩家值得收。",
+  "srcs": [
+   {
+    "t": "GadgetGuy 評測",
+    "u": "https://www.gadgetguy.com.au/steelseries-arctis-nova-pro-x-gaming-headset-is-a-wired-wonder-review/"
+   },
+   {
+    "t": "Mighty Ape 售價",
+    "u": "https://www.mightyape.co.nz/mn/buy/mighty-ape-steelseries-arctis-nova-pro-x-gaming-headset-wired-35815658"
+   }
+  ]
+ },
+ "138535": {
+  "v": "buy",
+  "note": "博世 12V 震動電鑽附鑽頭組：市面同級 GSR 120-LI 雙電組限時特價仍要 3890、GSB 120-LI 鉑金雙電＋35 件鑽頭組更貴，3279 含鑽頭屬低價；博世 12V 平台口碑穩定，居家組裝鑽牆足夠，重度鑽混凝土建議上 18V。",
+  "srcs": [
+   {
+    "t": "pttbuy 價格盤點",
+    "u": "https://pttbuy.tw/bosch-electric-drill"
+   },
+   {
+    "t": "BOSCH 官方開箱評測",
+    "u": "https://post.smzdm.com/p/ag87rge7"
    }
   ]
  }
