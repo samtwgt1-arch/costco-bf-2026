@@ -1,12 +1,162 @@
 {
  "2026-12-04": [
-  {"item_no": "", "name": "DYSON 戴森二合一吹風直髮器 HT01", "cat": "廚房家電", "orig": null, "off": 1000, "sale": null, "img": "", "url": "", "noprice": true, "note": "官方 FB 12/3 16:00 公告：省1,000（實際售價賣場揭曉）"},
-  {"item_no": "", "name": "24K 結婚套組（1015厘/38.0625克）", "cat": "珠宝金飾", "orig": null, "off": 10000, "sale": null, "img": "", "url": "", "noprice": true, "note": "官方 FB 12/3 16:00 公告：省10,000"},
-  {"item_no": "", "name": "LET-GREEN 立得清 75%酒精擦濕巾（12抽×36包）", "cat": "清潔家务", "orig": null, "off": 86, "sale": null, "img": "", "url": "", "noprice": true, "note": "官方 FB 12/3 16:00 公告：省86"},
-  {"item_no": "", "name": "美國頂級牛梅花薄切（每公斤）", "cat": "食品飲料", "orig": null, "off": 164, "sale": null, "img": "", "url": "", "noprice": true, "note": "官方 FB 12/3 16:00 公告：每公斤省164"},
-  {"item_no": "", "name": "台灣冷凍豬五花火鍋片（每公斤，限12/4一日）", "cat": "食品飲料", "orig": null, "off": 86, "sale": null, "img": "", "url": "", "noprice": true, "note": "官方 FB 12/3 16:00 公告：12/4 單日限定，每公斤省86"},
-  {"item_no": "", "name": "冷藏香酥里肌豬排（每公斤）", "cat": "食品飲料", "orig": null, "off": 80, "sale": null, "img": "", "url": "", "noprice": true, "note": "官方 FB 12/3 16:00 公告：每公斤省80"},
-  {"item_no": "", "name": "藤椒風味雞翅（每公斤）", "cat": "食品飲料", "orig": null, "off": 40, "sale": null, "img": "", "url": "", "noprice": true, "note": "官方 FB 12/3 16:00 公告：每公斤省40"},
-  {"item_no": "", "name": "美國馬鈴薯 4.5公斤（12/4~12/5）", "cat": "食品飲料", "orig": null, "off": 40, "sale": null, "img": "", "url": "", "noprice": true, "note": "官方 FB 12/3 16:00 公告：12/4~12/5 省40"}
+  {
+   "item_no": "",
+   "name": "DYSON 戴森二合一吹風直髮器 HT01",
+   "cat": "廚房家電",
+   "orig": null,
+   "off": 1000,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 FB 12/3 16:00 公告：省1,000（實際售價賣場揭曉）"
+  },
+  {
+   "item_no": "",
+   "name": "24K 結婚套組（1015厘/38.0625克）",
+   "cat": "珠宝金飾",
+   "orig": null,
+   "off": 10000,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 FB 12/3 16:00 公告：省10,000"
+  },
+  {
+   "item_no": "",
+   "name": "LET-GREEN 立得清 75%酒精擦濕巾（12抽×36包）",
+   "cat": "清潔家务",
+   "orig": null,
+   "off": 86,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 FB 12/3 16:00 公告：省86"
+  },
+  {
+   "item_no": "",
+   "name": "美國頂級牛梅花薄切（每公斤）",
+   "cat": "食品飲料",
+   "orig": null,
+   "off": 164,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 FB 12/3 16:00 公告：每公斤省164"
+  },
+  {
+   "item_no": "",
+   "name": "台灣冷凍豬五花火鍋片（每公斤，限12/4一日）",
+   "cat": "食品飲料",
+   "orig": null,
+   "off": 86,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 FB 12/3 16:00 公告：12/4 單日限定，每公斤省86"
+  },
+  {
+   "item_no": "",
+   "name": "冷藏香酥里肌豬排（每公斤）",
+   "cat": "食品飲料",
+   "orig": null,
+   "off": 80,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 FB 12/3 16:00 公告：每公斤省80"
+  },
+  {
+   "item_no": "",
+   "name": "藤椒風味雞翅（每公斤）",
+   "cat": "食品飲料",
+   "orig": null,
+   "off": 40,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 FB 12/3 16:00 公告：每公斤省40"
+  },
+  {
+   "item_no": "",
+   "name": "美國馬鈴薯 4.5公斤（12/4~12/5）",
+   "cat": "食品飲料",
+   "orig": null,
+   "off": 40,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 FB 12/3 16:00 公告：12/4~12/5 省40"
+  }
+ ],
+ "2026-12-05": [
+  {
+   "item_no": "",
+   "name": "APPLE 13吋 iPad Air（WiFi版512GB，太空灰）",
+   "cat": "3C家電",
+   "orig": null,
+   "off": 3600,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 IG 12/4 16:00 公告：省3,600（實際售價賣場揭曉）"
+  },
+  {
+   "item_no": "",
+   "name": "APPLE AirPods Pro 3 降噪耳機（搭配MagSafe充電盒）",
+   "cat": "3C家電",
+   "orig": null,
+   "off": 690,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 IG 12/4 16:00 公告：省690"
+  },
+  {
+   "item_no": "",
+   "name": "APPLE Watch SE 3（GPS版44公釐，午夜色鋁殼+海軍藍錶帶M/L）",
+   "cat": "3C家電",
+   "orig": null,
+   "off": 860,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 IG 12/4 16:00 公告：省860"
+  },
+  {
+   "item_no": "",
+   "name": "24K 黃金古法錘紋戒指（293厘/11克）",
+   "cat": "珠宝金飾",
+   "orig": null,
+   "off": 3700,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 IG 12/4 16:00 公告：省3,700（優惠期間12/5-12/6）"
+  },
+  {
+   "item_no": "",
+   "name": "義美小泡芙組合（牛奶+草莓，64公克×12包）",
+   "cat": "食品飲料",
+   "orig": null,
+   "off": 70,
+   "sale": null,
+   "img": "",
+   "url": "",
+   "noprice": true,
+   "note": "官方 IG 12/4 16:00 公告：省70（優惠期間12/5-12/6）"
+  }
  ]
 }
