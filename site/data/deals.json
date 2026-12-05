@@ -8,7 +8,7 @@
   "official": "https://www.costco.com.tw/blackfriday",
   "fb": "https://www.facebook.com/TAIWAN.COSTCO/"
  },
- "updated": "2026-12-06 06:09 CST",
+ "updated": "2026-12-06 07:13 CST",
  "days": {
   "2026-11-23": [
    {
@@ -22994,58 +22994,6 @@
    },
    {
     "item_no": "",
-    "name": "美國頂級牛梅花薄切（每公斤）",
-    "cat": "食品飲料",
-    "orig": null,
-    "off": 164,
-    "sale": null,
-    "img": "",
-    "url": "",
-    "noprice": true,
-    "note": "官方 FB 12/3 16:00 公告：每公斤省164",
-    "source": "announced"
-   },
-   {
-    "item_no": "",
-    "name": "台灣冷凍豬五花火鍋片（每公斤，限12/4一日）",
-    "cat": "食品飲料",
-    "orig": null,
-    "off": 86,
-    "sale": null,
-    "img": "",
-    "url": "",
-    "noprice": true,
-    "note": "官方 FB 12/3 16:00 公告：12/4 單日限定，每公斤省86",
-    "source": "announced"
-   },
-   {
-    "item_no": "",
-    "name": "冷藏香酥里肌豬排（每公斤）",
-    "cat": "食品飲料",
-    "orig": null,
-    "off": 80,
-    "sale": null,
-    "img": "",
-    "url": "",
-    "noprice": true,
-    "note": "官方 FB 12/3 16:00 公告：每公斤省80",
-    "source": "announced"
-   },
-   {
-    "item_no": "",
-    "name": "藤椒風味雞翅（每公斤）",
-    "cat": "食品飲料",
-    "orig": null,
-    "off": 40,
-    "sale": null,
-    "img": "",
-    "url": "",
-    "noprice": true,
-    "note": "官方 FB 12/3 16:00 公告：每公斤省40",
-    "source": "announced"
-   },
-   {
-    "item_no": "",
     "name": "美國馬鈴薯 4.5公斤（12/4~12/5）",
     "cat": "食品飲料",
     "orig": null,
@@ -24080,19 +24028,6 @@
     "url": "",
     "noprice": true,
     "note": "官方 IG 12/4 16:00 公告：省860",
-    "source": "announced"
-   },
-   {
-    "item_no": "",
-    "name": "24K 黃金古法錘紋戒指（293厘/11克）",
-    "cat": "珠宝金飾",
-    "orig": null,
-    "off": 3700,
-    "sale": null,
-    "img": "",
-    "url": "",
-    "noprice": true,
-    "note": "官方 IG 12/4 16:00 公告：省3,700（優惠期間12/5-12/6）",
     "source": "announced"
    },
    {

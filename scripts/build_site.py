@@ -205,15 +205,18 @@ def main():
     # 人工回填（官方 FB 已公告但 daybuy 尚未整理發文的日子；來源＝官方 16:00 公告）
     try:
         manual = json.load(open("scripts/manual_days.json", encoding="utf-8"))
+        def norm(nm):
+            # 去括號內容與空白後比對，避免「XX（每公斤）」vs「XX」判不同而重複
+            return re.sub(r"[（(].*?[)）]", "", nm).replace(" ", "").lower()
         for d, rows in manual.items():
             cur = data["days"].get(d, [])
-            have = {r["name"][:12] for r in cur}
+            have = {norm(r["name"]) for r in cur}
             added = 0
             for r in rows:
                 r["source"] = "announced"
                 r.setdefault("img", "")
-                if r["name"][:12] not in have:
-                    cur.append(r); added += 1
+                if norm(r["name"]) not in have:
+                    cur.append(r); have.add(norm(r["name"])); added += 1
             if cur:
                 data["days"][d] = cur
             if added:
