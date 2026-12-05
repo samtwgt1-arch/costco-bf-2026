@@ -26,7 +26,7 @@ def save_id_cache(cache):
     json.dump(cache, open("scripts/known_ids.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 CATS = [
-    ("3C家電", r"顯示器|電視|笔记型|筆電|筆記型|電競|螢幕|滑鼠|鍵盤|耳機|喇叭|劇院|路由|攝影機|NVR|手機殼|充電|延長線|旅充|NB|Mac|Switch"),
+    ("3C家電", r"顯示器|電視|笔记型|筆電|筆記型|電競|螢幕|滑鼠|鍵盤|耳機|喇叭|劇院|路由|攝影機|NVR|手機殼|充電|延長線|旅充|NB|Mac|Switch|iPad|IPAD|iPhone|IPHONE|WATCH|Watch|平板"),
     ("大家電", r"冰箱|洗衣|洗脫烘|洗碗機|乾衣|衣櫥|除濕|冷氣|冷氣|冷凍柜"),
     ("廚房家電", r"氣炸|咖啡機|微波|烤箱|料理電磁爐|食物處理機|果汁機|奶泡|溫控壺|熱水杯|電鍋|烤麵包"),
     ("清潔家务", r"吸塵器|洗地機|掃地|清淨|除蟎|掛燙|織物清潔|滅火"),
