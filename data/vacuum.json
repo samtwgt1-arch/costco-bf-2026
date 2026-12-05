@@ -1,0 +1,242 @@
+{
+ "updated": "2026-11-28",
+ "note": "比價範圍：Costco 黑五清單 × 小米家族 × 台灣市售主流品牌（Dyson／LG／Panasonic 等，官網與比價網 2026-11 查證）。AW 與 Pa 單位不同不可直接換算。",
+ "rows": [
+  {
+   "tier": "costco",
+   "name": "伊萊克斯 極淨塔Plus 900 EFP92715SW",
+   "no": "163009",
+   "orig": 16989,
+   "sale": 11739,
+   "pct": 31,
+   "spec": "110,000RPM 無刷變頻｜續航最長 95 min｜0.6L＋3.5L 自動集塵塔｜UV 床墊吸頭｜LCD｜主機 2.77kg",
+   "verdict": "buy",
+   "why": "黑五 $11,739 vs 官網 $24,900（-53%）/ PChome $18,888；ClearPick 評測台灣 25 款「整體平衡第一名」；FB 社團「Dyson 壞了換這台像發現新世界」。今年最強檔無線吸塵器折扣。"
+  },
+  {
+   "tier": "costco",
+   "name": "SHARK 自動集塵無線吸塵器 CS150TWAE",
+   "no": "155616",
+   "orig": 14800,
+   "sale": 7799,
+   "pct": 47,
+   "spec": "225W｜本體 1.9kg（手持 0.9kg）｜PowerFins 抗纏結吸頭｜HEPA 99.97%｜自動集塵座 1L 塵盒最多 30 天｜充電 3.5hr｜⚠️續航：直立式僅約 13 min／手持約 17 min｜保固 1 年",
+   "verdict": "buy",
+   "why": "黑五 $7,799 vs 官網定價 $14,800（-47%，官網現貨也只挂 -32% 缺貨中）、momo 福利品還 $9,999、Costco 平日線上 $10,099——全通路最低確認。 ringan＋抗纏結＋30 天免倒塵是養毛孩小宅利器；⚠️但續航僅 13 分鐘，適合小坪數快速清潔，大坪數請加預算上伊萊克斯（95 min）。韓國 blogger 9 個月长期使用：「優點分明、動力夠日常用，但跟高階 PowerClean 的差距在吸力持續性」。"
+  },
+  {
+   "tier": "costco",
+   "name": "DYSON V8 Fluffy SV25",
+   "no": "163491",
+   "orig": 7999,
+   "sale": 7199,
+   "pct": 10,
+   "spec": "V8 數位馬達｜兩段吸力｜軟绒滾筒吸頭｜續航約 40 min｜1.5kg",
+   "verdict": "wait",
+   "why": "FB 社團：「和網路約 13K 比還是便宜」「用了 6 年還在服役，推」；但 V8 是 2016 平台，今年折扣僅 -10%（省 $800），且同預算可買 Shark 新品含自動集塵。追求 Dyson 生態可入手，論 CP 不值。"
+  },
+  {
+   "tier": "costco",
+   "name": "IRIS OHYAMA 手持充電吸塵器 HCD-22M",
+   "no": "151572",
+   "orig": 2289,
+   "sale": 1789,
+   "pct": 22,
+   "spec": "日系入門手持｜輕量｜續航約 20-25 min",
+   "verdict": "wait",
+   "why": "車用/桌面補位可以，主用吸塵器建議加預算。"
+  },
+  {
+   "tier": "costco",
+   "name": "FANTTIK X200 無線四合一",
+   "no": "1825869",
+   "orig": 1599,
+   "sale": 1249,
+   "pct": 22,
+   "spec": "四合一吸頭｜入門無線",
+   "verdict": "wait",
+   "why": "$1,249 玩具級預算；性能面無第三方評測背書。"
+  },
+  {
+   "tier": "xiaomi",
+   "name": "Xiaomi 無線吸塵器 G11（市價參考）",
+   "no": null,
+   "orig": null,
+   "sale": 2185,
+   "pct": null,
+   "spec": "185AW｜防纏繞三段刀片滾刷｜紅外線灰塵感測自動吸力｜續航最長 60 min｜LCD｜可換電池",
+   "verdict": "buy",
+   "why": "比價網 2026-11 約 $2,185-2,500（公司貨）。2 千價位吸力規格最猛（185AW＋感測），小米家族首選；缺點：維修據點少、馬達壽命令長期使用者保守。"
+  },
+  {
+   "tier": "xiaomi",
+   "name": "Xiaomi G10 Plus（官網市價）",
+   "no": null,
+   "orig": null,
+   "sale": 7495,
+   "pct": null,
+   "spec": "150AW｜12 錐旋風離塵｜續航最長 65 min｜0.6L 集塵杯｜99.9% 細塵過濾",
+   "verdict": "wait",
+   "why": "官網 $7,495 與 Shark 黑五 $7,799 只差 $300——同預算 Shark 多自動集塵座，小米這檔不占優。"
+  },
+  {
+   "tier": "xiaomi",
+   "name": "米家 Vacuum Cleaner 4 Pro（比價參考）",
+   "no": null,
+   "orig": null,
+   "sale": null,
+   "pct": null,
+   "spec": "27,000Pa｜ClearPick 評測「三年持有成本最省」NT$9,196",
+   "verdict": "buy",
+   "why": "評測站認證長期最省；不過是水貨通路為主，保固要自己衡量。"
+  },
+  {
+   "tier": "market",
+   "name": "Dyson V15 Detect（市售基準）",
+   "no": null,
+   "orig": null,
+   "sale": 20900,
+   "pct": null,
+   "spec": "240AW Hyperdymium 馬達｜雷射綠光顯塵｜壓電感測particle計數｜60 min 續航｜HEPA 99.99%｜3.1kg",
+   "verdict": "wait",
+   "why": "台灣公司貨約 $20,900 起（香港行貨約 $19K 折算）。感測與吸頂黑科技最完整，但同規格里伊萊克斯黑五 $11,739 不到六折就能拿到自動集塵塔＋UV 吸頭——V15 贏在顯塵感測，輸在價格。"
+  },
+  {
+   "tier": "market",
+   "name": "Dyson V8 Slim／V8 系列（市售基準）",
+   "no": null,
+   "orig": null,
+   "sale": 11900,
+   "pct": null,
+   "spec": "V8 馬達｜兩段吸力｜約 40 min 續航｜1.5-2.6kg",
+   "verdict": "wait",
+   "why": "特賣常態 $9,900-11,900——代表 Costco 黑五 V8 Fluffy $7,199 確實低於市面特賣價，是 Dyson 入門最甜管道；但平台終究是 2016 世代的。"
+  },
+  {
+   "tier": "market",
+   "name": "LG CordZero A9 Air（市售基準）",
+   "no": null,
+   "orig": null,
+   "sale": 7290,
+   "pct": null,
+   "spec": "LG 最輕主力｜主機約 1.1kg｜可換電池｜斜口設計免裝隙縫吸頭",
+   "verdict": "wait",
+   "why": "比價網 $7,290 起（高階 A9X 蒸氣款要 $38,900）。輕量舉高不累是主打；同 $7 千檔 Shark 黑五有自動集塵座，LG 這價是裸機＋基本吸頭。"
+  },
+  {
+   "tier": "market",
+   "name": "LG A9X All-in-One 蒸氣濕拖（市售基準）",
+   "no": null,
+   "orig": null,
+   "sale": 38900,
+   "pct": null,
+   "spec": "蒸氣＋濕拖＋吸塵三合一｜自動集塵｜旗艦規格",
+   "verdict": "skip",
+   "why": "$38,900 旗艦價；黑五清單的伊萊克斯洗脫烘＋吸塵器組合总价還比較低。除非堅持一機三合一，否則不是這個預算區該看的。"
+  },
+  {
+   "tier": "market",
+   "name": "ClearPick 評測榜對照（25 款台銷機種）",
+   "no": null,
+   "orig": null,
+   "sale": null,
+   "pct": null,
+   "spec": "整體平衡第一：伊萊克斯 EFP92715SW｜三年最省：米家 4 Pro（NT$9,196 持有成本）｜吸力最高：Dyson V16 Piston Animal 315AW",
+   "verdict": "buy",
+   "why": "獨立評測站的三個第一剛好驗證本頁結論：高階買伊萊克斯黑五價、長期省錢買米家、追極致吸力才上看 Dyson 新品（$3 萬＋）。"
+  },
+  {
+   "tier": "shark",
+   "name": "Roborock H60 Hub Plus（Costco 現貨 #162023）",
+   "no": "162023",
+   "orig": null,
+   "sale": 10099,
+   "pct": null,
+   "spec": "170AW｜鯊齒防纏繞｜自動集塵半基座 2L 塵袋｜H13 HEPA 五重過濾｜續航約 80 min（標準）",
+   "verdict": "buy",
+   "why": "同為 Costco 貨架的直球對手：比 Shark 多 67 分鐘續航＋半基座設計，代價是多 $2,300。大坪數／常用全屋清潔選它，Shark 贏在輕 200g 與便宜。"
+  },
+  {
+   "tier": "shark",
+   "name": "Roborock H60 Hub Pro（momo 市價）",
+   "no": null,
+   "orig": null,
+   "sale": 9999,
+   "pct": null,
+   "spec": "170AW｜綠光顯塵｜3L HEPA 密封塵袋｜80 min｜可拆電池",
+   "verdict": "wait",
+   "why": "雙11 曾殺 $9,111；黑五 Shark $7,799 出現後，Pro 的溢價只剩綠光顯塵＋大塵袋，除非看重這两項否則 Shark 黑五價更直接。"
+  },
+  {
+   "tier": "shark",
+   "name": "伊萊克斯 極適家居600 EFP61712（Costco 現貨）",
+   "no": null,
+   "orig": null,
+   "sale": 7399,
+   "pct": null,
+   "spec": "伊萊克斯中階無線｜比旗艦 EFP92715SW 少自動集塵塔與 UV 吸頭",
+   "verdict": "wait",
+   "why": "Costco 線上 $7,399 僅比 Shark 黑五便宜 $400，但 Shark 有自動集塵座；且加 $4,340 就能上黑五冠軍 EFP92715SW（自動集塵塔＋95min），這檔位置尷尬。Costco 評分僅 3.7★(15評) 需注意。"
+  },
+  {
+   "tier": "shark",
+   "name": "Shark 高階 PowerClean 系列（官網）",
+   "no": null,
+   "orig": null,
+   "sale": null,
+   "pct": null,
+   "spec": "CS150 的上位階：更強吸力＋持續性",
+   "verdict": "skip",
+   "why": "韓國 9 個月實測結論：多花約 NT$13,000 upgrade 到 PowerClean「只提升吸力持續性」，日常清潔差異有限——CS150 黑五價 $7,799 正處於甜點，不必追高階。"
+  },
+  {
+   "tier": "washer",
+   "name": "DREAME 追覓洗地機 H14 PRO（黑五 #164629）",
+   "no": "164629",
+   "orig": 8999,
+   "sale": 7199,
+   "pct": 20,
+   "spec": "180° 平躺可進床底｜前後雙助力輪｜自動配比清潔液｜90°C 熱水洗滾刷＋5 分鐘極速烘乾｜續航約 35-40 min｜瑞士 PPA 割毛齒刀防纏",
+   "verdict": "buy",
+   "why": "PTT e-shopping 長文實測：『超好用！回不去了』『小孩打翻東西完全不影響心情』；Mobile01 五力測試 40 坪透天實測：吸力強、木地板不過濕不留水痕、10分鐘只耗 8-10% 電。缺點老實說：機身重（水箱加滿更重，門檻多要抬）、自清潔聲音大。黑五 $7,199 對比同門最接近的 H14 GT 官網 $6,880——多 $319 升級助力輪＋更強烘乾，划算。"
+  },
+  {
+   "tier": "washer",
+   "name": "DREAME 追覓洗地機 H14（黑五 #164627，11/30 起）",
+   "no": "164627",
+   "orig": 7999,
+   "sale": 6399,
+   "pct": 20,
+   "spec": "H14 標准版｜平躺設計｜自清潔＋烘乾",
+   "verdict": "buy",
+   "why": "黑五 $6,399 比 H14 GT 官網早鳥 $6,880 還低 $481，是目前全台最便宜的 H14 系（含 GT）。預算卡 6 千、不需要 PRO 的助力輪升級，這檔最甜。"
+  },
+  {
+   "tier": "washer",
+   "name": "追覓 H14 GT 國民機（官網市價基準）",
+   "no": null,
+   "orig": 15980,
+   "sale": 6880,
+   "pct": null,
+   "spec": "21,000Pa｜PPA 割毛齒刀（南德認證 0% 纏毛）｜90°C 熱水洗＋95°C 烘乾｜續航約 35 min｜體感 <1kg 輕手感",
+   "verdict": "wait",
+   "why": "官網早鳥 $6,880／momo 雙11 曾 $6,611（市價標 $15,980 有灌水疑慮）。當基準用：黑五 H14 標准版 $6,399 比它還便宜，GT 只剩輕手感優勢。"
+  },
+  {
+   "tier": "washer",
+   "name": "ROBOROCK 石頭洗地機 F25 ACE PRO（黑五 #163011）",
+   "no": "163011",
+   "orig": 12399,
+   "sale": 9799,
+   "pct": 21,
+   "spec": "泡沫深層清潔｜零纏繞｜95°C 自清潔｜官網定價 $15,888",
+   "verdict": "buy",
+   "why": "與 H14 PRO 正面對決：石頭泡沫清潔更強、比價網評價不纏毛；但 PTT 也有反面樣本『石頭買了半年一修再修』，追覓台灣原廠保固通路成熟度略優。要泡沫洗選石頭 $9,799，要省力助力輪＋割毛齒刀選追覓 $7,199，差價 $2,600。"
+  }
+ ],
+ "verdict_text": {
+  "buy": "👍 值得買",
+  "wait": "🤔 觀望",
+  "skip": "⛔ 不必追"
+ }
+}
