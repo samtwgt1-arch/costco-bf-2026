@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>好市多 2026 黑色購物節情報站</title>
+<style>
+:root{--bg:#0f1115;--card:#1a1e26;--card2:#20252f;--tx:#e8eaf0;--dim:#9aa3b2;--red:#e5484d;--gold:#f5b942;--green:#46a758;--blue:#4f8ff7;--line:#2a3040}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif;padding-bottom:60px}
+header{background:linear-gradient(135deg,#16181d 0%,#2a1518 60%,#3d1c1c 100%);padding:26px 18px 18px;border-bottom:1px solid var(--line)}
+h1{font-size:24px;letter-spacing:1px}
+h1 .bf{color:var(--gold)}
+.sub{color:var(--dim);margin-top:8px;font-size:13px;line-height:1.7}
+.sub a{color:var(--blue);text-decoration:none}
+.badge{display:inline-block;background:#3d2a10;color:var(--gold);border:1px solid #6b4d1d;border-radius:6px;padding:2px 8px;font-size:12px;margin-right:6px}
+.bar{position:sticky;top:0;z-index:9;background:rgba(15,17,21,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 14px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+.tab{flex:0 0 auto;background:var(--card);border:1px solid var(--line);color:var(--dim);padding:8px 14px;border-radius:20px;font-size:14px;cursor:pointer;white-space:nowrap}
+.tab.on{background:var(--red);border-color:var(--red);color:#fff;font-weight:bold}
+.tab .dn{font-size:11px;opacity:.8;display:block}
+.ctrls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ctrls input[type=search]{flex:1 1 200px;background:var(--card);border:1px solid var(--line);color:var(--tx);padding:9px 12px;border-radius:8px;font-size:14px}
+select{background:var(--card);border:1px solid var(--line);color:var(--tx);padding:9px 8px;border-radius:8px;font-size:13px}
+.stats{color:var(--dim);font-size:12px;padding:8px 16px 0}
+main{padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.card.nopr{opacity:.85}
+.thumb{width:100%;aspect-ratio:4/3;object-fit:contain;background:#12141a;border-radius:8px;border:1px solid var(--line);display:block}
+.card.hot{border-color:#6b2b2b}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.name{font-size:15px;font-weight:bold;line-height:1.45}
+.pct{flex:0 0 auto;background:var(--red);color:#fff;border-radius:8px;padding:4px 8px;font-size:14px;font-weight:bold}
+.pct.mid{background:#8a5a1a}.pct.low{background:#3a4152;color:var(--dim)}
+.prices{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sale{font-size:24px;font-weight:bold;color:var(--gold)}
+.orig{color:var(--dim);text-decoration:line-through;font-size:13px}
+.off{color:var(--green);font-size:13px}
+.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--dim)}
+.cat{background:var(--card2);border:1px solid var(--line);border-radius:5px;padding:1px 7px}
+.no{font-family:monospace}
+.daychip{background:#1d2a3d;border:1px solid #2c4060;border-radius:5px;padding:1px 7px;color:#8fb8f2}
+.advice{background:var(--card2);border-left:3px solid var(--blue);border-radius:0 8px 8px 0;padding:8px 10px;font-size:13px;line-height:1.6;color:#c7cfdd}
+.advice.buy{border-left-color:var(--green)}
+.advice.skip{border-left-color:var(--red)}
+.vtag{font-weight:bold;margin-right:6px}
+.buy .vtag{color:var(--green)}.skip .vtag{color:var(--red)}.wait .vtag{color:var(--gold)}
+.wait{border-left-color:var(--gold)}
+.srcs{font-size:11px;color:var(--dim)}
+.srcs a{color:#7ba3e8;text-decoration:none}
+footer{color:var(--dim);font-size:12px;text-align:center;padding:24px 16px;line-height:1.8}
+.empty{text-align:center;color:var(--dim);padding:60px 20px;font-size:15px;grid-column:1/-1}
+.tab.vac{border-color:#6b4d1d;color:var(--gold)}.tab.vac.on{background:var(--gold);border-color:var(--gold);color:#1a1206}
+.vwrap{padding:14px;max-width:1100px;margin:0 auto}
+.vnote{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:13px;color:#c7cfdd;line-height:1.7;margin-bottom:14px}
+.vsec{font-size:16px;font-weight:bold;margin:18px 0 10px;color:var(--gold)}
+.vrow{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.vrow.win{border-color:var(--green)}
+.vhead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.vname{font-size:15px;font-weight:bold;line-height:1.4}
+.vprice{font-size:20px;font-weight:bold;color:var(--gold);white-space:nowrap}
+.vorig{color:var(--dim);text-decoration:line-through;font-size:12px;margin-right:6px}
+.vspec{color:var(--dim);font-size:13px;margin-top:6px;line-height:1.6}
+.vwhy{margin-top:8px;font-size:13px;line-height:1.7;color:#c7cfdd;background:var(--card2);border-left:3px solid var(--blue);border-radius:0 8px 8px 0;padding:8px 10px}
+.vwhy.buy{border-left-color:var(--green)}.vwhy.wait{border-left-color:var(--gold)}
+.vtag2{font-weight:bold;margin-right:6px}
+.vrec{font-size:12px;background:#12351c;color:#7fe0a3;border-radius:6px;padding:2px 8px;margin-left:8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>好市多 <span class="bf">黑色購物節</span> 2026 情報站</h1>
+  <div class="sub" id="hdr"></div>
+</header>
+<div class="bar">
+  <div class="tabs" id="tabs"></div>
+  <div class="ctrls">
+    <input type="search" id="q" placeholder="搜尋商品名稱／編號…">
+    <select id="cat"><option value="">全部分類</option></select>
+    <select id="sort">
+      <option value="pct">折扣率 ↓</option>
+      <option value="off">折價額 ↓</option>
+      <option value="sale">特價 ↑</option>
+      <option value="saleD">特價 ↓</option>
+    </select>
+    <select id="verdict">
+      <option value="">全部心得</option>
+      <option value="buy">👍 值得買</option>
+      <option value="wait">🤔 觀望</option>
+      <option value="skip">⛔ 不建議</option>
+    </select>
+  </div>
+</div>
+<div class="stats" id="stats"></div>
+<main id="grid"></div>
+<footer id="foot"></footer>
+<script>
+let DATA=null, ADV={}, VAC=null, curDay='all';
+const $=id=>document.getElementById(id);
+const nf=n=>n.toLocaleString('zh-TW');
+async function load(){
+  const bust='?v='+Date.now();
+  try{
+    DATA=await (await fetch('data/deals.json'+bust,{cache:'no-cache'})).json();
+  }catch(e){
+    $('hdr').innerHTML='<span class="badge">資料載入失敗，5 秒後自動重試…</span>';
+    setTimeout(load,5000);return;
+  }
+  try{ADV=await (await fetch('data/advice.json'+bust)).json();}catch(e){ADV={};}
+  try{VAC=await (await fetch('data/vacuum.json'+bust)).json();}catch(e){VAC=null;}
+  renderHeader(); renderTabs(); fillCats(); render();
+}
+function key(it){return it.item_no||it.name;}
+function adviceOf(it){return ADV[key(it)]||null;}
+function renderHeader(){
+  const e=DATA.event;
+  const today=new Date(); today.setHours(0,0,0,0);
+  const ended=new Date(e.end+'T23:59:59')<today;
+  const badge=ended?`<span class="badge" style="background:#3d1a1a;border-color:#7a3030;color:#ff9c9c;font-weight:bold">■ 活動已結束（${e.start} ～ ${e.end}）｜以下為 14 天完整 archived 紀錄</span>`:`<span class="badge">活動期間 ${e.start} ～ ${e.end}</span>`;
+  $('hdr').innerHTML=`${badge}<span class="badge">共 ${Object.keys(DATA.days).length} 天已更新</span><br>${e.hours}<br>${e.extra}<br>資料更新：${DATA.updated} ｜ <a href="${e.official}" target="_blank">Costco 官方黑五頁</a> ｜ <a href="${e.fb}" target="_blank">官方 FB（每日 16:00 公布明日清單）</a><br><span style="font-size:12px">標注說明：「前一日 16:00 FB 公告」＝官方明日清單品；「當日賣場目擊」＝目擊情報加碼品，非前一日公告。</span>`;
+  $('foot').innerHTML='每日清單來源：Costco 官方 FB 16:00 公布（經今購百科等社群整理彙整）；購買心得於隔天 06:00 彙整 FB 社團／PTT／網路評價補上。<br>本頁為個人整理工具，非好市多官方網站；實際價格與庫存以門市公告為準。';
+}
+function renderTabs(){
+  const days=Object.keys(DATA.days).sort();
+  const uniq=new Set();days.forEach(d=>DATA.days[d].forEach(i=>uniq.add(i.item_no||i.name)));
+  let h=`<div class="tab ${curDay==='all'?'on':''}" data-d="all">全部<span class="dn">${uniq.size} 檔／${days.length} 天</span></div>`;
+  for(const d of days){
+    const n=new Date(d+'T00:00:00').getDay();
+    const fut=d>todayStr();
+    h+=`<div class="tab ${curDay===d?'on':''}" data-d="${d}">${d.slice(5)} ${'日一二三四五六'[n]}${fut?' ⏳':''}<span class="dn">${DATA.days[d].length} 項${fut?'・預覽':''}</span></div>`;
+  }
+  h+=`<div class="tab vac ${curDay==='vac'?'on':''}" data-d="vac">🧹 吸塵器比較<span class="dn">黑五×小米家族</span></div>`;
+  $('tabs').innerHTML=h;
+  document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{curDay=t.dataset.d;renderTabs();render();});
+}
+function fillCats(){
+  const s=new Set();Object.values(DATA.days).forEach(a=>a.forEach(i=>s.add(i.cat)));
+  $('cat').innerHTML='<option value="">全部分類</option>'+[...s].map(c=>`<option>${c}</option>`).join('');
+}
+function items(){
+  let raw = curDay==='all' ? Object.entries(DATA.days).sort().flatMap(([d,a])=>a.map(i=>({...i,day:d}))) : DATA.days[curDay].map(i=>({...i,day:curDay}));
+  // 全部視圖：依 item_no 去重（黑五累加制，同檔每日重複列出），保留首見日＋累計出現日
+  const list=[];
+  if(curDay==='all'){
+    const seen=new Map();
+    for(const i of raw){
+      const k=i.item_no||i.name;
+      if(seen.has(k)){const f=seen.get(k);if(!f.days.includes(i.day))f.days.push(i.day);}
+      else{i.days=[i.day];seen.set(k,i);list.push(i);}
+    }
+  }else list.push(...raw);
+  const q=$('q').value.trim().toLowerCase(), c=$('cat').value, v=$('verdict').value;
+  let out=list.filter(i=>(!c||i.cat===c)&&(!q||i.name.toLowerCase().includes(q)||i.item_no.includes(q)));
+  if(v)out=out.filter(i=>{const a=adviceOf(i);return a&&a.v===v;});
+  const s=$('sort').value, z=i=>i.sale==null;
+  out.sort((a,b)=>{
+    if(s==='sale'){if(z(a)!==z(b))return z(a)?1:-1;return a.sale-b.sale}
+    if(s==='saleD'){if(z(a)!==z(b))return z(a)?1:-1;return b.sale-a.sale}
+    const av=a.off||0,bv=b.off||0, ap=a.pct||0,bp=b.pct||0;
+    return s==='pct'?bp-ap:bv-av;
+  });
+  return out;
+}
+function prevDay(d){const t=new Date(d+'T00:00:00');t.setDate(t.getDate()-1);return (t.getMonth()+1)+'/'+t.getDate();}
+function fmtMD(d){return d.slice(5).replace('-','/');}
+function lastDataDay(){return Object.keys(DATA.days).sort().pop();}
+function promoRange(i){
+  const days=i.days&&i.days.length?i.days:[i.day];
+  const lastSeen=days[days.length-1];
+  const today=new Date(); today.setHours(0,0,0,0);
+  if(new Date(i.day+'T00:00:00')>today) return `明日開賣（尚未開始）`;
+  const ls=new Date(lastSeen+'T00:00:00');
+  if(ls<today) return `至 ${fmtMD(lastSeen)} 止${days.length===1?'（單日限定）':''}｜已結束`;
+  return `進行中，有效至 ${fmtMD(DATA.event.end)} 活動結束`;
+}
+function todayStr(){const t=new Date();return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');}
+function render(){
+  if(curDay==='vac'){renderVac();return;}
+  $('grid').className='';$('grid').style.display='';$('grid').style.maxWidth='';$('grid').style.margin='';$('stats').style.display='';
+  const list=items();
+  $('stats').textContent=`顯示 ${list.length} 項商品（同檔跨日已合併；累計促銷天數見卡片標籤）｜👍值得買 ${list.filter(i=>{const a=adviceOf(i);return a&&a.v==='buy'}).length}｜🤔觀望 ${list.filter(i=>{const a=adviceOf(i);return a&&a.v==='wait'}).length}｜⛔不建議 ${list.filter(i=>{const a=adviceOf(i);return a&&a.v==='skip'}).length}`;
+  if(!list.length){$('grid').innerHTML='<div class="empty">沒有符合條件的商品</div>';return;}
+  $('grid').innerHTML=list.map(i=>{
+    const a=adviceOf(i);
+    const noprice=i.sale==null;
+    const pcls=noprice?'low':(i.pct>=25?'':i.pct>=12?'mid':'low');
+    const vmap={buy:['👍 值得買','buy'],wait:['🤔 觀望','wait'],skip:['⛔ 不建議','skip']};
+    const hot=!noprice&&(i.pct>=25||i.off>=3000);
+    return `<div class="card ${hot?'hot':''} ${noprice?'nopr':''}">
+      ${i.img?`<a href="${i.url}" target="_blank"><img class="thumb" src="${i.img}" loading="lazy" alt="" onerror="this.style.display='none'"></a>`:''}
+      <div class="top"><div class="name">${i.name}</div><div class="pct ${pcls}">${noprice?'未公布':'-'+i.pct+'%'}</div></div>
+      <div class="prices">${noprice?'<span class="orig">目擊品項，價格待彙整</span>':`<span class="sale">$${nf(i.sale)}</span><span class="orig">原價 $${nf(i.orig)}</span><span class="off">現省 $${nf(i.off)}</span>`}</div>
+      <div class="meta">${i.day>todayStr()?'<span class="daychip" style="background:#3d2a10;border-color:#6b4d1d;color:var(--gold);font-weight:bold">⏳ 明天 '+fmtMD(i.day)+' 才開賣</span>':''}<span class="daychip">🕐 ${fmtMD(i.day)} 生效${i.source==='sighting'?'（當日賣場目擊）':'（前一日 16:00 FB 公告）'}→ ${promoRange(i)}</span><span class="cat">${i.cat}</span><span class="no">#${i.item_no||'—'}</span></div>
+      ${a&&a.note?`<div class="advice ${a.v||''}">${a.v&&vmap[a.v]?`<span class="vtag">${vmap[a.v][0]}</span>`:''}${a.note}${a.srcs&&a.srcs.length?`<div class="srcs">來源：${a.srcs.map(s=>`<a href="${s.u}" target="_blank">${s.t}</a>`).join('　')}</div>`:''}</div>`:''}
+    </div>`;
+  }).join('');
+}
+function firstSeenMap(){
+  const m={};
+  for(const d of Object.keys(DATA.days).sort())for(const i of DATA.days[d])if(i.item_no&&!(i.item_no in m))m[i.item_no]=d;
+  return m;
+}
+function renderVac(){
+  $('stats').style.display='none';
+  const g=$('grid');
+  g.style.display='block';g.style.maxWidth='1100px';g.style.margin='0 auto';
+  if(!VAC){g.innerHTML='<div class="empty">比較資料載入中…</div>';return;}
+  const FS=firstSeenMap(), LAST=lastDataDay();
+  const promoTag=r=>{
+    if(!r.no)return '';
+    if(FS[r.no]){const f=FS[r.no];const today=new Date();today.setHours(0,0,0,0);const live=new Date(f+'T00:00:00')<=today;return `<span class="daychip" style="margin-left:8px">🕐 ${fmtMD(f)} 生效 → ${live?`進行中，有效至 ${fmtMD(DATA.event.end)}`:'已結束'}</span>`;}
+    return `<span class="daychip" style="margin-left:8px;background:#2a2410;border-color:#5a4a1a;color:#d8c47a">非黑五清單：市售常態價</span>`;
+  };
+  const row=r=>`<div class="vrow ${r.no==='163009'?'win':''}">
+    <div class="vhead"><div class="vname">${r.name}${r.no?` <span class="no">#${r.no}</span>`:''}${promoTag(r)}${r.no==='163009'?'<span class="vrec">本輪性價比冠軍</span>':''}</div>
+    <div class="vprice">${r.orig?`<span class="vorig">$${nf(r.orig)}</span>`:''}${r.sale!=null?`$${nf(r.sale)}`:'價格請比價'}${r.pct?` <span class="pct" style="font-size:12px">-${r.pct}%</span>`:''}</div></div>
+    <div class="vspec">${r.spec}</div>
+    <div class="vwhy ${r.verdict}"><span class="vtag2">${VAC.verdict_text[r.verdict]||''}</span>${r.why}</div>
+  </div>`;
+  const co=VAC.rows.filter(r=>r.tier==='costco'), xm=VAC.rows.filter(r=>r.tier==='xiaomi'), mk=VAC.rows.filter(r=>r.tier==='market'), sk=VAC.rows.filter(r=>r.tier==='shark'), ws=VAC.rows.filter(r=>r.tier==='washer');
+  g.innerHTML=`<div class="vnote">📌 ${VAC.note}<br>結論：<b>黑五主場 $11,739 買伊萊克斯 EFP92715SW</b>（官網 $24,900 對照 -53%，評測站 25 款整體平衡第一名）；$7-8 千檔 Shark CS150 輕量免倒塵勝過同價小米 G10 Plus 與 LG A9 Air 裸機；$2 千預算直接買小米 G11 市價貨，不用等黑五。</div>
+  <div class="vsec">🛒 Costco 黑五清單（${co.length} 檔）— 依建議排序</div>${co.map(row).join('')}
+  ${sk.length?`<div class="vsec">🦈 Shark CS150 同級對手圈（自動集塵 $7-10K 檔）</div>${sk.map(row).join('')}`:''}
+  ${ws.length?`<div class="vsec">💧 洗地機對決圈（追覓 H14 家族 × 石頭 F25）</div>${ws.map(row).join('')}`:''}
+  <div class="vsec">🍚 小米家族基準（不在黑五清單，列市價對照）</div>${xm.map(row).join('')}
+  ${mk.length?`<div class="vsec">🏬 其他市售品牌基準（Dyson／LG／評測榜，2026-11 查證）</div>${mk.map(row).join('')}`:''}
+  <div class="vnote">比較邏輯：同規格檔位互比「黑五價 vs 官網/比價網現價」；AW（空氣瓦）與 Pa 為不同測量單位，僅同品牌內比較。資料查證日：${VAC.updated}。</div>`;
+}
+$('q').oninput=render;$('cat').onchange=render;$('sort').onchange=render;$('verdict').onchange=render;
+load();
+</script>
+</body>
+</html>
