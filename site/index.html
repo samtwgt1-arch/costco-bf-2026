@@ -114,7 +114,10 @@ function key(it){return it.item_no||it.name;}
 function adviceOf(it){return ADV[key(it)]||null;}
 function renderHeader(){
   const e=DATA.event;
-  $('hdr').innerHTML=`<span class="badge">活動期間 ${e.start} ～ ${e.end}</span><span class="badge">共 ${Object.keys(DATA.days).length} 天已更新</span><br>${e.hours}<br>${e.extra}<br>資料更新：${DATA.updated} ｜ <a href="${e.official}" target="_blank">Costco 官方黑五頁</a> ｜ <a href="${e.fb}" target="_blank">官方 FB（每日 16:00 公布明日清單）</a><br><span style="font-size:12px">標注說明：「前一日 16:00 FB 公告」＝官方明日清單品；「當日賣場目擊」＝目擊情報加碼品，非前一日公告。</span>`;
+  const today=new Date(); today.setHours(0,0,0,0);
+  const ended=new Date(e.end+'T23:59:59')<today;
+  const badge=ended?`<span class="badge" style="background:#3d1a1a;border-color:#7a3030;color:#ff9c9c;font-weight:bold">■ 活動已結束（${e.start} ～ ${e.end}）｜以下為 14 天完整 archived 紀錄</span>`:`<span class="badge">活動期間 ${e.start} ～ ${e.end}</span>`;
+  $('hdr').innerHTML=`${badge}<span class="badge">共 ${Object.keys(DATA.days).length} 天已更新</span><br>${e.hours}<br>${e.extra}<br>資料更新：${DATA.updated} ｜ <a href="${e.official}" target="_blank">Costco 官方黑五頁</a> ｜ <a href="${e.fb}" target="_blank">官方 FB（每日 16:00 公布明日清單）</a><br><span style="font-size:12px">標注說明：「前一日 16:00 FB 公告」＝官方明日清單品；「當日賣場目擊」＝目擊情報加碼品，非前一日公告。</span>`;
   $('foot').innerHTML='每日清單來源：Costco 官方 FB 16:00 公布（經今購百科等社群整理彙整）；購買心得於隔天 06:00 彙整 FB 社團／PTT／網路評價補上。<br>本頁為個人整理工具，非好市多官方網站；實際價格與庫存以門市公告為準。';
 }
 function renderTabs(){
